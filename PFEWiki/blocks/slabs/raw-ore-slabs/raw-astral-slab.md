@@ -31,12 +31,12 @@ description: Last updated to match v1.3.06
 
 ||||
 | :-: | :-: | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawAstral.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawAstral.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawAstral.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true) |
 
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawAstral.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\raw-ore-blocks\block-of-raw-astral.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\raw-ore-blocks\block-of-raw-astral.md)
 
 Outputs:
 
@@ -48,7 +48,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> [Astral Ingot](..\..\..\items\ingots\astral-ingot.md)
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawAstral.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\raw-ore-blocks\block-of-raw-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\raw-ore-blocks\block-of-raw-astral.md)
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> [Raw Astral](..\..\..\items\raw-ore\raw-astral.md)
 

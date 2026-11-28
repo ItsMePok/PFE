@@ -22,12 +22,12 @@ description: Last updated to match v1.3.06
 
 ||
 | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawShade.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true) |
 
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawShade.png?raw=true" alt="" data-size="line"> [Block of Raw Shade](..\..\blocks\raw-ore-blocks\block-of-raw-shade.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Shade](..\..\blocks\raw-ore-blocks\block-of-raw-shade.md)
 
 Outputs:
 
@@ -35,7 +35,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawShade.png?raw=true" alt="" data-size="line"> [Block of Raw Shade](..\..\blocks\raw-ore-blocks\block-of-raw-shade.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Shade](..\..\blocks\raw-ore-blocks\block-of-raw-shade.md)
 
 {% endtab %}
 

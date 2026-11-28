@@ -23,7 +23,7 @@ description: Last updated to match v1.3.06
 ||||
 | :-: | :-: | :-: |
 | ![](https://minecraft.wiki/images/Purpur_Block_JE2_BE2.png?f2101) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true) | ![](https://minecraft.wiki/images/Purpur_Block_JE2_BE2.png?f2101) |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawAstral.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawAstral.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true) |
 | ![](https://minecraft.wiki/images/Purpur_Block_JE2_BE2.png?f2101) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true) | ![](https://minecraft.wiki/images/Purpur_Block_JE2_BE2.png?f2101) |
 
 Items:
@@ -32,7 +32,7 @@ Items:
 
 *  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> [GPS Module](..\crafting-components\gps-module.md)
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawAstral.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\blocks\raw-ore-blocks\block-of-raw-astral.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\blocks\raw-ore-blocks\block-of-raw-astral.md)
 
 *  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> [Springy Ring](..\..\undefined)
 

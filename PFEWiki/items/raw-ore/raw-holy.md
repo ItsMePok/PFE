@@ -22,12 +22,12 @@ description: Last updated to match v1.3.06
 
 ||
 | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHoly.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true) |
 
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHoly.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](..\..\blocks\raw-ore-blocks\block-of-raw-holy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](..\..\blocks\raw-ore-blocks\block-of-raw-holy.md)
 
 Outputs:
 
@@ -35,7 +35,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHoly.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](..\..\blocks\raw-ore-blocks\block-of-raw-holy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](..\..\blocks\raw-ore-blocks\block-of-raw-holy.md)
 
 {% endtab %}
 

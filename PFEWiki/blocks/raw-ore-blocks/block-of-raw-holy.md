@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Block of Raw Holy
 
-<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHoly.png?raw=true" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:raw\_holy\_block**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -41,7 +41,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHoly.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](block-of-raw-holy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](block-of-raw-holy.md)
 
 Recipe can be unlocked with:
 
@@ -64,7 +64,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHoly.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](block-of-raw-holy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](block-of-raw-holy.md)
 
 Recipe can be unlocked with:
 

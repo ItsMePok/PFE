@@ -22,12 +22,12 @@ description: Last updated to match v1.3.06
 
 ||
 | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawVoid.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true) |
 
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawVoid.png?raw=true" alt="" data-size="line"> [Block of Raw Void](..\..\blocks\raw-ore-blocks\block-of-raw-void.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Void](..\..\blocks\raw-ore-blocks\block-of-raw-void.md)
 
 Outputs:
 
@@ -35,7 +35,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawVoid.png?raw=true" alt="" data-size="line"> [Block of Raw Void](..\..\blocks\raw-ore-blocks\block-of-raw-void.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Void](..\..\blocks\raw-ore-blocks\block-of-raw-void.md)
 
 {% endtab %}
 

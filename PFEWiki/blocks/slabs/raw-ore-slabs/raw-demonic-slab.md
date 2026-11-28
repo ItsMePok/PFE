@@ -31,12 +31,12 @@ description: Last updated to match v1.3.06
 
 ||||
 | :-: | :-: | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawDemonic.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawDemonic.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawDemonic.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true) |
 
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawDemonic.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](..\..\raw-ore-blocks\block-of-raw-demonic.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](..\..\raw-ore-blocks\block-of-raw-demonic.md)
 
 Outputs:
 
@@ -48,7 +48,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\..\..\items\ingots\demonic-ingot.md)
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawDemonic.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](..\..\raw-ore-blocks\block-of-raw-demonic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](..\..\raw-ore-blocks\block-of-raw-demonic.md)
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_demonic.png?raw=true" alt="" data-size="line"> [Raw Demonic](..\..\..\items\raw-ore\raw-demonic.md)
 

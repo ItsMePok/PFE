@@ -31,12 +31,12 @@ description: Last updated to match v1.3.06
 
 ||||
 | :-: | :-: | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawGalaxy.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawGalaxy.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawGalaxy.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true) |
 
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawGalaxy.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](..\..\raw-ore-blocks\block-of-raw-galaxy.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](..\..\raw-ore-blocks\block-of-raw-galaxy.md)
 
 Outputs:
 
@@ -48,7 +48,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\..\items\ingots\galaxy-ingot.md)
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawGalaxy.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](..\..\raw-ore-blocks\block-of-raw-galaxy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](..\..\raw-ore-blocks\block-of-raw-galaxy.md)
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> [Raw Galaxy](..\..\..\items\raw-ore\raw-galaxy.md)
 

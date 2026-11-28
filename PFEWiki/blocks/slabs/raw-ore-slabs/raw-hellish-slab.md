@@ -31,12 +31,12 @@ description: Last updated to match v1.3.06
 
 ||||
 | :-: | :-: | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHellish.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHellish.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHellish.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true) |
 
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHellish.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\raw-ore-blocks\block-of-raw-hellish.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\raw-ore-blocks\block-of-raw-hellish.md)
 
 Outputs:
 
@@ -48,7 +48,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\..\items\ingots\hellish-ingot.md)
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHellish.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\raw-ore-blocks\block-of-raw-hellish.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\raw-ore-blocks\block-of-raw-hellish.md)
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_hellish.png?raw=true" alt="" data-size="line"> [Raw Hellish](..\..\..\items\raw-ore\raw-hellish.md)
 

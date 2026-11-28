@@ -22,12 +22,12 @@ description: Last updated to match v1.3.06
 
 ||
 | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHellish.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true) |
 
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHellish.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\blocks\raw-ore-blocks\block-of-raw-hellish.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\blocks\raw-ore-blocks\block-of-raw-hellish.md)
 
 Outputs:
 
@@ -35,7 +35,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawHellish.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\blocks\raw-ore-blocks\block-of-raw-hellish.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\blocks\raw-ore-blocks\block-of-raw-hellish.md)
 
 {% endtab %}
 

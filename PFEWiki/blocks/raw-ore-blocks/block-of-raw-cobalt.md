@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Block of Raw Cobalt
 
-<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawCobalt.png?raw=true" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:raw\_cobalt\_block**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -41,7 +41,7 @@ Items:
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawCobalt.png?raw=true" alt="" data-size="line"> [Block of Raw Cobalt](block-of-raw-cobalt.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Cobalt](block-of-raw-cobalt.md)
 
 Recipe can be unlocked with:
 
@@ -64,7 +64,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockofRawCobalt.png?raw=true" alt="" data-size="line"> [Block of Raw Cobalt](block-of-raw-cobalt.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Cobalt](block-of-raw-cobalt.md)
 
 Recipe can be unlocked with:
 
