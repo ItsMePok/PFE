@@ -12,4 +12,33 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://minecraft.wiki/images/Light_Gray_Bundle_JE1_BE1.png?b552e" alt="" data-size="line"> Stack Size: <mark style="color:yellow;">64</mark> <a href="#stack-size" id="stack-size"></a>
 
+## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
+
+{% tabs %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+
+*  <img src="https://minecraft.wiki/images/Music_Disc_mellohi_JE1_BE1.png?0a62d" alt="" data-size="line"> [Music Disc - Mellohi](https://minecraft.wiki/w/Music_Disc_mellohi)
+
+Outputs:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_mellohi.png?raw=true" alt="" data-size="line"> [Cassette: Mellohi](cassette-mellohi.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+
+* <img src="https://minecraft.wiki/images/Music_Disc_mellohi_JE1_BE1.png?0a62d" alt="" data-size="line"> [Music Disc - Mellohi](https://minecraft.wiki/w/Music_Disc_mellohi)
+
+{% endtab %}
+
+{% endtabs %}
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

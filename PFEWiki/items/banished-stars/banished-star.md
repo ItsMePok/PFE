@@ -36,6 +36,120 @@ Recipe can be unlocked with:
 
 {% endtab %}
 
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+* 9x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+
+Outputs:
+
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+
+{% endtab %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+* 9x <img src="https://minecraft.wiki/images/Blackstone_JE3_BE2.png?abdc1" alt="" data-size="line"> [Blackstone](https://minecraft.wiki/w/Blackstone)
+
+Outputs:
+
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://minecraft.wiki/images/Blackstone_JE3_BE2.png?abdc1" alt="" data-size="line"> [Blackstone](https://minecraft.wiki/w/Blackstone)
+
+{% endtab %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+* 9x <img src="https://minecraft.wiki/images/Cobbled_Deepslate.png?86523" alt="" data-size="line"> [Cobbled Deepslate](https://minecraft.wiki/w/Cobbled_Deepslate)
+
+Outputs:
+
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://minecraft.wiki/images/Cobbled_Deepslate.png?86523" alt="" data-size="line"> [Cobbled Deepslate](https://minecraft.wiki/w/Cobbled_Deepslate)
+
+{% endtab %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+* 9x <img src="https://minecraft.wiki/images/End_Stone_JE3_BE2.png?8f71b" alt="" data-size="line"> [End Stone](https://minecraft.wiki/w/End_Stone)
+
+Outputs:
+
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://minecraft.wiki/images/End_Stone_JE3_BE2.png?8f71b" alt="" data-size="line"> [End Stone](https://minecraft.wiki/w/End_Stone)
+
+{% endtab %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+* 9x <img src="https://minecraft.wiki/images/Netherrack_JE4_BE2.png?8a940" alt="" data-size="line"> [Netherrack](https://minecraft.wiki/w/Netherrack)
+
+Outputs:
+
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://minecraft.wiki/images/Netherrack_JE4_BE2.png?8a940" alt="" data-size="line"> [Netherrack](https://minecraft.wiki/w/Netherrack)
+
+{% endtab %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> [Banished Star x2](banished-star-x2.md)
+
+Outputs:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> [Banished Star x2](banished-star-x2.md)
+
+{% endtab %}
+
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

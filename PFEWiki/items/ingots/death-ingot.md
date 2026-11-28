@@ -79,6 +79,25 @@ Recipe can be unlocked with:
 
 {% endtab %}
 
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_nugget.png?raw=true" alt="" data-size="line"> [Death Nugget](..\nuggets\death-nugget.md)
+
+Outputs:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> [Death Ingot](death-ingot.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_nugget.png?raw=true" alt="" data-size="line"> [Death Nugget](..\nuggets\death-nugget.md)
+
+{% endtab %}
+
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

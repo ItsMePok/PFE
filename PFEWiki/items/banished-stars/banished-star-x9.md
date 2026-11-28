@@ -12,4 +12,29 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://minecraft.wiki/images/Light_Gray_Bundle_JE1_BE1.png?b552e" alt="" data-size="line"> Stack Size: <mark style="color:yellow;">64</mark> <a href="#stack-size" id="stack-size"></a>
 
+## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
+
+{% tabs %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> [Banished Star x8](banished-star-x8.md)
+
+Outputs:
+
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x9.png?raw=true" alt="" data-size="line"> [Banished Star x9](banished-star-x9.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> [Banished Star x8](banished-star-x8.md)
+
+{% endtab %}
+
+{% endtabs %}
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

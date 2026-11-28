@@ -16,4 +16,31 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/waypointRed.png?raw=true" alt="" data-size="line"> Map Color: <mark style="color:yellow;">#e25f22</mark> <mark style="color:$info;">(hex)</mark>
 
+## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
+
+{% tabs %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+*  <img src="https://minecraft.wiki/images/Sponge_JE3_BE3.png?ded7d" alt="" data-size="line"> [Sponge](https://minecraft.wiki/w/Sponge)
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](..\..\items\ingots\molten-slimeball.md)
+
+Outputs:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LavaSponge.png?raw=true" alt="" data-size="line"> [Lava Sponge](lava-sponge.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://minecraft.wiki/images/Sponge_JE3_BE3.png?ded7d" alt="" data-size="line"> [Sponge](https://minecraft.wiki/w/Sponge)
+
+{% endtab %}
+
+{% endtabs %}
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

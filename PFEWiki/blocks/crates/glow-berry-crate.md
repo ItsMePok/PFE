@@ -23,4 +23,33 @@ description: Last updated to match v1.3.06
 * &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
 * Time to break by hand: <mark style="color:yellow;">1 second</mark>
 
+## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
+
+{% tabs %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+* 8x <img src="https://minecraft.wiki/images/Glow_Berries_JE1_BE1.png?7c9cc" alt="" data-size="line"> [Glow Berries](https://minecraft.wiki/w/Glow_Berries)
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+
+Outputs:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GlowBerryCrate.png?raw=true" alt="" data-size="line"> [Glow Berry Crate](glow-berry-crate.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://minecraft.wiki/images/Glow_Berries_JE1_BE1.png?7c9cc" alt="" data-size="line"> [Glow Berries](https://minecraft.wiki/w/Glow_Berries)
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+
+{% endtab %}
+
+{% endtabs %}
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

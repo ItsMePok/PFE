@@ -14,4 +14,33 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://minecraft.wiki/images/Strength_JE3_BE2.png?0494e" alt="Strength Effect." data-size="line"> Attack Damage: <mark style="color:yellow;">6</mark> <a href="#attack-damage" id="attack-damage"></a>
 
+## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
+
+{% tabs %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_battleaxe.png?raw=true" alt="" data-size="line"> [Diamond Battleaxe](diamond-battlaxe.md)
+
+*  <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> [Netherite Ingot](https://minecraft.wiki/w/Netherite_Ingot)
+
+*  <img src="https://minecraft.wiki/images/Netherite_Upgrade_Smithing_Template_JE1_BE1.png?055f6" alt="" data-size="line"> [Netherite Upgrade](https://minecraft.wiki/w/Netherite_Upgrade)
+
+Outputs:
+
+*  <img src="undefined" alt="" data-size="line"> [Netherite Battleaxe](netherite-battlaxe.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> [Netherite Ingot](https://minecraft.wiki/w/Netherite_Ingot)
+
+{% endtab %}
+
+{% endtabs %}
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

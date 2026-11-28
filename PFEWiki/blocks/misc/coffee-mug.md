@@ -23,4 +23,37 @@ description: Last updated to match v1.3.06
 * &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
 * Time to break by hand: <mark style="color:yellow;">0.5 seconds</mark>
 
+## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
+
+{% tabs %}
+
+{% tab title="Crafting" %}
+
+<figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
+
+Items:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyMug.png?raw=true" alt="" data-size="line"> [Empty Mug](empty-mug.md)
+
+* 2x <img src="https://minecraft.wiki/images/Cocoa_Beans_JE4_BE3.png?48f20" alt="" data-size="line"> [Cocoa Beans](https://minecraft.wiki/w/Cocoa_Beans)
+
+*  <img src="https://minecraft.wiki/images/Water_Bottle_JE2.png?acae5" alt="" data-size="line"> [Potion (ERROR)](https://minecraft.wiki/w/Potion)
+
+Outputs:
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CoffeeMug.png?raw=true" alt="" data-size="line"> [Coffee Mug](coffee-mug.md)
+
+Recipe can be unlocked with:
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyMug.png?raw=true" alt="" data-size="line"> [Empty Mug](empty-mug.md)
+
+* <img src="https://minecraft.wiki/images/Cocoa_Beans_JE4_BE3.png?48f20" alt="" data-size="line"> [Cocoa Beans](https://minecraft.wiki/w/Cocoa_Beans)
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> [Smooth Limestone](smooth-limestone.md)
+
+{% endtab %}
+
+{% endtabs %}
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

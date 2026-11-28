@@ -36,7 +36,7 @@ Items:
 
 * 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x3.png?raw=true" alt="" data-size="line"> [Banished Star x3](..\..\items\banished-stars\banished-star-x3.md)
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> ERROR (poke_pfe:banished_stick)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> [Banished Stick](..\..\items\sticks\banished-stick.md)
 
 Outputs:
 
@@ -44,7 +44,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> ERROR (poke_pfe:banished_stick)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> [Banished Stick](..\..\items\sticks\banished-stick.md)
 
 {% endtab %}
 

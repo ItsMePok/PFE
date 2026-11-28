@@ -256,6 +256,23 @@ function AddRecipesToIndex(INDEX: IndexFile) {
           INDEX.index.with(pos, newIndexItem);
         }
       }
+      if (SHAPELESS_RECIPE.tags.includes("crafting_table")) {
+        const IDENTIFIER = SHAPELESS_RECIPE.result.item;
+        const INDEX_ITEM = FindItemByIdentifier(IDENTIFIER);
+        if (INDEX_ITEM) {
+          if (
+            INDEX_ITEM.components.recipes &&
+            INDEX_ITEM.components.recipes.includes(FILE_PATH)
+          )
+            continue;
+          let newIndexItem = INDEX_ITEM;
+          newIndexItem.components.recipes?.push(FILE_PATH);
+          let pos = INDEX.index.findIndex((data) => {
+            data.identifier == IDENTIFIER;
+          });
+          INDEX.index.with(pos, newIndexItem);
+        }
+      }
     }
     if (RECIPE["minecraft:recipe_furnace"]) {
       const FURNACE_RECIPE = RECIPE["minecraft:recipe_furnace"];

@@ -96,8 +96,11 @@ type BPRecipeFile = {
   "minecraft:recipe_shapeless"?: {
     description: { identifier: string };
     tags: string[];
-    ingredients: { item: string }[];
+    ingredients: { item: string; count?: number }[];
     result: { item: string; count?: number };
+    unlock: {
+      item: string; //Item/Block Identifier
+    }[];
   };
   "minecraft:recipe_shaped"?: {
     description: {
@@ -106,11 +109,10 @@ type BPRecipeFile = {
     assume_symmetry: boolean;
     tags: string[];
     group: string;
-    unlock: [
-      {
-        item: string; //Item/Block Identifier
-      },
-    ];
+    unlock: {
+      item: string; //Item/Block Identifier
+    }[];
+
     pattern: string[];
     key: {
       [key: string]: {

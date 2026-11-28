@@ -814,7 +814,146 @@
     "wiki_page": "https://minecraft.wiki/w/Carved_Pumpkin",
     "name": "Carved Pumpkin"
   },
-  "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+  "minecraft:apple": {
+    "icon": "https://minecraft.wiki/images/Apple_JE3_BE3.png?3853a",
+    "wiki_page": "https://minecraft.wiki/w/Apple",
+    "name": "Apple"
+  },
+  "minecraft:beetroot": {
+    "icon": "https://minecraft.wiki/images/Beetroot_JE2_BE2.png?649dc",
+    "wiki_page": "https://minecraft.wiki/w/Beetroot",
+    "name": "Beetroot"
+  },
+  "minecraft:brown_mushroom": {
+    "icon": "https://minecraft.wiki/images/Brown_Mushroom_JE9.png?7c3c4",
+    "wiki_page": "https://minecraft.wiki/w/Brown_Mushroom",
+    "name": "Brown Mushroom"
+  },
+  "minecraft:carrot": {
+    "icon": "https://minecraft.wiki/images/Carrot_JE3_BE2.png?5e9c8",
+    "wiki_page": "https://minecraft.wiki/w/Carrot",
+    "name": "Carrot"
+  },
+  "minecraft:glow_berries": {
+    "icon": "https://minecraft.wiki/images/Glow_Berries_JE1_BE1.png?7c9cc",
+    "wiki_page": "https://minecraft.wiki/w/Glow_Berries",
+    "name": "Glow Berries"
+  },
+  "minecraft:potato": {
+    "icon": "https://minecraft.wiki/images/Potato_JE3_BE2.png?27685",
+    "wiki_page": "https://minecraft.wiki/w/Potato",
+    "name": "Potato"
+  },
+  "minecraft:pumpkin": {
+    "icon": "https://minecraft.wiki/images/Pumpkin_JE3.png?32a4a",
+    "wiki_page": "https://minecraft.wiki/w/Pumpkin",
+    "name": "Pumpkin"
+  },
+  "minecraft:red_mushroom": {
+    "icon": "https://minecraft.wiki/images/Red_Mushroom_JE9.png?c234a",
+    "wiki_page": "https://minecraft.wiki/w/Red_Mushroom",
+    "name": "Red Mushroom"
+  },
+  "minecraft:reeds": {
+    "icon": "https://minecraft.wiki/images/Sugar_Cane_%28item%29_JE3_BE3.png?f85e1",
+    "wiki_page": "https://minecraft.wiki/w/Sugar_Cane",
+    "name": "Sugar Cane"
+  },
+  "minecraft:sweet_berries": {
+    "icon": "https://minecraft.wiki/images/Sweet_Berries_JE1_BE1.png?d29d1",
+    "wiki_page": "https://minecraft.wiki/w/Sweet_Berries",
+    "name": "Sweet Berries"
+  },
+  "minecraft:cocoa_beans": {
+    "icon": "https://minecraft.wiki/images/Cocoa_Beans_JE4_BE3.png?48f20",
+    "wiki_page": "https://minecraft.wiki/w/Cocoa_Beans",
+    "name": "Cocoa Beans"
+  },
+  "minecraft:sponge": {
+    "icon": "https://minecraft.wiki/images/Sponge_JE3_BE3.png?ded7d",
+    "wiki_page": "https://minecraft.wiki/w/Sponge",
+    "name": "Sponge"
+  },
+  "minecraft:chest_minecart": {
+    "icon": "https://minecraft.wiki/images/Minecart_with_Chest_%28item%29_JE2_BE2.png?7d774",
+    "wiki_page": "https://minecraft.wiki/w/Minecart_with_Chest",
+    "name": "Minecart with Chest"
+  },
+  "minecraft:music_disc_lava_chicken": {
+    "icon": "https://minecraft.wiki/images/Music_Disc_Lava_Chicken_JE1_BE1.png?d74bb",
+    "wiki_page": "https://minecraft.wiki/w/Music_Disc_Lava_Chicken",
+    "name": "Music Disc - Lava Chicken"
+  },
+  "minecraft:music_disc_creator": {
+    "icon": "https://minecraft.wiki/images/Music_Disc_Creator_JE1_BE1.png?c775d",
+    "wiki_page": "https://minecraft.wiki/w/Music_Disc_Creator",
+    "name": "Music Disc - Creator"
+  },
+  "minecraft:music_disc_creator_music_box": {
+    "icon": "https://minecraft.wiki/images/Music_Disc_Creator_%28Music_Box%29_JE1_BE1.png?f9fd9",
+    "wiki_page": "https://minecraft.wiki/w/Music_Disc_Creator_(Music_Box)",
+    "name": "Music Disc - Creator (Music Box)"
+  },
+  "minecraft:music_disc_precipice": {
+    "icon": "https://minecraft.wiki/images/Music_Disc_Precipice_JE1_BE1.png?57f6c",
+    "wiki_page": "https://minecraft.wiki/w/Music_Disc_Precipice",
+    "name": "Music Disc - Precipice"
+  },
+  "minecraft:music_disc_tears": {
+    "icon": "https://minecraft.wiki/images/Music_Disc_Tears_JE1_BE1.png?ff16b",
+    "wiki_page": "https://minecraft.wiki/w/Music_Disc_Tears",
+    "name": "Music Disc - Tears"
+  },
+  "minecraft:blackstone": {
+    "icon": "https://minecraft.wiki/images/Blackstone_JE3_BE2.png?abdc1",
+    "wiki_page": "https://minecraft.wiki/w/Blackstone",
+    "name": "Blackstone"
+  },
+  "minecraft:cobbled_deepslate": {
+    "icon": "https://minecraft.wiki/images/Cobbled_Deepslate.png?86523",
+    "wiki_page": "https://minecraft.wiki/w/Cobbled_Deepslate",
+    "name": "Cobbled Deepslate"
+  },
+  "minecraft:turtle_scute": {
+    "icon": "https://minecraft.wiki/images/Turtle_Scute_JE1_BE1.png?99cc2",
+    "wiki_page": "https://minecraft.wiki/w/Turtle_Scute",
+    "name": "Turtle Scute"
+  },
+  "minecraft:pufferfish": {
+    "icon": "https://minecraft.wiki/images/Pufferfish_%28item%29_JE5_BE2.png?c436f",
+    "wiki_page": "https://minecraft.wiki/w/Pufferfish_(item)",
+    "name": "Pufferfish"
+  },
+  "minecraft:tropical_fish": {
+    "icon": "https://minecraft.wiki/images/Tropical_Fish_JE2_BE2.png?d3ab9",
+    "wiki_page": "https://minecraft.wiki/w/Tropical_Fish_(item)",
+    "name": "Tropical Fish"
+  },
+  "minecraft:salmon": {
+    "icon": "https://minecraft.wiki/images/Raw_Salmon_JE2_BE2.png?db222",
+    "wiki_page": "https://minecraft.wiki/w/Raw_Salmon",
+    "name": "Raw Salmon"
+  },
+  "minecraft:cod": {
+    "icon": "https://minecraft.wiki/images/Raw_Cod_JE4_BE2.png?f1cc7",
+    "wiki_page": "https://minecraft.wiki/w/Raw_Cod",
+    "name": "Raw Cod"
+  },
+  "minecraft:prismarine_shard": {
+    "icon": "https://minecraft.wiki/images/Prismarine_Shard_JE2_BE2.png?ef03b",
+    "wiki_page": "https://minecraft.wiki/w/Prismarine_Shard",
+    "name": "Prismarine Shard"
+  },
+  "minecraft:netherite_upgrade_smithing_template": {
+    "icon": "https://minecraft.wiki/images/Netherite_Upgrade_Smithing_Template_JE1_BE1.png?055f6",
+    "wiki_page": "https://minecraft.wiki/w/Netherite_Upgrade",
+    "name": "Netherite Upgrade"
+  },
+  "minecraft:crossbow": {
+    "icon": "https://minecraft.wiki/images/Crossbow.png?0da8f",
+    "wiki_page": "https://minecraft.wiki/w/Crossbow",
+    "name": "Crossbow"
+  },
   "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
   "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
   "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
