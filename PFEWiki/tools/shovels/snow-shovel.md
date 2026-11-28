@@ -14,6 +14,12 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://minecraft.wiki/images/Strength_JE3_BE2.png?0494e" alt="Strength Effect." data-size="line"> Attack Damage: <mark style="color:yellow;">4</mark> <a href="#attack-damage" id="attack-damage"></a>
 
+### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">2500</mark> <a href="#durability" id="durability"></a>
+
+* Repairs with:
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="Plastic." data-size="line"> <a href="..\..\items\crafting-components\plastic.md">Plastic</a> <mark style="color:yellow;">(625)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(2500)</mark>
+
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}

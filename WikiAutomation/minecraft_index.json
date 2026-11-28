@@ -954,6 +954,298 @@
     "wiki_page": "https://minecraft.wiki/w/Crossbow",
     "name": "Crossbow"
   },
+  "minecraft:log": {
+    "icon": "https://minecraft.wiki/images/Oak_Log_%28UD%29_JE8_BE3.png?8a080",
+    "wiki_page": "https://minecraft.wiki/w/Log",
+    "name": "Oak / Spruce / Birch / Jungle"
+  },
+  "minecraft:log2": {
+    "icon": "https://minecraft.wiki/images/Acacia_Log_%28UD%29_JE8_BE3.png?fe576",
+    "wiki_page": "https://minecraft.wiki/w/Log",
+    "name": "Acacia / Dark Oak Log"
+  },
+  "minecraft:mangrove_log": {
+    "icon": "https://minecraft.wiki/images/Mangrove_Log_%28UD%29_JE1_BE1.png?27582",
+    "wiki_page": "https://minecraft.wiki/w/Log#Mangrove",
+    "name": "Mangrove Log"
+  },
+  "minecraft:cherry_log": {
+    "icon": "https://minecraft.wiki/images/Cherry_Log_%28UD%29_JE1_BE1.png?1ba26",
+    "wiki_page": "https://minecraft.wiki/w/Log#Cherry",
+    "name": "Cherry Log"
+  },
+  "minecraft:pale_oak_log": {
+    "icon": "https://minecraft.wiki/images/Pale_Oak_Log_%28UD%29_JE1_BE1.png?355d2",
+    "wiki_page": "https://minecraft.wiki/w/Log#Pale_Oak",
+    "name": "Pale Oak Log"
+  },
+  "minecraft:iron_nugget": {
+    "icon": "https://minecraft.wiki/images/Iron_Nugget_JE1_BE1.png?fa1c7",
+    "wiki_page": "https://minecraft.wiki/w/Iron_Nugget",
+    "name": "Iron Nugget"
+  },
+  "minecraft:acacia_log": {
+    "icon": "https://minecraft.wiki/images/Acacia_Log_%28UD%29_JE8_BE3.png?fe576",
+    "wiki_page": "https://minecraft.wiki/w/Log#Acacia",
+    "name": "Acacia Log"
+  },
+  "minecraft:acacia_wood": {
+    "icon": "https://minecraft.wiki/images/Acacia_Wood.png?bc78a",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Acacia",
+    "name": "Acacia Wood"
+  },
+  "minecraft:birch_log": {
+    "icon": "https://minecraft.wiki/images/Birch_Log_%28UD%29_JE8_BE4.png?9d0bb",
+    "wiki_page": "https://minecraft.wiki/w/Log#Birch",
+    "name": "Birch Log"
+  },
+  "minecraft:birch_wood": {
+    "icon": "https://minecraft.wiki/images/Birch_Wood_%28UD%29_JE7_BE2.png?bd883",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Birch",
+    "name": "Birch Wood"
+  },
+  "minecraft:cherry_wood": {
+    "icon": "https://minecraft.wiki/images/Cherry_Wood_%28UD%29_JE1_BE1.png?14799",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Cherry",
+    "name": "Cherry Wood"
+  },
+  "minecraft:crimson_hyphae": {
+    "icon": "https://minecraft.wiki/images/Crimson_Hyphae_%28UD%29_JE1_BE1.gif?5d5f9",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Crimson",
+    "name": "Crimson Hyphae"
+  },
+  "minecraft:crimson_stem": {
+    "icon": "https://minecraft.wiki/images/Crimson_Stem_%28UD%29_JE2_BE1.gif?de560",
+    "wiki_page": "https://minecraft.wiki/w/Log#Crimson",
+    "name": "Crimson Stem"
+  },
+  "minecraft:dark_oak_log": {
+    "icon": "https://minecraft.wiki/images/Dark_Oak_Log_%28UD%29_JE9_BE4.png?611f7",
+    "wiki_page": "https://minecraft.wiki/w/Log#Dark_Oak",
+    "name": "Dark Oak Log"
+  },
+  "minecraft:dark_oak_wood": {
+    "icon": "https://minecraft.wiki/images/Dark_Oak_Wood_%28UD%29_JE8_BE2.png?88038",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Dark_Oak",
+    "name": "Dark Oak Wood"
+  },
+  "minecraft:jungle_log": {
+    "icon": "https://minecraft.wiki/images/Jungle_Log_%28UD%29_JE9_BE4.png?a69e4",
+    "wiki_page": "https://minecraft.wiki/w/Log#Jungle",
+    "name": "Jungle Log"
+  },
+  "minecraft:jungle_wood": {
+    "icon": "https://minecraft.wiki/images/Jungle_Wood_%28UD%29_JE6_BE2.png?51428",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Jungle",
+    "name": "Jungle Wood"
+  },
+  "minecraft:mangrove_wood": {
+    "icon": "https://minecraft.wiki/images/Mangrove_Wood_%28UD%29_JE1_BE1.png?5ef7e",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Mangrove",
+    "name": "Mangrove Wood"
+  },
+  "minecraft:oak_wood": {
+    "icon": "https://minecraft.wiki/images/Oak_Wood_%28UD%29_JE7_BE2.png?74743",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Oak",
+    "name": "Oak Wood"
+  },
+  "minecraft:spruce_log": {
+    "icon": "https://minecraft.wiki/images/Spruce_Log_%28UD%29_JE8_BE4.png?e8bbe",
+    "wiki_page": "https://minecraft.wiki/w/Log#Spruce",
+    "name": "Spruce Log"
+  },
+  "minecraft:spruce_wood": {
+    "icon": "https://minecraft.wiki/images/Spruce_Wood_%28UD%29_JE7_BE2.png?87d0b",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Spruce",
+    "name": "Spruce Wood"
+  },
+  "minecraft:stripped_acacia_log": {
+    "icon": "https://minecraft.wiki/images/Stripped_Acacia_Log_%28UD%29_JE2_BE2.png?7e999",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Acacia",
+    "name": "Stripped Acacia Log"
+  },
+  "minecraft:stripped_acacia_wood": {
+    "icon": "https://minecraft.wiki/images/Stripped_Acacia_Wood_%28UD%29_JE1_BE1.png?66364",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Acacia",
+    "name": "Stripped Acacia Wood"
+  },
+  "minecraft:stripped_birch_log": {
+    "icon": "https://minecraft.wiki/images/Stripped_Birch_Log_%28UD%29_JE2_BE2.png?fad23",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Birch",
+    "name": "Stripped Birch Log"
+  },
+  "minecraft:stripped_birch_wood": {
+    "icon": "https://minecraft.wiki/images/Stripped_Birch_Wood_%28UD%29_JE1_BE1.png?5e5c5",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Birch",
+    "name": "Stripped Birch Wood"
+  },
+  "minecraft:stripped_cherry_log": {
+    "icon": "https://minecraft.wiki/images/Stripped_Cherry_Log_%28UD%29_JE1_BE1.png?834f9",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Cherry",
+    "name": "Stripped Cherry Log"
+  },
+  "minecraft:stripped_cherry_wood": {
+    "icon": "https://minecraft.wiki/images/Stripped_Cherry_Wood_%28UD%29_JE1_BE1.png?e0839",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Cherry",
+    "name": "Stripped Cherry Wood"
+  },
+  "minecraft:stripped_crimson_hyphae": {
+    "icon": "https://minecraft.wiki/images/Stripped_Crimson_Hyphae_%28UD%29_JE1_BE1.png?853b7",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Crimson",
+    "name": "Stripped Crimson Hyphae"
+  },
+  "minecraft:stripped_crimson_stem": {
+    "icon": "https://minecraft.wiki/images/Stripped_Crimson_Stem_%28UD%29_JE2_BE1.png?e94e8",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Crimson",
+    "name": "Stripped Crimson Stem"
+  },
+  "minecraft:stripped_dark_oak_log": {
+    "icon": "https://minecraft.wiki/images/Stripped_Dark_Oak_Log_%28UD%29_JE4_BE4.png?df59e",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Dark_Oak",
+    "name": "Dark Oak Log"
+  },
+  "minecraft:stripped_dark_oak_wood": {
+    "icon": "https://minecraft.wiki/images/Stripped_Dark_Oak_Wood_%28UD%29_JE3_BE2.png?ab596",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Dark_Oak",
+    "name": "Dark Oak Wood"
+  },
+  "minecraft:stripped_jungle_log": {
+    "icon": "https://minecraft.wiki/images/Stripped_Jungle_Log_%28UD%29_JE4_BE3.png?383df",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Jungle",
+    "name": "Stripped Jungle Log"
+  },
+  "minecraft:stripped_jungle_wood": {
+    "icon": "https://minecraft.wiki/images/Stripped_Jungle_Wood_%28UD%29_JE1_BE1.png?9244c",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Jungle",
+    "name": "Stripped Jungle Wood"
+  },
+  "minecraft:stripped_mangrove_wood": {
+    "icon": "https://minecraft.wiki/images/Stripped_Mangrove_Wood_%28UD%29_JE1_BE1.png?ef667",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Mangrove",
+    "name": "Stripped Mangrove Wood"
+  },
+  "minecraft:stripped_mangrove_log": {
+    "icon": "https://minecraft.wiki/images/Stripped_Mangrove_Log_%28UD%29_JE1_BE1.png?29997",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Mangrove",
+    "name": "Stripped Mangrove Log"
+  },
+  "minecraft:stripped_oak_log": {
+    "icon": "https://minecraft.wiki/images/Stripped_Oak_Log_%28UD%29_JE2_BE2.png?2f50d",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Oak",
+    "name": "Stripped Oak Log"
+  },
+  "minecraft:stripped_oak_wood": {
+    "icon": "https://minecraft.wiki/images/Stripped_Oak_Wood_%28UD%29_JE1_BE1.png?0563f",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Oak",
+    "name": "Stripped Oak Wood"
+  },
+  "minecraft:stripped_spruce_log": {
+    "icon": "https://minecraft.wiki/images/Stripped_Spruce_Log_%28UD%29_JE3_BE4.png?0c968",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Spruce",
+    "name": "Stripped Spruce Log"
+  },
+  "minecraft:stripped_spruce_wood": {
+    "icon": "https://minecraft.wiki/images/Stripped_Spruce_Wood_%28UD%29_JE1_BE2.png?e7eb4",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Spruce",
+    "name": "Stripped Spruce Wood"
+  },
+  "minecraft:stripped_warped_hyphae": {
+    "icon": "https://minecraft.wiki/images/Stripped_Warped_Hyphae_%28UD%29_JE1_BE1.png?9abb5",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Wood#Warped",
+    "name": "Stripped Warped Hyphae"
+  },
+  "minecraft:stripped_warped_stem": {
+    "icon": "https://minecraft.wiki/images/Stripped_Warped_Stem_%28UD%29_JE2_BE1.png?e5229",
+    "wiki_page": "https://minecraft.wiki/w/Stripped_Log#Warped",
+    "name": "Stripped Warped Stem"
+  },
+  "minecraft:warped_hyphae": {
+    "icon": "https://minecraft.wiki/images/Warped_Hyphae_%28UD%29_JE1_BE1.gif?db0fd",
+    "wiki_page": "https://minecraft.wiki/w/Wood#Warped",
+    "name": "Warped Hyphae"
+  },
+  "minecraft:warped_stem": {
+    "icon": "https://minecraft.wiki/images/Warped_Stem_%28UD%29_JE2_BE1.gif?81aee",
+    "wiki_page": "https://minecraft.wiki/w/Log#Warped",
+    "name": "Warped Stem"
+  },
+  "minecraft:acacia_planks": {
+    "icon": "https://minecraft.wiki/images/Acacia_Planks.png?bb677",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Acacia",
+    "name": "Acacia Planks"
+  },
+  "minecraft:bamboo_planks": {
+    "icon": "https://minecraft.wiki/images/Bamboo_Planks_JE2_BE2.png?0cb5e",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Bamboo",
+    "name": "Bamboo Planks"
+  },
+  "minecraft:birch_planks": {
+    "icon": "https://minecraft.wiki/images/Birch_Planks.png?c3c05",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Birch",
+    "name": "Birch Planks"
+  },
+  "minecraft:oak_planks": {
+    "icon": "https://minecraft.wiki/images/Oak_Planks.png?d9efa",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Oak",
+    "name": "Oak Planks"
+  },
+  "minecraft:spruce_planks": {
+    "icon": "https://minecraft.wiki/images/Spruce_Planks_JE4_BE2.png?5270b",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Spruce",
+    "name": "Spruce Planks"
+  },
+  "minecraft:jungle_planks": {
+    "icon": "https://minecraft.wiki/images/Jungle_Planks_JE3_BE2.png?adaef",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Jungle",
+    "name": "Jungle Planks"
+  },
+  "minecraft:dark_oak_planks": {
+    "icon": "https://minecraft.wiki/images/Dark_Oak_Planks_JE3_BE2.png?8d0a8",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Dark_Oak",
+    "name": "Dark Oak Planks"
+  },
+  "minecraft:mangrove_planks": {
+    "icon": "https://minecraft.wiki/images/Mangrove_Planks_JE1_BE1.png?7e1aa",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Mangrove",
+    "name": "Mangrove Planks"
+  },
+  "minecraft:cherry_planks": {
+    "icon": "https://minecraft.wiki/images/Cherry_Planks_JE1_BE1.png?8953c",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Cherry",
+    "name": "Cherry Planks"
+  },
+  "minecraft:pale_oak_planks": {
+    "icon": "https://minecraft.wiki/images/Pale_Oak_Planks_JE1_BE1.png?be6ae",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Pale_Oak",
+    "name": "Pale Oak Planks"
+  },
+  "minecraft:crimson_planks": {
+    "icon": "https://minecraft.wiki/images/Crimson_Planks_JE1_BE1.png?04063",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Crimson",
+    "name": "Crimson Planks"
+  },
+  "minecraft:warped_planks": {
+    "icon": "https://minecraft.wiki/images/Warped_Planks_JE1_BE1.png?9ea67",
+    "wiki_page": "https://minecraft.wiki/w/Planks#Warped",
+    "name": "Warped Planks"
+  },
+  "minecraft:deepslate": {
+    "icon": "https://minecraft.wiki/images/Deepslate_%28UD%29_JE3_BE2.png?7635f",
+    "wiki_page": "https://minecraft.wiki/w/Deepslate",
+    "name": "Deepslate"
+  },
+  "minecraft:smooth_stone": {
+    "icon": "https://minecraft.wiki/images/Smooth_Stone_JE2_BE2.png?52fd2",
+    "wiki_page": "https://minecraft.wiki/w/Smooth_Stone",
+    "name": "Smooth Stone"
+  },
+  "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+  "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+  "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+  "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+  "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+  "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+  "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
   "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
   "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
   "minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },

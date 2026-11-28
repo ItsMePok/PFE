@@ -1,6 +1,84 @@
-import { GetItemFile } from "../common.ts";
+import {
+  GetDisplayNameByIdentifier,
+  GetImageLink,
+  GetItemFile,
+  GetWikiPagePath,
+} from "../common.ts";
 import { type IndexItem } from "../types.ts";
-export { MakeStackSize, MakeRarity, MakeAttackDamage, MakeArmor };
+export {
+  MakeStackSize,
+  MakeRarity,
+  MakeAttackDamage,
+  MakeArmor,
+  MakeDurability,
+};
+
+function MakeDurability(file: string, item: IndexItem) {
+  if (!item.components.item_file_path) return file;
+  const ITEM_FILE = GetItemFile(item);
+  const DURABILITY_COMPONENT =
+    ITEM_FILE["minecraft:item"].components["minecraft:durability"];
+  const REPAIRABLE_COMPONENT =
+    ITEM_FILE["minecraft:item"].components["minecraft:repairable"];
+
+  /*
+  ### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Repairing: <a href="#enchanting" id="enchanting"></a>
+
+* Durability: <mark style="color:yellow;">251</mark>
+
+* Repairs with:
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> [Repair Core](items/cores/repair-core.md) <mark style="color:yellow;">(100%)</mark>
+  
+  */
+  if (DURABILITY_COMPONENT) {
+    file = `${file}\n### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">${DURABILITY_COMPONENT.max_durability}</mark> <a href="#durability" id="durability"></a>\n`;
+
+    if (DURABILITY_COMPONENT.damage_chance) {
+      file = `${file}\n* Damage Chance:\n  * Min: <mark style="color:yellow;">${DURABILITY_COMPONENT.damage_chance.min}%</mark>\n  * Max <mark style="color:yellow;">${DURABILITY_COMPONENT.damage_chance.max}%</mark>\n`;
+    }
+
+    if (REPAIRABLE_COMPONENT) {
+      file = `${file}\n* Repairs with:`;
+      for (const ITEMS of REPAIRABLE_COMPONENT.repair_items) {
+        for (const ITEM of ITEMS.items) {
+          if (typeof ITEM == "object") {
+            console.warn("ITEM TAG PARSING NOT SETUP");
+            continue;
+          }
+          if (
+            ITEMS.repair_amount == "q.max_durability" ||
+            ITEMS.repair_amount == "query.max_durability"
+          ) {
+            ITEMS.repair_amount = DURABILITY_COMPONENT.max_durability;
+          }
+          if (typeof ITEMS.repair_amount == "string")
+            console.warn(
+              ITEMS.repair_amount
+                .replace("q.max_durability", "")
+                .replace("query.max_durability", "")
+                .replace(/ /g, "")
+                .replace("*", ""),
+            );
+          file = `${file}\n  * <img src="${GetImageLink(ITEM)}" alt="${GetDisplayNameByIdentifier(ITEM)}." data-size="line"> <a href="${GetWikiPagePath(item.identifier, ITEM)}">${GetDisplayNameByIdentifier(ITEM)}</a> <mark style="color:yellow;">(${
+            typeof ITEMS.repair_amount == "number"
+              ? ITEMS.repair_amount
+              : (
+                  Number(
+                    ITEMS.repair_amount
+                      .replace("q.max_durability", "")
+                      .replace(/ /g, "")
+                      .replace("query.max_durability", "")
+                      .replace("*", ""),
+                  ) * DURABILITY_COMPONENT.max_durability
+                ).toFixed(0)
+          })</mark>`;
+        }
+      }
+      file = `${file}\n`;
+    }
+  }
+  return file;
+}
 
 function MakeArmor(file: string, item: IndexItem) {
   //## <img src="https://minecraft.wiki/images/Diamond_Chestplate_(item)_JE2_BE2.png?d2f93" alt="" data-size="line"> Armor: <mark style="color:yellow;">**5**</mark> <a href="#armor" id="armor"></a>

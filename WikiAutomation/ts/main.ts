@@ -9,6 +9,7 @@ import { MakeIdentifierSection } from "./pageMaking/commonComponents.ts";
 import {
   MakeArmor,
   MakeAttackDamage,
+  MakeDurability,
   MakeRarity,
   MakeStackSize,
 } from "./pageMaking/itemComponents.ts";
@@ -89,6 +90,8 @@ for (let data of index.index) {
 
   //Make Map Color:
   file = MakeMapColor(file, item);
+
+  file = MakeDurability(file, item);
 
   //Make Break Info:
   file = MakeDestroySpeed(file, item);

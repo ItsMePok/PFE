@@ -14,4 +14,16 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://minecraft.wiki/images/Diamond_Chestplate_(item)_JE2_BE2.png?d2f93" alt="" data-size="line"> Armor: <mark style="color:yellow;">12</mark> <a href="#armor" id="armor"></a>
 
+### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">3900</mark> <a href="#durability" id="durability"></a>
+
+* Damage Chance:
+  * Min: <mark style="color:yellow;">60%</mark>
+  * Max <mark style="color:yellow;">100%</mark>
+
+* Repairs with:
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(3900)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="Block of Void." data-size="line"> <a href="..\..\blocks\ore-blocks\void-block.md">Block of Void</a> <mark style="color:yellow;">(3900)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="Void Ingot." data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a> <mark style="color:yellow;">(975)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="Void Nugget." data-size="line"> <a href="..\..\items\nuggets\void-nugget.md">Void Nugget</a> <mark style="color:yellow;">(109)</mark>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -62,6 +62,16 @@ type BPItemJSON = {
       "minecraft:rarity"?: "common" | "uncommon" | "rare" | "epic";
       "minecraft:damage"?: { value: number };
       "minecraft:wearable"?: { slot: string; protection: number };
+      "minecraft:durability"?: {
+        max_durability: number;
+        damage_chance?: { max: number; min: number };
+      };
+      "minecraft:repairable": {
+        repair_items: {
+          items: string | { item_tag: string }[];
+          repair_amount: number | string;
+        }[];
+      };
     };
   };
 };
