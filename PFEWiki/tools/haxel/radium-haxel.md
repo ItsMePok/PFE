@@ -30,23 +30,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_haxel.png?raw=true" alt="" data-size="line"> [Shade Haxel](shade-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_haxel.png?raw=true" alt="" data-size="line"> <a href="shade-haxel.md">Shade Haxel</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_haxel.png?raw=true" alt="" data-size="line"> [Radium Haxel](radium-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_haxel.png?raw=true" alt="" data-size="line"> <a href="radium-haxel.md">Radium Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\items\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_haxel.png?raw=true" alt="" data-size="line"> [Shade Haxel](shade-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_haxel.png?raw=true" alt="" data-size="line"> <a href="shade-haxel.md">Shade Haxel</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
 {% endtab %}
 

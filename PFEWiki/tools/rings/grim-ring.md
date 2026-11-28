@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> [Obsidian Gem Holder](..\..\items\gem-holders\obsidian-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\obsidian-gem-holder.md">Obsidian Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_gem.png?raw=true" alt="" data-size="line"> [Grim Gem](..\..\items\gems\grim-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\grim-gem.md">Grim Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_ring.png?raw=true" alt="" data-size="line"> [Grim Ring](grim-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_ring.png?raw=true" alt="" data-size="line"> <a href="grim-ring.md">Grim Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_gem.png?raw=true" alt="" data-size="line"> [Grim Gem](..\..\items\gems\grim-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\grim-gem.md">Grim Gem</a>
 
 {% endtab %}
 

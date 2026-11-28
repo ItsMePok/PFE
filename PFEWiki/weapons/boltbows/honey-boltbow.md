@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="undefined" alt="" data-size="line"> [Honey Crossbow](..\crossbow\honey-crossbow.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="..\crossbow\honey-crossbow.md">Honey Crossbow</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/honey_boltbow.png?raw=true" alt="" data-size="line"> [Honey Boltbow](honey-boltbow.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/honey_boltbow.png?raw=true" alt="" data-size="line"> <a href="honey-boltbow.md">Honey Boltbow</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Honey Crossbow](..\crossbow\honey-crossbow.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\crossbow\honey-crossbow.md">Honey Crossbow</a>
 
-* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> [Arrow](https://minecraft.wiki/w/Arrow)
+* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Arrow">Arrow</a>
 
 {% endtab %}
 

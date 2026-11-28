@@ -28,31 +28,31 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\..\items\crafting-components\plastic.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\plastic.md">Plastic</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/pocket_knife.png?raw=true" alt="" data-size="line"> [Pocket Knife](..\..\weapons\swords\pocket-knife.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/pocket_knife.png?raw=true" alt="" data-size="line"> <a href="..\..\weapons\swords\pocket-knife.md">Pocket Knife</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> [Red Button](..\..\items\crafting-components\red-button.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\red-button.md">Red Button</a>
 
-*  <img src="https://minecraft.wiki/images/Armor_Stand_%28item%29_JE3_BE2.png?d5904" alt="" data-size="line"> [Armor Stand](https://minecraft.wiki/w/Armor_Stand)
+*  <img src="https://minecraft.wiki/images/Armor_Stand_%28item%29_JE3_BE2.png?d5904" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Armor_Stand">Armor Stand</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_remover.png?raw=true" alt="" data-size="line"> [Armor Stand Remover](armor-stand-remover.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_remover.png?raw=true" alt="" data-size="line"> <a href="armor-stand-remover.md">Armor Stand Remover</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/pocket_knife.png?raw=true" alt="" data-size="line"> [Pocket Knife](..\..\weapons\swords\pocket-knife.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/pocket_knife.png?raw=true" alt="" data-size="line"> <a href="..\..\weapons\swords\pocket-knife.md">Pocket Knife</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\..\items\crafting-components\plastic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\plastic.md">Plastic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-* <img src="https://minecraft.wiki/images/Armor_Stand_%28item%29_JE3_BE2.png?d5904" alt="" data-size="line"> [Armor Stand](https://minecraft.wiki/w/Armor_Stand)
+* <img src="https://minecraft.wiki/images/Armor_Stand_%28item%29_JE3_BE2.png?d5904" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Armor_Stand">Armor Stand</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> [Red Button](..\..\items\crafting-components\red-button.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\red-button.md">Red Button</a>
 
 {% endtab %}
 

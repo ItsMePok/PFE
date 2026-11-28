@@ -42,19 +42,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> [Honey Bricks](..\..\bricks\honey-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\honey-bricks.md">Honey Bricks</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Honey Brick Slab](honey-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="honey-brick-slab.md">Honey Brick Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> [Honey Bricks](..\..\bricks\honey-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\honey-bricks.md">Honey Bricks</a>
 
-* <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> [Honeycomb](https://minecraft.wiki/w/Honeycomb)
+* <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb">Honeycomb</a>
 
-* <img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> [Honeycomb Block](https://minecraft.wiki/w/Honeycomb_Block)
+* <img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb_Block">Honeycomb Block</a>
 
 {% endtab %}
 

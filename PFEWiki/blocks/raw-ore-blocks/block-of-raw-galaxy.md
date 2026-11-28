@@ -37,15 +37,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> [Raw Galaxy](..\..\items\raw-ore\raw-galaxy.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-galaxy.md">Raw Galaxy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](block-of-raw-galaxy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-galaxy.md">Block of Raw Galaxy</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> [Raw Galaxy](..\..\items\raw-ore\raw-galaxy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-galaxy.md">Raw Galaxy</a>
 
 {% endtab %}
 
@@ -60,15 +60,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> [Raw Galaxy Slab](..\slabs\raw-ore-slabs\raw-galaxy-slab.md)
+* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-galaxy-slab.md">Raw Galaxy Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](block-of-raw-galaxy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-galaxy.md">Block of Raw Galaxy</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Raw Galaxy Slab](..\slabs\raw-ore-slabs\raw-galaxy-slab.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-galaxy-slab.md">Raw Galaxy Slab</a>
 
 {% endtab %}
 

@@ -39,23 +39,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> [Molten Bricks](..\bricks\molten-bricks.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\molten-bricks.md">Molten Bricks</a>
 
-*  <img src="https://minecraft.wiki/images/Blast_Furnace_%28S%29_JE1.png?f1920" alt="" data-size="line"> [Blast Furnace](https://minecraft.wiki/w/Blast_Furnace)
+*  <img src="https://minecraft.wiki/images/Blast_Furnace_%28S%29_JE1.png?f1920" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blast_Furnace">Blast Furnace</a>
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedLimestone.png?raw=true" alt="" data-size="line"> [Polished Limestone](..\misc\polished-limestone.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedLimestone.png?raw=true" alt="" data-size="line"> <a href="..\misc\polished-limestone.md">Polished Limestone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AlloyForge.png?raw=true" alt="" data-size="line"> [Alloy Forge](alloy-forge.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AlloyForge.png?raw=true" alt="" data-size="line"> <a href="alloy-forge.md">Alloy Forge</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> [Molten Bricks](..\bricks\molten-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\molten-bricks.md">Molten Bricks</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedLimestone.png?raw=true" alt="" data-size="line"> [Polished Limestone](..\misc\polished-limestone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedLimestone.png?raw=true" alt="" data-size="line"> <a href="..\misc\polished-limestone.md">Polished Limestone</a>
 
-* <img src="https://minecraft.wiki/images/Blast_Furnace_%28S%29_JE1.png?f1920" alt="" data-size="line"> [Blast Furnace](https://minecraft.wiki/w/Blast_Furnace)
+* <img src="https://minecraft.wiki/images/Blast_Furnace_%28S%29_JE1.png?f1920" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blast_Furnace">Blast Furnace</a>
 
 {% endtab %}
 

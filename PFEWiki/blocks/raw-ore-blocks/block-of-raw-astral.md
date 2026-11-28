@@ -37,15 +37,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> [Raw Astral](..\..\items\raw-ore\raw-astral.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-astral.md">Raw Astral</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](block-of-raw-astral.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-astral.md">Block of Raw Astral</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> [Raw Astral](..\..\items\raw-ore\raw-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-astral.md">Raw Astral</a>
 
 {% endtab %}
 
@@ -60,15 +60,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralSlab.png?raw=true" alt="" data-size="line"> [Raw Astral Slab](..\slabs\raw-ore-slabs\raw-astral-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-astral-slab.md">Raw Astral Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](block-of-raw-astral.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-astral.md">Block of Raw Astral</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralSlab.png?raw=true" alt="" data-size="line"> [Raw Astral Slab](..\slabs\raw-ore-slabs\raw-astral-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-astral-slab.md">Raw Astral Slab</a>
 
 {% endtab %}
 

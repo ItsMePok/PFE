@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_stick.png?raw=true" alt="" data-size="line"> [Demonic Stick](..\..\items\sticks\demonic_stick.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\demonic_stick.md">Demonic Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_pickaxe.png?raw=true" alt="" data-size="line"> [Void Pickaxe](void-pickaxe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_pickaxe.png?raw=true" alt="" data-size="line"> <a href="void-pickaxe.md">Void Pickaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_void.png?raw=true" alt="" data-size="line"> [Raw Void](..\..\items\raw-ore\raw-void.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_void.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-void.md">Raw Void</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
 {% endtab %}
 

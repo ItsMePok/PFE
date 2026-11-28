@@ -37,19 +37,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> [Cut Medic](..\cut-blocks\cut-medic.md)
+* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-medic.md">Cut Medic</a>
 
-*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> [Glowstone](https://minecraft.wiki/w/Glowstone)
+*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glowstone">Glowstone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBulb.png?raw=true" alt="" data-size="line"> [Medic Bulb](medic-bulb.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBulb.png?raw=true" alt="" data-size="line"> <a href="medic-bulb.md">Medic Bulb</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> [Medic Ingot](..\..\items\ingots\medic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\medic-ingot.md">Medic Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> [Cut Medic](..\cut-blocks\cut-medic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-medic.md">Cut Medic</a>
 
 {% endtab %}
 

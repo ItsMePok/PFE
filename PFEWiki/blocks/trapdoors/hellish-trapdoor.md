@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\items\ingots\hellish-ingot.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishTrapdoor.png?raw=true" alt="" data-size="line"> [Hellish Trapdoor](hellish-trapdoor.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishTrapdoor.png?raw=true" alt="" data-size="line"> <a href="hellish-trapdoor.md">Hellish Trapdoor</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\items\ingots\hellish-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> [Block of Hellish](..\ore-blocks\hellish-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\hellish-block.md">Block of Hellish</a>
 
 {% endtab %}
 

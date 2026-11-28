@@ -30,27 +30,27 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> [Astral Ingot](..\..\items\ingots\astral-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\astral-ingot.md">Astral Ingot</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> [Block of Astral](..\..\blocks\ore-blocks\block-of-astral.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-astral.md">Block of Astral</a>
 
-*  <img src="undefined" alt="" data-size="line"> [Galactic Scythe](galaxy-scythe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="galaxy-scythe.md">Galactic Scythe</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_scythe.png?raw=true" alt="" data-size="line"> [Astral Scythe](astral-scythe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_scythe.png?raw=true" alt="" data-size="line"> <a href="astral-scythe.md">Astral Scythe</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Galactic Scythe](galaxy-scythe.md)
+* <img src="undefined" alt="" data-size="line"> <a href="galaxy-scythe.md">Galactic Scythe</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> [Block of Astral](..\..\blocks\ore-blocks\block-of-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-astral.md">Block of Astral</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> [Astral Ingot](..\..\items\ingots\astral-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\astral-ingot.md">Astral Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
 {% endtab %}
 

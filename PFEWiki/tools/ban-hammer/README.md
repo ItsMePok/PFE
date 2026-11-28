@@ -30,23 +30,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_head.png?raw=true" alt="" data-size="line"> Banished Hammer Head
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_head.png?raw=true" alt="" data-size="line"> <a href="">Banished Hammer Head</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> [Banished Stick](..\..\items\sticks\banished-stick.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\banished-stick.md">Banished Stick</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_grip.png?raw=true" alt="" data-size="line"> Banished Hammer Grip
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_grip.png?raw=true" alt="" data-size="line"> <a href="">Banished Hammer Grip</a>
 
 Outputs:
 
-* 1x <img src="undefined" alt="" data-size="line"> [Banished Hammer](README.md)
+* 1x <img src="undefined" alt="" data-size="line"> <a href="README.md">Banished Hammer</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_grip.png?raw=true" alt="" data-size="line"> Banished Hammer Grip
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_grip.png?raw=true" alt="" data-size="line"> <a href="">Banished Hammer Grip</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> [Banished Stick](..\..\items\sticks\banished-stick.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\banished-stick.md">Banished Stick</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_head.png?raw=true" alt="" data-size="line"> Banished Hammer Head
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_head.png?raw=true" alt="" data-size="line"> <a href="">Banished Hammer Head</a>
 
 {% endtab %}
 

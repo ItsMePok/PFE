@@ -39,27 +39,27 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot)
+* 4x <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Copper_Ingot">Copper Ingot</a>
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Anvil_%28N%29_BE3.png?30415" alt="" data-size="line"> [Anvil](https://minecraft.wiki/w/Anvil)
+*  <img src="https://minecraft.wiki/images/Anvil_%28N%29_BE3.png?30415" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Anvil">Anvil</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Upgrader.png?raw=true" alt="" data-size="line"> [Upgrader](upgrader.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Upgrader.png?raw=true" alt="" data-size="line"> <a href="upgrader.md">Upgrader</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot)
+* <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Copper_Ingot">Copper Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Anvil_%28N%29_BE3.png?30415" alt="" data-size="line"> [Anvil](https://minecraft.wiki/w/Anvil)
+* <img src="https://minecraft.wiki/images/Anvil_%28N%29_BE3.png?30415" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Anvil">Anvil</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
 {% endtab %}
 

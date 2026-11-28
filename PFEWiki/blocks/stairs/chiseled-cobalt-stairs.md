@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt](..\misc\chiseled-cobalt.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> <a href="..\misc\chiseled-cobalt.md">Chiseled Cobalt</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltStairs.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt Stairs](chiseled-cobalt-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltStairs.png?raw=true" alt="" data-size="line"> <a href="chiseled-cobalt-stairs.md">Chiseled Cobalt Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt](..\misc\chiseled-cobalt.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> <a href="..\misc\chiseled-cobalt.md">Chiseled Cobalt</a>
 
 {% endtab %}
 

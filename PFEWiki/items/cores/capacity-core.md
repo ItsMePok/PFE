@@ -28,23 +28,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="upgrade-core.md">Upgrade Core</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\ingots\cobalt-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\ingots\onyx-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\onyx-ingot.md">Onyx Ingot</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/capacity_core.png?raw=true" alt="" data-size="line"> [Capacity Core](capacity-core.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/capacity_core.png?raw=true" alt="" data-size="line"> <a href="capacity-core.md">Capacity Core</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="upgrade-core.md">Upgrade Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\onyx-ingot.md">Onyx Ingot</a>
 
 {% endtab %}
 

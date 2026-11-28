@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> [Radium Bricks](..\..\bricks\radium-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\radium-bricks.md">Radium Bricks</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Radium Bricks Slab](radium-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="radium-brick-slab.md">Radium Bricks Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\ore-blocks\block-of-radium.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\..\items\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> [Radium Bricks](..\..\bricks\radium-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\radium-bricks.md">Radium Bricks</a>
 
 {% endtab %}
 

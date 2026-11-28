@@ -28,21 +28,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://minecraft.wiki/images/Block_of_Iron_JE4_BE3.png?18948" alt="" data-size="line"> [Block of Iron](https://minecraft.wiki/w/Block_of_Iron)
+* 5x <img src="https://minecraft.wiki/images/Block_of_Iron_JE4_BE3.png?18948" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Iron">Block of Iron</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/iron_upgrader.png?raw=true" alt="" data-size="line"> [Iron Upgrader](iron-upgrader.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/iron_upgrader.png?raw=true" alt="" data-size="line"> <a href="iron-upgrader.md">Iron Upgrader</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Raw_Iron_JE3_BE2.png?de3cd" alt="" data-size="line"> [Raw Iron](https://minecraft.wiki/w/Raw_Iron)
+* <img src="https://minecraft.wiki/images/Raw_Iron_JE3_BE2.png?de3cd" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Raw_Iron">Raw Iron</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
 {% endtab %}
 

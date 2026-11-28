@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](..\raw-ore-blocks\block-of-raw-demonic.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-demonic.md">Block of Raw Demonic</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicStairs.png?raw=true" alt="" data-size="line"> [Raw Demonic Stairs](raw-demonic-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicStairs.png?raw=true" alt="" data-size="line"> <a href="raw-demonic-stairs.md">Raw Demonic Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](..\raw-ore-blocks\block-of-raw-demonic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-demonic.md">Block of Raw Demonic</a>
 
 {% endtab %}
 

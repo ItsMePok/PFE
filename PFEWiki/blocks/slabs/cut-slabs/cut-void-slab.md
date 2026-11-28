@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> [Cut Void](..\..\cut-blocks\cut-void.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-void.md">Cut Void</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidSlab.png?raw=true" alt="" data-size="line"> [Cut Void Slab](cut-void-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidSlab.png?raw=true" alt="" data-size="line"> <a href="cut-void-slab.md">Cut Void Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\..\items\ingots\void-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> [Cut Void](..\..\cut-blocks\cut-void.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-void.md">Cut Void</a>
 
 {% endtab %}
 

@@ -28,15 +28,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\ingots\demonic-ingot.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\demonic-ingot.md">Demonic Ingot</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_stick.png?raw=true" alt="" data-size="line"> [Demonic Stick](demonic_stick.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_stick.png?raw=true" alt="" data-size="line"> <a href="demonic_stick.md">Demonic Stick</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\ingots\demonic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\demonic-ingot.md">Demonic Ingot</a>
 
 {% endtab %}
 

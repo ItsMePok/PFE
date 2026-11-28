@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="" data-size="line"> [Cut Death](..\..\cut-blocks\cut-death.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-death.md">Cut Death</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeathSlab.png?raw=true" alt="" data-size="line"> [Cut Death Slab](cut-death-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeathSlab.png?raw=true" alt="" data-size="line"> <a href="cut-death-slab.md">Cut Death Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> [Death Ingot](..\..\..\items\ingots\death-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\death-ingot.md">Death Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="" data-size="line"> [Cut Death](..\..\cut-blocks\cut-death.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-death.md">Cut Death</a>
 
 {% endtab %}
 

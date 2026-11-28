@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\items\ingots\radium-ingot.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_scythe.png?raw=true" alt="" data-size="line"> [Shade Scythe](shade-scythe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_scythe.png?raw=true" alt="" data-size="line"> <a href="shade-scythe.md">Shade Scythe</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Radium Scythe](radium-scythe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="radium-scythe.md">Radium Scythe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\items\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
 {% endtab %}
 

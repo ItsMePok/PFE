@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> [Radium Bricks](..\bricks\radium-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\radium-bricks.md">Radium Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBrickStairs.png?raw=true" alt="" data-size="line"> [Radium Brick Stairs](radium-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBrickStairs.png?raw=true" alt="" data-size="line"> <a href="radium-brick-stairs.md">Radium Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> [Radium Bricks](..\bricks\radium-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\radium-bricks.md">Radium Bricks</a>
 
 {% endtab %}
 

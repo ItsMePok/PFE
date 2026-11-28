@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://minecraft.wiki/images/Amethyst_Shard_JE2_BE1.png?56555" alt="" data-size="line"> [Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)
+* 2x <img src="https://minecraft.wiki/images/Amethyst_Shard_JE2_BE1.png?56555" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Amethyst_Shard">Amethyst Shard</a>
 
-* 2x <img src="https://minecraft.wiki/images/Block_of_Amethyst_JE3_BE1.png?14501" alt="" data-size="line"> [Block of Amethyst](https://minecraft.wiki/w/Block_of_Amethyst)
+* 2x <img src="https://minecraft.wiki/images/Block_of_Amethyst_JE3_BE1.png?14501" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Amethyst">Block of Amethyst</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_scythe.png?raw=true" alt="" data-size="line"> [Netherite Scythe](netherite-scythe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_scythe.png?raw=true" alt="" data-size="line"> <a href="netherite-scythe.md">Netherite Scythe</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_scythe.png?raw=true" alt="" data-size="line"> [Creedite Scythe](amethyst-scythe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_scythe.png?raw=true" alt="" data-size="line"> <a href="amethyst-scythe.md">Creedite Scythe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_scythe.png?raw=true" alt="" data-size="line"> [Netherite Scythe](netherite-scythe.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_scythe.png?raw=true" alt="" data-size="line"> <a href="netherite-scythe.md">Netherite Scythe</a>
 
-* <img src="https://minecraft.wiki/images/Amethyst_Shard_JE2_BE1.png?56555" alt="" data-size="line"> [Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)
+* <img src="https://minecraft.wiki/images/Amethyst_Shard_JE2_BE1.png?56555" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Amethyst_Shard">Amethyst Shard</a>
 
 {% endtab %}
 

@@ -23,15 +23,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\ingots\radium-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\radium-ingot.md">Radium Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_nugget.png?raw=true" alt="" data-size="line"> [Radium Nugget](radium-nugget.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_nugget.png?raw=true" alt="" data-size="line"> <a href="radium-nugget.md">Radium Nugget</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\radium-ingot.md">Radium Ingot</a>
 
 {% endtab %}
 

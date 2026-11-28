@@ -30,15 +30,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 7x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* 7x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/stone_leggings.png?raw=true" alt="" data-size="line"> [Cobblestone Leggings](stone-leggings.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/stone_leggings.png?raw=true" alt="" data-size="line"> <a href="stone-leggings.md">Cobblestone Leggings</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
 {% endtab %}
 

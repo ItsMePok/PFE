@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> [Holy Ingot](..\..\items\ingots\holy-ingot.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\holy-ingot.md">Holy Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyDrain.png?raw=true" alt="" data-size="line"> [Holy Drain](holy-drain.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyDrain.png?raw=true" alt="" data-size="line"> <a href="holy-drain.md">Holy Drain</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> [Holy Ingot](..\..\items\ingots\holy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\holy-ingot.md">Holy Ingot</a>
 
 {% endtab %}
 

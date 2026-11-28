@@ -37,19 +37,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> [Cut Void](..\cut-blocks\cut-void.md)
+* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-void.md">Cut Void</a>
 
-*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> [Glowstone](https://minecraft.wiki/w/Glowstone)
+*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glowstone">Glowstone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBulb.png?raw=true" alt="" data-size="line"> [Void Bulb](void-bulb.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBulb.png?raw=true" alt="" data-size="line"> <a href="void-bulb.md">Void Bulb</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> [Cut Void](..\cut-blocks\cut-void.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-void.md">Cut Void</a>
 
 {% endtab %}
 

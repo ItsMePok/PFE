@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\..\items\gem-holders\golden-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/aqua_gem.png?raw=true" alt="" data-size="line"> [Aqua Gem](..\..\items\gems\aqua-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/aqua_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\aqua-gem.md">Aqua Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/aqua_ring.png?raw=true" alt="" data-size="line"> [Aqua Ring](aqua-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/aqua_ring.png?raw=true" alt="" data-size="line"> <a href="aqua-ring.md">Aqua Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/aqua_gem.png?raw=true" alt="" data-size="line"> [Aqua Gem](..\..\items\gems\aqua-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/aqua_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\aqua-gem.md">Aqua Gem</a>
 
 {% endtab %}
 

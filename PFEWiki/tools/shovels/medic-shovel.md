@@ -30,19 +30,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> [Medic Ingot](..\..\items\ingots\medic-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\medic-ingot.md">Medic Ingot</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_stick.png?raw=true" alt="" data-size="line"> [Godly Stick](..\..\items\sticks\godly_stick.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\godly_stick.md">Godly Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_shovel.png?raw=true" alt="" data-size="line"> [Medic Shovel](medic-shovel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_shovel.png?raw=true" alt="" data-size="line"> <a href="medic-shovel.md">Medic Shovel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_stick.png?raw=true" alt="" data-size="line"> [Godly Stick](..\..\items\sticks\godly_stick.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\godly_stick.md">Godly Stick</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> [Medic Ingot](..\..\items\ingots\medic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\medic-ingot.md">Medic Ingot</a>
 
 {% endtab %}
 

@@ -28,25 +28,25 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](shade-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="shade-ingot.md">Shade Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](molten-slimeball.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> <a href="molten-slimeball.md">Molten Slimeball</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> [Astral Ingot](astral-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> <a href="astral-ingot.md">Astral Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](radium-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="radium-ingot.md">Radium Ingot</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="shade-ingot.md">Shade Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> [Astral Ingot](astral-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> <a href="astral-ingot.md">Astral Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> [Block of Astral](..\..\blocks\ore-blocks\block-of-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-astral.md">Block of Astral</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Shade](..\..\blocks\ore-blocks\block-of-shade.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-shade.md">Block of Shade</a>
 
 {% endtab %}
 
@@ -61,15 +61,15 @@ Recipe can be unlocked with:
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](radium-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="radium-ingot.md">Radium Ingot</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
 {% endtab %}
 
@@ -80,15 +80,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_nugget.png?raw=true" alt="" data-size="line"> [Radium Nugget](..\nuggets\radium-nugget.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_nugget.png?raw=true" alt="" data-size="line"> <a href="..\nuggets\radium-nugget.md">Radium Nugget</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](radium-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="radium-ingot.md">Radium Ingot</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_nugget.png?raw=true" alt="" data-size="line"> [Radium Nugget](..\nuggets\radium-nugget.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_nugget.png?raw=true" alt="" data-size="line"> <a href="..\nuggets\radium-nugget.md">Radium Nugget</a>
 
 {% endtab %}
 

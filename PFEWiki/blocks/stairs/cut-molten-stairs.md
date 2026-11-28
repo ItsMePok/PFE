@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> [Cut Molten](..\cut-blocks\cut-molten.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-molten.md">Cut Molten</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenStairs.png?raw=true" alt="" data-size="line"> [Cut Molten Stairs](cut-molten-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenStairs.png?raw=true" alt="" data-size="line"> <a href="cut-molten-stairs.md">Cut Molten Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> [Cut Molten](..\cut-blocks\cut-molten.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-molten.md">Cut Molten</a>
 
 {% endtab %}
 

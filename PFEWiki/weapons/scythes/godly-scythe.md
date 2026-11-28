@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Godly](..\..\blocks\ore-blocks\godly-block.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\godly-block.md">Block of Godly</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_scythe.png?raw=true" alt="" data-size="line"> [Holy Scythe](holy-scythe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_scythe.png?raw=true" alt="" data-size="line"> <a href="holy-scythe.md">Holy Scythe</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_scythe.png?raw=true" alt="" data-size="line"> [Godly Scythe](godly-scythe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_scythe.png?raw=true" alt="" data-size="line"> <a href="godly-scythe.md">Godly Scythe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_scythe.png?raw=true" alt="" data-size="line"> [Holy Scythe](holy-scythe.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_scythe.png?raw=true" alt="" data-size="line"> <a href="holy-scythe.md">Holy Scythe</a>
 
 {% endtab %}
 

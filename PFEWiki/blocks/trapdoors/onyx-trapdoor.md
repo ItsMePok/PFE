@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxTrapdoor.png?raw=true" alt="" data-size="line"> [Onyx Trapdoor](onyx-trapdoor.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxTrapdoor.png?raw=true" alt="" data-size="line"> <a href="onyx-trapdoor.md">Onyx Trapdoor</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Onyx](..\ore-blocks\block-of-onyx.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-onyx.md">Block of Onyx</a>
 
 {% endtab %}
 

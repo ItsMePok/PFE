@@ -28,21 +28,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Shade](..\..\blocks\ore-blocks\block-of-shade.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-shade.md">Block of Shade</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](..\..\items\sticks\onyx-shaft.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\onyx-shaft.md">Onyx Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_upgrader.png?raw=true" alt="" data-size="line"> [Shade Upgrader](shade-upgrader.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_upgrader.png?raw=true" alt="" data-size="line"> <a href="shade-upgrader.md">Shade Upgrader</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_shade.png?raw=true" alt="" data-size="line"> [Raw Shade](..\..\items\raw-ore\raw-shade.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_shade.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-shade.md">Raw Shade</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
 {% endtab %}
 

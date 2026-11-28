@@ -28,33 +28,33 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/med_gem.png?raw=true" alt="" data-size="line"> [Med Gem](..\..\items\gems\med-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/med_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\med-gem.md">Med Gem</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> [Medic Ingot](..\..\items\ingots\medic-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\medic-ingot.md">Medic Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> [Necromancer Staff](necromancer-staff.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> <a href="necromancer-staff.md">Necromancer Staff</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/purifier.png?raw=true" alt="" data-size="line"> [Purifier](purifier.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/purifier.png?raw=true" alt="" data-size="line"> <a href="purifier.md">Purifier</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> [Necromancer Staff](necromancer-staff.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> <a href="necromancer-staff.md">Necromancer Staff</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> [Medic Ingot](..\..\items\ingots\medic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\medic-ingot.md">Medic Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/med_gem.png?raw=true" alt="" data-size="line"> [Med Gem](..\..\items\gems\med-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/med_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\med-gem.md">Med Gem</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> [Necromancer Staff](necromancer-staff.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> <a href="necromancer-staff.md">Necromancer Staff</a>
 
 {% endtab %}
 

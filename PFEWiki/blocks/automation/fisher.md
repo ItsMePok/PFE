@@ -39,23 +39,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Cobweb_JE7_BE4.png?dc40f" alt="" data-size="line"> [Cobweb](https://minecraft.wiki/w/Cobweb)
+*  <img src="https://minecraft.wiki/images/Cobweb_JE7_BE4.png?dc40f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobweb">Cobweb</a>
 
-*  <img src="https://minecraft.wiki/images/Fishing_Rod_JE2_BE2.png?4862d" alt="" data-size="line"> [Fishing Rod](https://minecraft.wiki/w/Fishing_Rod)
+*  <img src="https://minecraft.wiki/images/Fishing_Rod_JE2_BE2.png?4862d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Fishing_Rod">Fishing Rod</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Fisher.png?raw=true" alt="" data-size="line"> [Fisher](fisher.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Fisher.png?raw=true" alt="" data-size="line"> <a href="fisher.md">Fisher</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Cobweb_JE7_BE4.png?dc40f" alt="" data-size="line"> [Cobweb](https://minecraft.wiki/w/Cobweb)
+* <img src="https://minecraft.wiki/images/Cobweb_JE7_BE4.png?dc40f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobweb">Cobweb</a>
 
-* <img src="https://minecraft.wiki/images/Fishing_Rod_JE2_BE2.png?4862d" alt="" data-size="line"> [Fishing Rod](https://minecraft.wiki/w/Fishing_Rod)
+* <img src="https://minecraft.wiki/images/Fishing_Rod_JE2_BE2.png?4862d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Fishing_Rod">Fishing Rod</a>
 
 {% endtab %}
 

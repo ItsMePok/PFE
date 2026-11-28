@@ -37,15 +37,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\..\items\ingots\demonic-ingot.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\demonic-ingot.md">Demonic Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Demonic](demonic-block.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBlock.png?raw=true" alt="" data-size="line"> <a href="demonic-block.md">Block of Demonic</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\..\items\ingots\demonic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\demonic-ingot.md">Demonic Ingot</a>
 
 {% endtab %}
 

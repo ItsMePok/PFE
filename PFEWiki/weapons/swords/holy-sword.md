@@ -30,29 +30,29 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> [Holy Ingot](..\..\items\ingots\holy-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\holy-ingot.md">Holy Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_stick.png?raw=true" alt="" data-size="line"> [Godly Stick](..\..\items\sticks\godly_stick.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\godly_stick.md">Godly Stick</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_sword.png?raw=true" alt="" data-size="line"> [Onyx Sword](onyx-sword.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_sword.png?raw=true" alt="" data-size="line"> <a href="onyx-sword.md">Onyx Sword</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_sword.png?raw=true" alt="" data-size="line"> [Holy Sword](holy-sword.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_sword.png?raw=true" alt="" data-size="line"> <a href="holy-sword.md">Holy Sword</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_sword.png?raw=true" alt="" data-size="line"> [Onyx Sword](onyx-sword.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_sword.png?raw=true" alt="" data-size="line"> <a href="onyx-sword.md">Onyx Sword</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> [Holy Ingot](..\..\items\ingots\holy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\holy-ingot.md">Holy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_nugget.png?raw=true" alt="" data-size="line"> [Holy Nugget](..\..\items\nuggets\holy-nugget.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_nugget.png?raw=true" alt="" data-size="line"> <a href="..\..\items\nuggets\holy-nugget.md">Holy Nugget</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="" data-size="line"> [Block of Holy](..\..\blocks\ore-blocks\holy-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\holy-block.md">Block of Holy</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_holy.png?raw=true" alt="" data-size="line"> [Raw Holy](..\..\items\raw-ore\raw-holy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_holy.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-holy.md">Raw Holy</a>
 
 {% endtab %}
 

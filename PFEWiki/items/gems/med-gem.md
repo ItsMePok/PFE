@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png?09478" alt="" data-size="line"> [Block of Gold](https://minecraft.wiki/w/Block_of_Gold)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png?09478" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Gold">Block of Gold</a>
 
-* 4x <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> [Glowstone](https://minecraft.wiki/w/Glowstone)
+* 4x <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glowstone">Glowstone</a>
 
-*  <img src="https://minecraft.wiki/images/Beacon_JE6_BE2.png?684bf" alt="" data-size="line"> [Beacon](https://minecraft.wiki/w/Beacon)
+*  <img src="https://minecraft.wiki/images/Beacon_JE6_BE2.png?684bf" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Beacon">Beacon</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/med_gem.png?raw=true" alt="" data-size="line"> [Med Gem](med-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/med_gem.png?raw=true" alt="" data-size="line"> <a href="med-gem.md">Med Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\gem-holders\golden-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
 {% endtab %}
 

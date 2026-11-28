@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\..\items\gem-holders\golden-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> [Rain Gem](..\..\items\gems\rain-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\rain-gem.md">Rain Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_ring.png?raw=true" alt="" data-size="line"> [Rain Ring](rain-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_ring.png?raw=true" alt="" data-size="line"> <a href="rain-ring.md">Rain Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> [Rain Gem](..\..\items\gems\rain-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\rain-gem.md">Rain Gem</a>
 
 {% endtab %}
 

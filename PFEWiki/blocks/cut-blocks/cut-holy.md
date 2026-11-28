@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="" data-size="line"> [Block of Holy](..\ore-blocks\holy-block.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\holy-block.md">Block of Holy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> [Cut Holy](cut-holy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> <a href="cut-holy.md">Cut Holy</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> [Holy Ingot](..\..\items\ingots\holy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\holy-ingot.md">Holy Ingot</a>
 
 {% endtab %}
 
@@ -59,15 +59,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolySlab.png?raw=true" alt="" data-size="line"> [Cut Holy Slab](..\slabs\cut-slabs\cut-holy-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolySlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-holy-slab.md">Cut Holy Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> [Cut Holy](cut-holy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> <a href="cut-holy.md">Cut Holy</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolySlab.png?raw=true" alt="" data-size="line"> [Cut Holy Slab](..\slabs\cut-slabs\cut-holy-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolySlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-holy-slab.md">Cut Holy Slab</a>
 
 {% endtab %}
 

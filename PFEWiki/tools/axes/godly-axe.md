@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](..\..\items\sticks\onyx-shaft.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\onyx-shaft.md">Onyx Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_axe.png?raw=true" alt="" data-size="line"> [Godly Axe](godly-axe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_axe.png?raw=true" alt="" data-size="line"> <a href="godly-axe.md">Godly Axe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_godly.png?raw=true" alt="" data-size="line"> [Raw Godly](..\..\items\raw-ore\raw-godly.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_godly.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-godly.md">Raw Godly</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
 {% endtab %}
 

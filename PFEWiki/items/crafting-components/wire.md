@@ -28,21 +28,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](plastic.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="plastic.md">Plastic</a>
 
-* 3x <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot)
+* 3x <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Copper_Ingot">Copper Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> [Wire](wire.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> <a href="wire.md">Wire</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](plastic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="plastic.md">Plastic</a>
 
-* <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot)
+* <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Copper_Ingot">Copper Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="electric-component.md">Electric Component</a>
 
 {% endtab %}
 

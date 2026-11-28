@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> [Death Bricks](..\..\bricks\death-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\death-bricks.md">Death Bricks</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Death Bricks Slab](death-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="death-brick-slab.md">Death Bricks Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBlock.png?raw=true" alt="" data-size="line"> [Block of Death](..\..\ore-blocks\block-of-death.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\block-of-death.md">Block of Death</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> [Death Ingot](..\..\..\items\ingots\death-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\death-ingot.md">Death Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> [Death Bricks](..\..\bricks\death-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\death-bricks.md">Death Bricks</a>
 
 {% endtab %}
 

@@ -35,15 +35,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\..\blocks\ore-blocks\galaxy-block.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](galaxy-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="galaxy-ingot.md">Galaxy Ingot</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\..\blocks\ore-blocks\galaxy-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
 {% endtab %}
 
@@ -70,15 +70,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_nugget.png?raw=true" alt="" data-size="line"> [Galaxy Nugget](..\nuggets\galaxy-nugget.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_nugget.png?raw=true" alt="" data-size="line"> <a href="..\nuggets\galaxy-nugget.md">Galaxy Nugget</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](galaxy-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="galaxy-ingot.md">Galaxy Ingot</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_nugget.png?raw=true" alt="" data-size="line"> [Galaxy Nugget](..\nuggets\galaxy-nugget.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_nugget.png?raw=true" alt="" data-size="line"> <a href="..\nuggets\galaxy-nugget.md">Galaxy Nugget</a>
 
 {% endtab %}
 

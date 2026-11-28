@@ -29,15 +29,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://minecraft.wiki/images/Cactus_BE4.png?9ff95" alt="" data-size="line"> [Cactus](https://minecraft.wiki/w/Cactus)
+* 5x <img src="https://minecraft.wiki/images/Cactus_BE4.png?9ff95" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cactus">Cactus</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cactus_helmet.png?raw=true" alt="" data-size="line"> [Cactus Helmet](cactus-helmet.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cactus_helmet.png?raw=true" alt="" data-size="line"> <a href="cactus-helmet.md">Cactus Helmet</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Cactus_BE4.png?9ff95" alt="" data-size="line"> [Cactus](https://minecraft.wiki/w/Cactus)
+* <img src="https://minecraft.wiki/images/Cactus_BE4.png?9ff95" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cactus">Cactus</a>
 
 {% endtab %}
 

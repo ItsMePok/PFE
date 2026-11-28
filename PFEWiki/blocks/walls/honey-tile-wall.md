@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> [Honey Tiles](..\misc\honey-tiles.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="..\misc\honey-tiles.md">Honey Tiles</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileWall.png?raw=true" alt="" data-size="line"> [Honey Tile Wall](honey-tile-wall.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileWall.png?raw=true" alt="" data-size="line"> <a href="honey-tile-wall.md">Honey Tile Wall</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> [Honey Bricks](..\bricks\honey-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\honey-bricks.md">Honey Bricks</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> [Honey Tiles](..\misc\honey-tiles.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="..\misc\honey-tiles.md">Honey Tiles</a>
 
 {% endtab %}
 

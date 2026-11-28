@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](..\..\items\sticks\onyx-shaft.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\onyx-shaft.md">Onyx Stick</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Radium Battleaxe](radium-battlaxe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="radium-battlaxe.md">Radium Battleaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\items\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](..\..\items\sticks\onyx-shaft.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\onyx-shaft.md">Onyx Stick</a>
 
 {% endtab %}
 

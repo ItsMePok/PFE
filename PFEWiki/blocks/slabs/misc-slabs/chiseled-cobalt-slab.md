@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt](..\..\misc\chiseled-cobalt.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\chiseled-cobalt.md">Chiseled Cobalt</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltSlab.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt Slab](chiseled-cobalt-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltSlab.png?raw=true" alt="" data-size="line"> <a href="chiseled-cobalt-slab.md">Chiseled Cobalt Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Cobalt](..\..\ore-blocks\cobalt-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\cobalt-block.md">Block of Cobalt</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt](..\..\misc\chiseled-cobalt.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\chiseled-cobalt.md">Chiseled Cobalt</a>
 
 {% endtab %}
 

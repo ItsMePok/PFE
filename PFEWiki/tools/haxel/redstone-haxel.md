@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> [Block of Redstone](https://minecraft.wiki/w/Block_of_Redstone)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Redstone">Block of Redstone</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-*  <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+*  <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/redstone_haxel.png?raw=true" alt="" data-size="line"> [Redstone Haxel](redstone-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/redstone_haxel.png?raw=true" alt="" data-size="line"> <a href="redstone-haxel.md">Redstone Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
-* <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> [Block of Redstone](https://minecraft.wiki/w/Block_of_Redstone)
+* <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Redstone">Block of Redstone</a>
 
 {% endtab %}
 

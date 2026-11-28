@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxDrain.png?raw=true" alt="" data-size="line"> [Onyx Drain](onyx-drain.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxDrain.png?raw=true" alt="" data-size="line"> <a href="onyx-drain.md">Onyx Drain</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
 {% endtab %}
 

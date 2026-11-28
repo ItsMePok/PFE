@@ -44,17 +44,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="" data-size="line"> [Astral Bricks](..\bricks\astral-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\astral-bricks.md">Astral Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBrickWall.png?raw=true" alt="" data-size="line"> [Astral Brick Wall](astral-brick-wall.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBrickWall.png?raw=true" alt="" data-size="line"> <a href="astral-brick-wall.md">Astral Brick Wall</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> [Block of Astral](..\ore-blocks\block-of-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-astral.md">Block of Astral</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="" data-size="line"> [Astral Bricks](..\bricks\astral-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\astral-bricks.md">Astral Bricks</a>
 
 {% endtab %}
 

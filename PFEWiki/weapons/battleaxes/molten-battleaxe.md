@@ -30,25 +30,25 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBlock.png?raw=true" alt="" data-size="line"> [Block of Molten](..\..\blocks\ore-blocks\block-of-molten.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-molten.md">Block of Molten</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](..\..\items\sticks\onyx-shaft.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\onyx-shaft.md">Onyx Stick</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_battleaxe.png?raw=true" alt="" data-size="line"> [Demonic Battleaxe](demonic-battlaxe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_battleaxe.png?raw=true" alt="" data-size="line"> <a href="demonic-battlaxe.md">Demonic Battleaxe</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Molten Battleaxe](molten-battleaxe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="molten-battleaxe.md">Molten Battleaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](..\..\items\ingots\molten-slimeball.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\molten-slimeball.md">Molten Slimeball</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBlock.png?raw=true" alt="" data-size="line"> [Block of Molten](..\..\blocks\ore-blocks\block-of-molten.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-molten.md">Block of Molten</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_battleaxe.png?raw=true" alt="" data-size="line"> [Demonic Battleaxe](demonic-battlaxe.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_battleaxe.png?raw=true" alt="" data-size="line"> <a href="demonic-battlaxe.md">Demonic Battleaxe</a>
 
 {% endtab %}
 

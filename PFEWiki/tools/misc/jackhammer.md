@@ -28,33 +28,33 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\..\items\crafting-components\plastic.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\plastic.md">Plastic</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> [Banished Star x4](..\..\items\banished-stars\banished-star-x4.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x4.md">Banished Star x4</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> [Wire](..\..\items\crafting-components\wire.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\wire.md">Wire</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> [Magnet Core](..\..\items\cores\magnet-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\magnet-core.md">Magnet Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> [Death Ingot](..\..\items\ingots\death-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\death-ingot.md">Death Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/jackhammer.png?raw=true" alt="" data-size="line"> [Jackhammer](jackhammer.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/jackhammer.png?raw=true" alt="" data-size="line"> <a href="jackhammer.md">Jackhammer</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> [Death Ingot](..\..\items\ingots\death-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\death-ingot.md">Death Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](..\..\items\banished-stars\banished-star.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star.md">Banished Star</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\..\items\crafting-components\plastic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\plastic.md">Plastic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> [Magnet Core](..\..\items\cores\magnet-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\magnet-core.md">Magnet Core</a>
 
 {% endtab %}
 

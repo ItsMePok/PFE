@@ -28,31 +28,31 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="" data-size="line"> [Panic Button](..\misc\panic-button.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="" data-size="line"> <a href="..\misc\panic-button.md">Panic Button</a>
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_ring.png?raw=true" alt="" data-size="line"> [Kapow Ring](kapow-ring.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_ring.png?raw=true" alt="" data-size="line"> <a href="kapow-ring.md">Kapow Ring</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x5.png?raw=true" alt="" data-size="line"> [Banished Star x5](..\..\items\banished-stars\banished-star-x5.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x5.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x5.md">Banished Star x5</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nuke_ring.png?raw=true" alt="" data-size="line"> [Nuke Ring](nuke-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nuke_ring.png?raw=true" alt="" data-size="line"> <a href="nuke-ring.md">Nuke Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="" data-size="line"> [Panic Button](..\misc\panic-button.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="" data-size="line"> <a href="..\misc\panic-button.md">Panic Button</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_ring.png?raw=true" alt="" data-size="line"> [Kapow Ring](kapow-ring.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_ring.png?raw=true" alt="" data-size="line"> <a href="kapow-ring.md">Kapow Ring</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](..\..\items\banished-stars\banished-star.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star.md">Banished Star</a>
 
 {% endtab %}
 

@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> [Cut Radium](..\..\cut-blocks\cut-radium.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-radium.md">Cut Radium</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadiumSlab.png?raw=true" alt="" data-size="line"> [Cut Radium Slab](cut-radium-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadiumSlab.png?raw=true" alt="" data-size="line"> <a href="cut-radium-slab.md">Cut Radium Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\..\items\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> [Cut Radium](..\..\cut-blocks\cut-radium.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-radium.md">Cut Radium</a>
 
 {% endtab %}
 

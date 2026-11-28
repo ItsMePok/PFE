@@ -28,23 +28,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> [Honeycomb](https://minecraft.wiki/w/Honeycomb)
+* 3x <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb">Honeycomb</a>
 
-*  <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+*  <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
-* 2x <img src="https://minecraft.wiki/images/String_JE2_BE2.png?25d69" alt="" data-size="line"> [String](https://minecraft.wiki/w/String)
+* 2x <img src="https://minecraft.wiki/images/String_JE2_BE2.png?25d69" alt="" data-size="line"> <a href="https://minecraft.wiki/w/String">String</a>
 
-*  <img src="https://minecraft.wiki/images/Tripwire_Hook_%28S%29_BE2.png?70146" alt="" data-size="line"> [Tripwire Hook](https://minecraft.wiki/w/Tripwire_Hook)
+*  <img src="https://minecraft.wiki/images/Tripwire_Hook_%28S%29_BE2.png?70146" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Tripwire_Hook">Tripwire Hook</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Honey Crossbow](honey-crossbow.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="honey-crossbow.md">Honey Crossbow</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> [Honeycomb](https://minecraft.wiki/w/Honeycomb)
+* <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb">Honeycomb</a>
 
-* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> [Arrow](https://minecraft.wiki/w/Arrow)
+* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Arrow">Arrow</a>
 
 {% endtab %}
 

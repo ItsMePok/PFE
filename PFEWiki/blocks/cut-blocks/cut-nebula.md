@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="" data-size="line"> [Block of Nebula](..\ore-blocks\block-of-nebula.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-nebula.md">Block of Nebula</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="" data-size="line"> [Cut Nebula](cut-nebula.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="" data-size="line"> <a href="cut-nebula.md">Cut Nebula</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\..\items\ingots\nebula-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\nebula-ingot.md">Nebula Ingot</a>
 
 {% endtab %}
 
@@ -59,15 +59,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaSlab.png?raw=true" alt="" data-size="line"> [Cut Nebula Slab](..\slabs\cut-slabs\cut-nebula-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-nebula-slab.md">Cut Nebula Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="" data-size="line"> [Cut Nebula](cut-nebula.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="" data-size="line"> <a href="cut-nebula.md">Cut Nebula</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaSlab.png?raw=true" alt="" data-size="line"> [Cut Nebula Slab](..\slabs\cut-slabs\cut-nebula-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-nebula-slab.md">Cut Nebula Slab</a>
 
 {% endtab %}
 

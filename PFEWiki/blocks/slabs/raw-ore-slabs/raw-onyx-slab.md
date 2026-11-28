@@ -36,21 +36,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Onyx](..\..\raw-ore-blocks\block-of-raw-onyx.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-onyx.md">Block of Raw Onyx</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxSlab.png?raw=true" alt="" data-size="line"> [Raw Onyx Slab](raw-onyx-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxSlab.png?raw=true" alt="" data-size="line"> <a href="raw-onyx-slab.md">Raw Onyx Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Onyx](..\..\ore-blocks\block-of-onyx.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\block-of-onyx.md">Block of Onyx</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Onyx](..\..\raw-ore-blocks\block-of-raw-onyx.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-onyx.md">Block of Raw Onyx</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_onyx.png?raw=true" alt="" data-size="line"> [Raw Onyx](..\..\..\items\raw-ore\raw-onyx.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_onyx.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-onyx.md">Raw Onyx</a>
 
 {% endtab %}
 

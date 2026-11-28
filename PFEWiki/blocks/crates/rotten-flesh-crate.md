@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Rotten_Flesh_JE3_BE2.png?023cb" alt="" data-size="line"> [Rotten Flesh](https://minecraft.wiki/w/Rotten_Flesh)
+* 8x <img src="https://minecraft.wiki/images/Rotten_Flesh_JE3_BE2.png?023cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Rotten_Flesh">Rotten Flesh</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RottenFleshCrate.png?raw=true" alt="" data-size="line"> [Rotten Flesh Crate](rotten-flesh-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RottenFleshCrate.png?raw=true" alt="" data-size="line"> <a href="rotten-flesh-crate.md">Rotten Flesh Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Rotten_Flesh_JE3_BE2.png?023cb" alt="" data-size="line"> [Rotten Flesh](https://minecraft.wiki/w/Rotten_Flesh)
+* <img src="https://minecraft.wiki/images/Rotten_Flesh_JE3_BE2.png?023cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Rotten_Flesh">Rotten Flesh</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

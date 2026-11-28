@@ -37,19 +37,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="" data-size="line"> [Cut Astral](..\cut-blocks\cut-astral.md)
+* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-astral.md">Cut Astral</a>
 
-*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> [Glowstone](https://minecraft.wiki/w/Glowstone)
+*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glowstone">Glowstone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBulb.png?raw=true" alt="" data-size="line"> [Astral Bulb](astral-bulb.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBulb.png?raw=true" alt="" data-size="line"> <a href="astral-bulb.md">Astral Bulb</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> [Astral Ingot](..\..\items\ingots\astral-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\astral-ingot.md">Astral Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="" data-size="line"> [Cut Astral](..\cut-blocks\cut-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-astral.md">Cut Astral</a>
 
 {% endtab %}
 

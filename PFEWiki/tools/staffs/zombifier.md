@@ -28,17 +28,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Rotten_Flesh_JE3_BE2.png?023cb" alt="" data-size="line"> [Rotten Flesh](https://minecraft.wiki/w/Rotten_Flesh)
+* 4x <img src="https://minecraft.wiki/images/Rotten_Flesh_JE3_BE2.png?023cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Rotten_Flesh">Rotten Flesh</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> [Necromancer Staff](necromancer-staff.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> <a href="necromancer-staff.md">Necromancer Staff</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zombifier.png?raw=true" alt="" data-size="line"> [Zombifier](zombifier.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zombifier.png?raw=true" alt="" data-size="line"> <a href="zombifier.md">Zombifier</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> [Necromancer Staff](necromancer-staff.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/necromancer_staff.png?raw=true" alt="" data-size="line"> <a href="necromancer-staff.md">Necromancer Staff</a>
 
 {% endtab %}
 

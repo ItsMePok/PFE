@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-*  <img src="https://minecraft.wiki/images/Music_Disc_otherside_JE1_BE1.png?980f0" alt="" data-size="line"> [Music Disc - Otherside](https://minecraft.wiki/w/Music_Disc_otherside)
+*  <img src="https://minecraft.wiki/images/Music_Disc_otherside_JE1_BE1.png?980f0" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_otherside">Music Disc - Otherside</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_otherside.png?raw=true" alt="" data-size="line"> [Cassette: Otherside](otherside.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_otherside.png?raw=true" alt="" data-size="line"> <a href="otherside.md">Cassette: Otherside</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_otherside_JE1_BE1.png?980f0" alt="" data-size="line"> [Music Disc - Otherside](https://minecraft.wiki/w/Music_Disc_otherside)
+* <img src="https://minecraft.wiki/images/Music_Disc_otherside_JE1_BE1.png?980f0" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_otherside">Music Disc - Otherside</a>
 
 {% endtab %}
 

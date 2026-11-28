@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> [Honey Bricks](..\bricks\honey-bricks.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\honey-bricks.md">Honey Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> [Honey Tiles](honey-tiles.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="honey-tiles.md">Honey Tiles</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> [Honeycomb](https://minecraft.wiki/w/Honeycomb)
+* <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb">Honeycomb</a>
 
-* <img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> [Honeycomb Block](https://minecraft.wiki/w/Honeycomb_Block)
+* <img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb_Block">Honeycomb Block</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> [Honey Bricks](..\bricks\honey-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\honey-bricks.md">Honey Bricks</a>
 
 {% endtab %}
 
@@ -75,15 +75,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> [Honey Tiles Slab](..\slabs\misc-slabs\honey-tile-slab.md)
+* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> [Honey Tiles](honey-tiles.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="honey-tiles.md">Honey Tiles</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Honey Tiles Slab](..\slabs\misc-slabs\honey-tile-slab.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
 
 {% endtab %}
 

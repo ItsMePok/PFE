@@ -36,21 +36,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\raw-ore-blocks\block-of-raw-hellish.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-hellish.md">Block of Raw Hellish</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishSlab.png?raw=true" alt="" data-size="line"> [Raw Hellish Slab](raw-hellish-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishSlab.png?raw=true" alt="" data-size="line"> <a href="raw-hellish-slab.md">Raw Hellish Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> [Block of Hellish](..\..\ore-blocks\hellish-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\hellish-block.md">Block of Hellish</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\..\items\ingots\hellish-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](..\..\raw-ore-blocks\block-of-raw-hellish.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-hellish.md">Block of Raw Hellish</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_hellish.png?raw=true" alt="" data-size="line"> [Raw Hellish](..\..\..\items\raw-ore\raw-hellish.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_hellish.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-hellish.md">Raw Hellish</a>
 
 {% endtab %}
 

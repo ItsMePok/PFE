@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyDrain.png?raw=true" alt="" data-size="line"> [Godly Drain](godly-drain.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyDrain.png?raw=true" alt="" data-size="line"> <a href="godly-drain.md">Godly Drain</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
 {% endtab %}
 

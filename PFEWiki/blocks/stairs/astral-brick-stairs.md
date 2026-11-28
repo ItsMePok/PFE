@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="" data-size="line"> [Astral Bricks](..\bricks\astral-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\astral-bricks.md">Astral Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBrickStairs.png?raw=true" alt="" data-size="line"> [Astral Brick Stairs](astral-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBrickStairs.png?raw=true" alt="" data-size="line"> <a href="astral-brick-stairs.md">Astral Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="" data-size="line"> [Astral Bricks](..\bricks\astral-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\astral-bricks.md">Astral Bricks</a>
 
 {% endtab %}
 

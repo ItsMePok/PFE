@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> [Smooth Limestone](..\..\misc\smooth-limestone.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\smooth-limestone.md">Smooth Limestone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestoneSlab.png?raw=true" alt="" data-size="line"> [Smooth Limestone Slab](smooth-limestone-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestoneSlab.png?raw=true" alt="" data-size="line"> <a href="smooth-limestone-slab.md">Smooth Limestone Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="" data-size="line"> [Limestone](..\..\misc\limestone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\limestone.md">Limestone</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestone.png?raw=true" alt="" data-size="line"> [Cobbled Limestone](..\..\misc\cobbled-limestone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestone.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\cobbled-limestone.md">Cobbled Limestone</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> [Smooth Limestone](..\..\misc\smooth-limestone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\smooth-limestone.md">Smooth Limestone</a>
 
 {% endtab %}
 

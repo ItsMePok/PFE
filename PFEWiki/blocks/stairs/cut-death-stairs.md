@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="" data-size="line"> [Cut Death](..\cut-blocks\cut-death.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-death.md">Cut Death</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeathStairs.png?raw=true" alt="" data-size="line"> [Cut Death Stairs](cut-death-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeathStairs.png?raw=true" alt="" data-size="line"> <a href="cut-death-stairs.md">Cut Death Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="" data-size="line"> [Cut Death](..\cut-blocks\cut-death.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-death.md">Cut Death</a>
 
 {% endtab %}
 

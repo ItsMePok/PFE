@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-*  <img src="https://minecraft.wiki/images/Music_Disc_Lava_Chicken_JE1_BE1.png?d74bb" alt="" data-size="line"> [Music Disc - Lava Chicken](https://minecraft.wiki/w/Music_Disc_Lava_Chicken)
+*  <img src="https://minecraft.wiki/images/Music_Disc_Lava_Chicken_JE1_BE1.png?d74bb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Lava_Chicken">Music Disc - Lava Chicken</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_lava_chicken.png?raw=true" alt="" data-size="line"> [Cassette: Lava Chicken](cassette-lava-chicken.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_lava_chicken.png?raw=true" alt="" data-size="line"> <a href="cassette-lava-chicken.md">Cassette: Lava Chicken</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_Lava_Chicken_JE1_BE1.png?d74bb" alt="" data-size="line"> [Music Disc - Lava Chicken](https://minecraft.wiki/w/Music_Disc_Lava_Chicken)
+* <img src="https://minecraft.wiki/images/Music_Disc_Lava_Chicken_JE1_BE1.png?d74bb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Lava_Chicken">Music Disc - Lava Chicken</a>
 
 {% endtab %}
 

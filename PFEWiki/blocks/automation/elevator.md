@@ -37,27 +37,27 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](..\..\items\crafting-components\antenna.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\antenna.md">Antenna</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> [Ender Pearl](https://minecraft.wiki/w/Ender_Pearl)
+*  <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Ender_Pearl">Ender Pearl</a>
 
-*  <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+*  <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Elevator.png?raw=true" alt="" data-size="line"> [Elevator](elevator.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Elevator.png?raw=true" alt="" data-size="line"> <a href="elevator.md">Elevator</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](..\..\items\crafting-components\antenna.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\antenna.md">Antenna</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> [Ender Pearl](https://minecraft.wiki/w/Ender_Pearl)
+* <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Ender_Pearl">Ender Pearl</a>
 
-* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
 {% endtab %}
 

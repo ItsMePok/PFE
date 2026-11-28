@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-*  <img src="https://minecraft.wiki/images/Music_Disc_Creator_%28Music_Box%29_JE1_BE1.png?f9fd9" alt="" data-size="line"> [Music Disc - Creator (Music Box)](https://minecraft.wiki/w/Music_Disc_Creator_(Music_Box))
+*  <img src="https://minecraft.wiki/images/Music_Disc_Creator_%28Music_Box%29_JE1_BE1.png?f9fd9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Creator_(Music_Box)">Music Disc - Creator (Music Box)</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_creatormusicbox.png?raw=true" alt="" data-size="line"> [Cassette: Creator (Music Box)](cassette-creator-music-box.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_creatormusicbox.png?raw=true" alt="" data-size="line"> <a href="cassette-creator-music-box.md">Cassette: Creator (Music Box)</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_Creator_%28Music_Box%29_JE1_BE1.png?f9fd9" alt="" data-size="line"> [Music Disc - Creator (Music Box)](https://minecraft.wiki/w/Music_Disc_Creator_(Music_Box))
+* <img src="https://minecraft.wiki/images/Music_Disc_Creator_%28Music_Box%29_JE1_BE1.png?f9fd9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Creator_(Music_Box)">Music Disc - Creator (Music Box)</a>
 
 {% endtab %}
 

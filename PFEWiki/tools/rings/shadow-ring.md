@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](..\..\items\gem-holders\diamond-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_gem.png?raw=true" alt="" data-size="line"> [Shadow Gem](..\..\items\gems\shadow-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\shadow-gem.md">Shadow Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_ring.png?raw=true" alt="" data-size="line"> [Shadow Ring](shadow-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_ring.png?raw=true" alt="" data-size="line"> <a href="shadow-ring.md">Shadow Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_gem.png?raw=true" alt="" data-size="line"> [Shadow Gem](..\..\items\gems\shadow-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\shadow-gem.md">Shadow Gem</a>
 
 {% endtab %}
 

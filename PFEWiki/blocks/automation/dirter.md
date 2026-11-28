@@ -37,29 +37,29 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+*  <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> [GPS Module](..\..\items\crafting-components\gps-module.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\gps-module.md">GPS Module</a>
 
-*  <img src="https://minecraft.wiki/images/Dirt_JE2_BE2.png?438ac" alt="" data-size="line"> [Dirt](https://minecraft.wiki/w/Dirt)
+*  <img src="https://minecraft.wiki/images/Dirt_JE2_BE2.png?438ac" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Dirt">Dirt</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Dirter.png?raw=true" alt="" data-size="line"> [Dirter](dirter.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Dirter.png?raw=true" alt="" data-size="line"> <a href="dirter.md">Dirter</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobblestoneGenerator.png?raw=true" alt="" data-size="line"> [Cobblestone Generator](cobblestone-generator.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobblestoneGenerator.png?raw=true" alt="" data-size="line"> <a href="cobblestone-generator.md">Cobblestone Generator</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> [GPS Module](..\..\items\crafting-components\gps-module.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\gps-module.md">GPS Module</a>
 
-* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
-* <img src="https://minecraft.wiki/images/Dirt_JE2_BE2.png?438ac" alt="" data-size="line"> [Dirt](https://minecraft.wiki/w/Dirt)
+* <img src="https://minecraft.wiki/images/Dirt_JE2_BE2.png?438ac" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Dirt">Dirt</a>
 
 {% endtab %}
 

@@ -27,15 +27,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Godly](..\..\blocks\raw-ore-blocks\block-of-raw-godly.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-godly.md">Block of Raw Godly</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_godly.png?raw=true" alt="" data-size="line"> [Raw Godly](raw-godly.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_godly.png?raw=true" alt="" data-size="line"> <a href="raw-godly.md">Raw Godly</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Godly](..\..\blocks\raw-ore-blocks\block-of-raw-godly.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-godly.md">Block of Raw Godly</a>
 
 {% endtab %}
 

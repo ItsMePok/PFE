@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Wither_Skeleton_Skull_%28S%29_JE2.png?0a739" alt="" data-size="line"> [Wither Skeleton Skull](https://minecraft.wiki/w/Wither_Skeleton_Skull)
+* 4x <img src="https://minecraft.wiki/images/Wither_Skeleton_Skull_%28S%29_JE2.png?0a739" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Wither_Skeleton_Skull">Wither Skeleton Skull</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\ingots\void-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\void-ingot.md">Void Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="" data-size="line"> [Block of Void](..\..\blocks\ore-blocks\void-block.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\void-block.md">Block of Void</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_gem.png?raw=true" alt="" data-size="line"> [Grim Gem](grim-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_gem.png?raw=true" alt="" data-size="line"> <a href="grim-gem.md">Grim Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> [Obsidian Gem Holder](..\gem-holders\obsidian-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\obsidian-gem-holder.md">Obsidian Gem Holder</a>
 
 {% endtab %}
 

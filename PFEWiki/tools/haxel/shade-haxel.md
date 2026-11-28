@@ -30,23 +30,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Shade](..\..\blocks\ore-blocks\block-of-shade.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-shade.md">Block of Shade</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_haxel.png?raw=true" alt="" data-size="line"> [Cobalt Haxel](cobalt-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_haxel.png?raw=true" alt="" data-size="line"> <a href="cobalt-haxel.md">Cobalt Haxel</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_haxel.png?raw=true" alt="" data-size="line"> [Shade Haxel](shade-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_haxel.png?raw=true" alt="" data-size="line"> <a href="shade-haxel.md">Shade Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\..\items\ingots\shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_haxel.png?raw=true" alt="" data-size="line"> [Cobalt Haxel](cobalt-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_haxel.png?raw=true" alt="" data-size="line"> <a href="cobalt-haxel.md">Cobalt Haxel</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
 {% endtab %}
 

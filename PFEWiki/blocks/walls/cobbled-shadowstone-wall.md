@@ -38,19 +38,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstone.png?raw=true" alt="" data-size="line"> [Cobbled Shadowstone](..\misc\cobbled-shadowstone.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstone.png?raw=true" alt="" data-size="line"> <a href="..\misc\cobbled-shadowstone.md">Cobbled Shadowstone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstoneWall.png?raw=true" alt="" data-size="line"> [Cobbled Shadowstone Wall](cobbled-shadowstone-wall.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstoneWall.png?raw=true" alt="" data-size="line"> <a href="cobbled-shadowstone-wall.md">Cobbled Shadowstone Wall</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstone.png?raw=true" alt="" data-size="line"> [Cobbled Shadowstone](..\misc\cobbled-shadowstone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstone.png?raw=true" alt="" data-size="line"> <a href="..\misc\cobbled-shadowstone.md">Cobbled Shadowstone</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Shadowstone.png?raw=true" alt="" data-size="line"> [Shadowstone](..\misc\shadowstone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Shadowstone.png?raw=true" alt="" data-size="line"> <a href="..\misc\shadowstone.md">Shadowstone</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> [Polished Shadowstone](..\misc\polished-shadowstone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> <a href="..\misc\polished-shadowstone.md">Polished Shadowstone</a>
 
 {% endtab %}
 

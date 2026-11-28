@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestoneSlab.png?raw=true" alt="" data-size="line"> [Cobbled Limestone Slab](..\slabs\misc-slabs\cobbled-limestone-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestoneSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\misc-slabs\cobbled-limestone-slab.md">Cobbled Limestone Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestone.png?raw=true" alt="" data-size="line"> [Cobbled Limestone](cobbled-limestone.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestone.png?raw=true" alt="" data-size="line"> <a href="cobbled-limestone.md">Cobbled Limestone</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestoneSlab.png?raw=true" alt="" data-size="line"> [Cobbled Limestone Slab](..\slabs\misc-slabs\cobbled-limestone-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestoneSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\misc-slabs\cobbled-limestone-slab.md">Cobbled Limestone Slab</a>
 
 {% endtab %}
 

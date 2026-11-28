@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-*  <img src="https://minecraft.wiki/images/Music_Disc_stal_JE1_BE1.png?14e21" alt="" data-size="line"> [Music Disc - Stal](https://minecraft.wiki/w/Music_Disc_stal)
+*  <img src="https://minecraft.wiki/images/Music_Disc_stal_JE1_BE1.png?14e21" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_stal">Music Disc - Stal</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_stal.png?raw=true" alt="" data-size="line"> [Cassette: Stal](cassette-stal.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_stal.png?raw=true" alt="" data-size="line"> <a href="cassette-stal.md">Cassette: Stal</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_stal_JE1_BE1.png?14e21" alt="" data-size="line"> [Music Disc - Stal](https://minecraft.wiki/w/Music_Disc_stal)
+* <img src="https://minecraft.wiki/images/Music_Disc_stal_JE1_BE1.png?14e21" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_stal">Music Disc - Stal</a>
 
 {% endtab %}
 

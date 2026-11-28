@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* 2x <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+* 2x <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_shovel.png?raw=true" alt="" data-size="line"> [Onyx Shovel](onyx-shovel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_shovel.png?raw=true" alt="" data-size="line"> <a href="onyx-shovel.md">Onyx Shovel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_onyx.png?raw=true" alt="" data-size="line"> [Raw Onyx](..\..\items\raw-ore\raw-onyx.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_onyx.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-onyx.md">Raw Onyx</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
 {% endtab %}
 

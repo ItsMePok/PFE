@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyTrapdoor.png?raw=true" alt="" data-size="line"> [Galaxy Trapdoor](galaxy-trapdoor.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyTrapdoor.png?raw=true" alt="" data-size="line"> <a href="galaxy-trapdoor.md">Galaxy Trapdoor</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\ore-blocks\galaxy-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
 {% endtab %}
 

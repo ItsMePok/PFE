@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBricks.png?raw=true" alt="" data-size="line"> [Limestone Bricks](..\bricks\limestone-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\limestone-bricks.md">Limestone Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickStairs.png?raw=true" alt="" data-size="line"> [Limestone Brick Stairs](limestone-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickStairs.png?raw=true" alt="" data-size="line"> <a href="limestone-brick-stairs.md">Limestone Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBricks.png?raw=true" alt="" data-size="line"> [Limestone Bricks](..\bricks\limestone-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\limestone-bricks.md">Limestone Bricks</a>
 
 {% endtab %}
 

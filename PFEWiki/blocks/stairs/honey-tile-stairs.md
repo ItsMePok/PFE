@@ -51,15 +51,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> [Honey Tiles](..\misc\honey-tiles.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="..\misc\honey-tiles.md">Honey Tiles</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileStairs.png?raw=true" alt="" data-size="line"> [Honey Tile Stairs](honey-tile-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileStairs.png?raw=true" alt="" data-size="line"> <a href="honey-tile-stairs.md">Honey Tile Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> [Honey Tiles](..\misc\honey-tiles.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="..\misc\honey-tiles.md">Honey Tiles</a>
 
 {% endtab %}
 

@@ -30,15 +30,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/stone_claymore.png?raw=true" alt="" data-size="line"> [Stone Claymore](stone-claymore.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/stone_claymore.png?raw=true" alt="" data-size="line"> <a href="stone-claymore.md">Stone Claymore</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
 {% endtab %}
 

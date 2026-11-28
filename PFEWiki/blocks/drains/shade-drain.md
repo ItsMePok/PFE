@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\..\items\ingots\shade-ingot.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeDrain.png?raw=true" alt="" data-size="line"> [Shade Drain](shade-drain.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeDrain.png?raw=true" alt="" data-size="line"> <a href="shade-drain.md">Shade Drain</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\..\items\ingots\shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
 {% endtab %}
 

@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Pumpkin_JE3.png?32a4a" alt="" data-size="line"> [Pumpkin](https://minecraft.wiki/w/Pumpkin)
+* 8x <img src="https://minecraft.wiki/images/Pumpkin_JE3.png?32a4a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Pumpkin">Pumpkin</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PumpkinCrate.png?raw=true" alt="" data-size="line"> [Pumpkin Crate](pumpkin-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PumpkinCrate.png?raw=true" alt="" data-size="line"> <a href="pumpkin-crate.md">Pumpkin Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Pumpkin_JE3.png?32a4a" alt="" data-size="line"> [Pumpkin](https://minecraft.wiki/w/Pumpkin)
+* <img src="https://minecraft.wiki/images/Pumpkin_JE3.png?32a4a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Pumpkin">Pumpkin</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

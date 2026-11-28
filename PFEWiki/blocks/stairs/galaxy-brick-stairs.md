@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> [Galaxy Bricks](..\bricks\galaxy-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\galaxy-bricks.md">Galaxy Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBrickStairs.png?raw=true" alt="" data-size="line"> [Galaxy Brick Stairs](galaxy-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBrickStairs.png?raw=true" alt="" data-size="line"> <a href="galaxy-brick-stairs.md">Galaxy Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> [Galaxy Bricks](..\bricks\galaxy-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\galaxy-bricks.md">Galaxy Bricks</a>
 
 {% endtab %}
 

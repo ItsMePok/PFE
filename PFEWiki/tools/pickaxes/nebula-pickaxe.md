@@ -30,25 +30,25 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\..\items\ingots\nebula-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\nebula-ingot.md">Nebula Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> [Nebula Core](..\..\items\cores\nebula-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\nebula-core.md">Nebula Core</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_stick.png?raw=true" alt="" data-size="line"> [Nebula Stick](..\..\items\sticks\nebula_stick.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\nebula_stick.md">Nebula Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_pickaxe.png?raw=true" alt="" data-size="line"> [Nebula Pickaxe](nebula-pickaxe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_pickaxe.png?raw=true" alt="" data-size="line"> <a href="nebula-pickaxe.md">Nebula Pickaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_stick.png?raw=true" alt="" data-size="line"> [Nebula Stick](..\..\items\sticks\nebula_stick.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\nebula_stick.md">Nebula Stick</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_nebula.png?raw=true" alt="" data-size="line"> [Raw Nebula](..\..\items\raw-ore\raw-nebula.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_nebula.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-nebula.md">Raw Nebula</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\..\items\ingots\nebula-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\nebula-ingot.md">Nebula Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> [Nebula Core](..\..\items\cores\nebula-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\nebula-core.md">Nebula Core</a>
 
 {% endtab %}
 

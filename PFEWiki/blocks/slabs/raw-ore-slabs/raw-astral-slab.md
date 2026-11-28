@@ -36,21 +36,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\raw-ore-blocks\block-of-raw-astral.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-astral.md">Block of Raw Astral</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralSlab.png?raw=true" alt="" data-size="line"> [Raw Astral Slab](raw-astral-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralSlab.png?raw=true" alt="" data-size="line"> <a href="raw-astral-slab.md">Raw Astral Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> [Block of Astral](..\..\ore-blocks\block-of-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\block-of-astral.md">Block of Astral</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> [Astral Ingot](..\..\..\items\ingots\astral-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\astral-ingot.md">Astral Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\raw-ore-blocks\block-of-raw-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-astral.md">Block of Raw Astral</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> [Raw Astral](..\..\..\items\raw-ore\raw-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-astral.md">Raw Astral</a>
 
 {% endtab %}
 

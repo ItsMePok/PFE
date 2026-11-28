@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyTrapdoor.png?raw=true" alt="" data-size="line"> [Godly Trapdoor](godly-trapdoor.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyTrapdoor.png?raw=true" alt="" data-size="line"> <a href="godly-trapdoor.md">Godly Trapdoor</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Godly](..\ore-blocks\godly-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\godly-block.md">Block of Godly</a>
 
 {% endtab %}
 

@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Godly](..\..\blocks\ore-blocks\godly-block.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\godly-block.md">Block of Godly</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
-* 2x <img src="https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png?09478" alt="" data-size="line"> [Block of Gold](https://minecraft.wiki/w/Block_of_Gold)
+* 2x <img src="https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png?09478" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Gold">Block of Gold</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_helmet.png?raw=true" alt="" data-size="line"> [Creedite Helmet](creedite-helmet.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_helmet.png?raw=true" alt="" data-size="line"> <a href="creedite-helmet.md">Creedite Helmet</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_helmet.png?raw=true" alt="" data-size="line"> [Hasted Robe Helmet](hasted-robe-helmet.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_helmet.png?raw=true" alt="" data-size="line"> <a href="hasted-robe-helmet.md">Hasted Robe Helmet</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_helmet.png?raw=true" alt="" data-size="line"> [Creedite Helmet](creedite-helmet.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_helmet.png?raw=true" alt="" data-size="line"> <a href="creedite-helmet.md">Creedite Helmet</a>
 
 {% endtab %}
 

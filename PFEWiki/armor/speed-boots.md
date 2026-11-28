@@ -30,17 +30,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://minecraft.wiki/images/Feather_JE3_BE2.png?b869b" alt="" data-size="line"> [Feather](https://minecraft.wiki/w/Feather)
+* 2x <img src="https://minecraft.wiki/images/Feather_JE3_BE2.png?b869b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Feather">Feather</a>
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Diamond_JE5_BE3.png?542ee" alt="" data-size="line"> [Block of Diamond](https://minecraft.wiki/w/Block_of_Diamond)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Diamond_JE5_BE3.png?542ee" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Diamond">Block of Diamond</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/swift_boots.png?raw=true" alt="" data-size="line"> [Speed Boots](speed-boots.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/swift_boots.png?raw=true" alt="" data-size="line"> <a href="speed-boots.md">Speed Boots</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> [Diamond](https://minecraft.wiki/w/Diamond)
+* <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Diamond">Diamond</a>
 
 {% endtab %}
 

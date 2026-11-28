@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="" data-size="line"> [Cut Astral](..\cut-blocks\cut-astral.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-astral.md">Cut Astral</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstralStairs.png?raw=true" alt="" data-size="line"> [Cut Astral Stairs](cut-astral-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstralStairs.png?raw=true" alt="" data-size="line"> <a href="cut-astral-stairs.md">Cut Astral Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="" data-size="line"> [Cut Astral](..\cut-blocks\cut-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-astral.md">Cut Astral</a>
 
 {% endtab %}
 

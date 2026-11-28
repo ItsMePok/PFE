@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> [Cut Holy](..\cut-blocks\cut-holy.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-holy.md">Cut Holy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="" data-size="line"> [Holy Bricks](holy-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="" data-size="line"> <a href="holy-bricks.md">Holy Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="" data-size="line"> [Block of Holy](..\ore-blocks\holy-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\holy-block.md">Block of Holy</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> [Holy Ingot](..\..\items\ingots\holy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\holy-ingot.md">Holy Ingot</a>
 
 {% endtab %}
 
@@ -61,15 +61,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> [Holy Bricks Slab](..\slabs\brick-slabs\holy-brick-slab.md)
+* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\holy-brick-slab.md">Holy Bricks Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="" data-size="line"> [Holy Bricks](holy-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="" data-size="line"> <a href="holy-bricks.md">Holy Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Holy Bricks Slab](..\slabs\brick-slabs\holy-brick-slab.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\holy-brick-slab.md">Holy Bricks Slab</a>
 
 {% endtab %}
 

@@ -30,23 +30,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBlock.png?raw=true" alt="" data-size="line"> [Block of Death](..\..\blocks\ore-blocks\block-of-death.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-death.md">Block of Death</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_haxel.png?raw=true" alt="" data-size="line"> [Void Haxel](void-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_haxel.png?raw=true" alt="" data-size="line"> <a href="void-haxel.md">Void Haxel</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_haxel.png?raw=true" alt="" data-size="line"> [Death Haxel](death-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_haxel.png?raw=true" alt="" data-size="line"> <a href="death-haxel.md">Death Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> [Death Ingot](..\..\items\ingots\death-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\death-ingot.md">Death Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_haxel.png?raw=true" alt="" data-size="line"> [Void Haxel](void-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_haxel.png?raw=true" alt="" data-size="line"> <a href="void-haxel.md">Void Haxel</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
 {% endtab %}
 

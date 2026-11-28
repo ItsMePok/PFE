@@ -37,29 +37,29 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* 2x <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> [Any Planks](https://minecraft.wiki/w/Planks)
+* 2x <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Planks">Any Planks</a>
 
-* 2x <img src="https://minecraft.wiki/images/Brush_JE1_BE1.png?fd417" alt="" data-size="line"> [Brush](https://minecraft.wiki/w/Brush)
+* 2x <img src="https://minecraft.wiki/images/Brush_JE1_BE1.png?fd417" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Brush">Brush</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> [GPS Module](..\..\items\crafting-components\gps-module.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\gps-module.md">GPS Module</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Duster.png?raw=true" alt="" data-size="line"> [Duster](duster.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Duster.png?raw=true" alt="" data-size="line"> <a href="duster.md">Duster</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobblestoneGenerator.png?raw=true" alt="" data-size="line"> [Cobblestone Generator](cobblestone-generator.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobblestoneGenerator.png?raw=true" alt="" data-size="line"> <a href="cobblestone-generator.md">Cobblestone Generator</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> [Any Planks](https://minecraft.wiki/w/Planks)
+* <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Planks">Any Planks</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> [GPS Module](..\..\items\crafting-components\gps-module.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\gps-module.md">GPS Module</a>
 
-* <img src="https://minecraft.wiki/images/Brush_JE1_BE1.png?fd417" alt="" data-size="line"> [Brush](https://minecraft.wiki/w/Brush)
+* <img src="https://minecraft.wiki/images/Brush_JE1_BE1.png?fd417" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Brush">Brush</a>
 
 {% endtab %}
 

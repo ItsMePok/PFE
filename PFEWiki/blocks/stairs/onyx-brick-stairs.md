@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="" data-size="line"> [Onyx Bricks](..\bricks\onyx-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\onyx-bricks.md">Onyx Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBrickStairs.png?raw=true" alt="" data-size="line"> [Onyx Brick Stairs](onyx-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBrickStairs.png?raw=true" alt="" data-size="line"> <a href="onyx-brick-stairs.md">Onyx Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="" data-size="line"> [Onyx Bricks](..\bricks\onyx-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\onyx-bricks.md">Onyx Bricks</a>
 
 {% endtab %}
 

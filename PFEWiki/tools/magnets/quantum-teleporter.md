@@ -28,31 +28,31 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](..\..\items\crafting-components\antenna.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\antenna.md">Antenna</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\..\blocks\ore-blocks\block-of-radium.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> [Nebula Core](..\..\items\cores\nebula-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\nebula-core.md">Nebula Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> [Red Button](..\..\items\crafting-components\red-button.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\red-button.md">Red Button</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Quantum Teleporter](quantum-teleporter.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="quantum-teleporter.md">Quantum Teleporter</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\..\items\ingots\nebula-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\nebula-ingot.md">Nebula Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> [Nebula Core](..\..\items\cores\nebula-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\nebula-core.md">Nebula Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> [Red Button](..\..\items\crafting-components\red-button.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\red-button.md">Red Button</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](..\..\items\crafting-components\antenna.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\antenna.md">Antenna</a>
 
 {% endtab %}
 

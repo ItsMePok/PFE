@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Sand_JE5_BE3.png?ae2df" alt="" data-size="line"> [Sand](https://minecraft.wiki/w/Sand)
+* 8x <img src="https://minecraft.wiki/images/Sand_JE5_BE3.png?ae2df" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Sand">Sand</a>
 
-*  <img src="https://minecraft.wiki/images/Nether_Quartz_JE2_BE2.png?d0049" alt="" data-size="line"> [Nether Quartz](https://minecraft.wiki/w/Nether_Quartz)
+*  <img src="https://minecraft.wiki/images/Nether_Quartz_JE2_BE2.png?d0049" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nether_Quartz">Nether Quartz</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](plastic.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="plastic.md">Plastic</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Sand_JE5_BE3.png?ae2df" alt="" data-size="line"> [Sand](https://minecraft.wiki/w/Sand)
+* <img src="https://minecraft.wiki/images/Sand_JE5_BE3.png?ae2df" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Sand">Sand</a>
 
-* <img src="https://minecraft.wiki/images/Nether_Quartz_JE2_BE2.png?d0049" alt="" data-size="line"> [Nether Quartz](https://minecraft.wiki/w/Nether_Quartz)
+* <img src="https://minecraft.wiki/images/Nether_Quartz_JE2_BE2.png?d0049" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nether_Quartz">Nether Quartz</a>
 
 {% endtab %}
 

@@ -28,21 +28,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> [Block of Redstone](https://minecraft.wiki/w/Block_of_Redstone)
+* 5x <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Redstone">Block of Redstone</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/redstone_upgrader.png?raw=true" alt="" data-size="line"> [Redstone Upgrader](redstone-upgrader.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/redstone_upgrader.png?raw=true" alt="" data-size="line"> <a href="redstone-upgrader.md">Redstone Upgrader</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
 {% endtab %}
 

@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Phantom_Membrane_JE2_BE2.png?b9c3a" alt="" data-size="line"> [Phantom Membrane](https://minecraft.wiki/w/Phantom_Membrane)
+* 4x <img src="https://minecraft.wiki/images/Phantom_Membrane_JE2_BE2.png?b9c3a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Phantom_Membrane">Phantom Membrane</a>
 
-* 4x <img src="https://minecraft.wiki/images/Slime_Block_JE2_BE3.png?57b93" alt="" data-size="line"> [Slime Block](https://minecraft.wiki/w/Slime_Block)
+* 4x <img src="https://minecraft.wiki/images/Slime_Block_JE2_BE3.png?57b93" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Slime_Block">Slime Block</a>
 
-*  <img src="https://minecraft.wiki/images/Rabbit%27s_Foot_JE3_BE2.png?2bf0f" alt="" data-size="line"> [Rabbit's Foot](https://minecraft.wiki/w/Rabbit%27s_Foot)
+*  <img src="https://minecraft.wiki/images/Rabbit%27s_Foot_JE3_BE2.png?2bf0f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Rabbit%27s_Foot">Rabbit's Foot</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_gem.png?raw=true" alt="" data-size="line"> [Springy Gem](springy-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_gem.png?raw=true" alt="" data-size="line"> <a href="springy-gem.md">Springy Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\gem-holders\golden-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
 {% endtab %}
 

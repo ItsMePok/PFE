@@ -36,21 +36,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Godly](..\..\raw-ore-blocks\block-of-raw-godly.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-godly.md">Block of Raw Godly</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlySlab.png?raw=true" alt="" data-size="line"> [Raw Godly Slab](raw-godly-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlySlab.png?raw=true" alt="" data-size="line"> <a href="raw-godly-slab.md">Raw Godly Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Godly](..\..\ore-blocks\godly-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\godly-block.md">Block of Godly</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\..\items\ingots\godly-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Godly](..\..\raw-ore-blocks\block-of-raw-godly.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-godly.md">Block of Raw Godly</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_godly.png?raw=true" alt="" data-size="line"> [Raw Godly](..\..\..\items\raw-ore\raw-godly.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_godly.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-godly.md">Raw Godly</a>
 
 {% endtab %}
 

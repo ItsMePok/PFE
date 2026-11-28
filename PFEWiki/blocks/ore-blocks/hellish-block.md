@@ -37,15 +37,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\items\ingots\hellish-ingot.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> [Block of Hellish](hellish-block.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> <a href="hellish-block.md">Block of Hellish</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\items\ingots\hellish-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
 {% endtab %}
 

@@ -30,23 +30,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\..\blocks\ore-blocks\galaxy-block.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_haxel.png?raw=true" alt="" data-size="line"> [Medic Haxel](medic-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_haxel.png?raw=true" alt="" data-size="line"> <a href="medic-haxel.md">Medic Haxel</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_haxel.png?raw=true" alt="" data-size="line"> [Galaxy Haxel](galaxy-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_haxel.png?raw=true" alt="" data-size="line"> <a href="galaxy-haxel.md">Galaxy Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_haxel.png?raw=true" alt="" data-size="line"> [Medic Haxel](medic-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_haxel.png?raw=true" alt="" data-size="line"> <a href="medic-haxel.md">Medic Haxel</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
 {% endtab %}
 

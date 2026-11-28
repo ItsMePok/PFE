@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> [Molten Bricks](..\..\bricks\molten-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\molten-bricks.md">Molten Bricks</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Molten Bricks Slab](molten-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="molten-brick-slab.md">Molten Bricks Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBlock.png?raw=true" alt="" data-size="line"> [Block of Molten](..\..\ore-blocks\block-of-molten.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\block-of-molten.md">Block of Molten</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](..\..\..\items\ingots\molten-slimeball.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\molten-slimeball.md">Molten Slimeball</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> [Molten Bricks](..\..\bricks\molten-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\molten-bricks.md">Molten Bricks</a>
 
 {% endtab %}
 

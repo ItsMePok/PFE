@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> [Diamond](https://minecraft.wiki/w/Diamond)
+* 4x <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Diamond">Diamond</a>
 
-* 4x <img src="https://minecraft.wiki/images/Flint_JE3_BE3.png?d10d1" alt="" data-size="line"> [Flint](https://minecraft.wiki/w/Flint)
+* 4x <img src="https://minecraft.wiki/images/Flint_JE3_BE3.png?d10d1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Flint">Flint</a>
 
-*  <img src="https://minecraft.wiki/images/Leather_JE2_BE2.png?10fae" alt="" data-size="line"> [Leather](https://minecraft.wiki/w/Leather)
+*  <img src="https://minecraft.wiki/images/Leather_JE2_BE2.png?10fae" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Leather">Leather</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/arrow_gem.png?raw=true" alt="" data-size="line"> [Arrow Gem](arrow-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/arrow_gem.png?raw=true" alt="" data-size="line"> <a href="arrow-gem.md">Arrow Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\gem-holders\golden-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
 {% endtab %}
 

@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> [Honey Bricks](..\bricks\honey-bricks.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\honey-bricks.md">Honey Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyDrain.png?raw=true" alt="" data-size="line"> [Honey Drain](honey-drain.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyDrain.png?raw=true" alt="" data-size="line"> <a href="honey-drain.md">Honey Drain</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> [Honey Bricks](..\bricks\honey-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\honey-bricks.md">Honey Bricks</a>
 
 {% endtab %}
 

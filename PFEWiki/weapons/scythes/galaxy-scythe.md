@@ -30,23 +30,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\..\blocks\ore-blocks\galaxy-block.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](..\..\items\sticks\onyx-shaft.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\onyx-shaft.md">Onyx Stick</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_scythe.png?raw=true" alt="" data-size="line"> [Godly Scythe](godly-scythe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_scythe.png?raw=true" alt="" data-size="line"> <a href="godly-scythe.md">Godly Scythe</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Galactic Scythe](galaxy-scythe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="galaxy-scythe.md">Galactic Scythe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_scythe.png?raw=true" alt="" data-size="line"> [Godly Scythe](godly-scythe.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_scythe.png?raw=true" alt="" data-size="line"> <a href="godly-scythe.md">Godly Scythe</a>
 
 {% endtab %}
 

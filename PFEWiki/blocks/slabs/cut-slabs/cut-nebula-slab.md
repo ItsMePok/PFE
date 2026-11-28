@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="" data-size="line"> [Cut Nebula](..\..\cut-blocks\cut-nebula.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-nebula.md">Cut Nebula</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaSlab.png?raw=true" alt="" data-size="line"> [Cut Nebula Slab](cut-nebula-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaSlab.png?raw=true" alt="" data-size="line"> <a href="cut-nebula-slab.md">Cut Nebula Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\..\..\items\ingots\nebula-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\nebula-ingot.md">Nebula Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="" data-size="line"> [Cut Nebula](..\..\cut-blocks\cut-nebula.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-nebula.md">Cut Nebula</a>
 
 {% endtab %}
 

@@ -36,21 +36,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](..\..\raw-ore-blocks\block-of-raw-holy.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-holy.md">Block of Raw Holy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolySlab.png?raw=true" alt="" data-size="line"> [Raw Holy Slab](raw-holy-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolySlab.png?raw=true" alt="" data-size="line"> <a href="raw-holy-slab.md">Raw Holy Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="" data-size="line"> [Block of Holy](..\..\ore-blocks\holy-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\holy-block.md">Block of Holy</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> [Holy Ingot](..\..\..\items\ingots\holy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\holy-ingot.md">Holy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](..\..\raw-ore-blocks\block-of-raw-holy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-holy.md">Block of Raw Holy</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_holy.png?raw=true" alt="" data-size="line"> [Raw Holy](..\..\..\items\raw-ore\raw-holy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_holy.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-holy.md">Raw Holy</a>
 
 {% endtab %}
 

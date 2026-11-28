@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="" data-size="line"> [Cut Galaxy](..\cut-blocks\cut-galaxy.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-galaxy.md">Cut Galaxy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxyStairs.png?raw=true" alt="" data-size="line"> [Cut Galaxy Stairs](cut-galaxy-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxyStairs.png?raw=true" alt="" data-size="line"> <a href="cut-galaxy-stairs.md">Cut Galaxy Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="" data-size="line"> [Cut Galaxy](..\cut-blocks\cut-galaxy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-galaxy.md">Cut Galaxy</a>
 
 {% endtab %}
 

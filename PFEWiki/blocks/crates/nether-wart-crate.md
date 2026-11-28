@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Nether_Wart_%28item%29_JE2_BE1.png?65953" alt="" data-size="line"> [Nether Wart](https://minecraft.wiki/w/Nether_Wart)
+* 8x <img src="https://minecraft.wiki/images/Nether_Wart_%28item%29_JE2_BE1.png?65953" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nether_Wart">Nether Wart</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NetherWartCrate.png?raw=true" alt="" data-size="line"> [Nether Wart Crate](nether-wart-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NetherWartCrate.png?raw=true" alt="" data-size="line"> <a href="nether-wart-crate.md">Nether Wart Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Nether_Wart_%28item%29_JE2_BE1.png?65953" alt="" data-size="line"> [Nether Wart](https://minecraft.wiki/w/Nether_Wart)
+* <img src="https://minecraft.wiki/images/Nether_Wart_%28item%29_JE2_BE1.png?65953" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nether_Wart">Nether Wart</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

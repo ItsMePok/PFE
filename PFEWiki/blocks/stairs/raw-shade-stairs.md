@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Shade](..\raw-ore-blocks\block-of-raw-shade.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-shade.md">Block of Raw Shade</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeStairs.png?raw=true" alt="" data-size="line"> [Raw Shade Stairs](raw-shade-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeStairs.png?raw=true" alt="" data-size="line"> <a href="raw-shade-stairs.md">Raw Shade Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Shade](..\raw-ore-blocks\block-of-raw-shade.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-shade.md">Block of Raw Shade</a>
 
 {% endtab %}
 

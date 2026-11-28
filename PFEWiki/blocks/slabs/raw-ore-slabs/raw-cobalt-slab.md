@@ -36,21 +36,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Cobalt](..\..\raw-ore-blocks\block-of-raw-cobalt.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-cobalt.md">Block of Raw Cobalt</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltSlab.png?raw=true" alt="" data-size="line"> [Raw Cobalt Slab](raw-cobalt-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltSlab.png?raw=true" alt="" data-size="line"> <a href="raw-cobalt-slab.md">Raw Cobalt Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Cobalt](..\..\ore-blocks\cobalt-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\cobalt-block.md">Block of Cobalt</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Cobalt](..\..\raw-ore-blocks\block-of-raw-cobalt.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-cobalt.md">Block of Raw Cobalt</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_cobalt.png?raw=true" alt="" data-size="line"> [Raw Cobalt](..\..\..\items\raw-ore\raw-cobalt.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_cobalt.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-cobalt.md">Raw Cobalt</a>
 
 {% endtab %}
 

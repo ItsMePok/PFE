@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Emerald_Ore_JE4_BE3.png?02ea7" alt="" data-size="line"> [Emerald Ore](https://minecraft.wiki/w/Emerald_Ore)
+* 4x <img src="https://minecraft.wiki/images/Emerald_Ore_JE4_BE3.png?02ea7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Emerald_Ore">Emerald Ore</a>
 
-* 4x <img src="https://minecraft.wiki/images/Deepslate_Redstone_Ore_JE2_BE1.png?b1835" alt="" data-size="line"> [Deepslate Redstone Ore](https://minecraft.wiki/w/Redstone_Ore#Deepslate_Redstone_Ore)
+* 4x <img src="https://minecraft.wiki/images/Deepslate_Redstone_Ore_JE2_BE1.png?b1835" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Ore#Deepslate_Redstone_Ore">Deepslate Redstone Ore</a>
 
-*  <img src="https://minecraft.wiki/images/Diamond_Ore_JE5_BE5.png?fa2f4" alt="" data-size="line"> [Diamond Ore](https://minecraft.wiki/w/Diamond_Ore)
+*  <img src="https://minecraft.wiki/images/Diamond_Ore_JE5_BE5.png?fa2f4" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Diamond_Ore">Diamond Ore</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ore_gem.png?raw=true" alt="" data-size="line"> [Ore Gem](ore-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ore_gem.png?raw=true" alt="" data-size="line"> <a href="ore-gem.md">Ore Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> [Obsidian Gem Holder](..\gem-holders\obsidian-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\obsidian-gem-holder.md">Obsidian Gem Holder</a>
 
 {% endtab %}
 

@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> [Medic Bricks](..\..\bricks\medic-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\medic-bricks.md">Medic Bricks</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Medic Bricks Slab](medic-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="medic-brick-slab.md">Medic Bricks Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBlock.png?raw=true" alt="" data-size="line"> [Block of Medic](..\..\ore-blocks\medic-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\medic-block.md">Block of Medic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> [Medic Ingot](..\..\..\items\ingots\medic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\medic-ingot.md">Medic Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> [Medic Bricks](..\..\bricks\medic-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\medic-bricks.md">Medic Bricks</a>
 
 {% endtab %}
 

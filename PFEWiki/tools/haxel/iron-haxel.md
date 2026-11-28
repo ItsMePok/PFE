@@ -30,19 +30,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Iron_JE4_BE3.png?18948" alt="" data-size="line"> [Block of Iron](https://minecraft.wiki/w/Block_of_Iron)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Iron_JE4_BE3.png?18948" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Iron">Block of Iron</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-*  <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+*  <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/iron_haxel.png?raw=true" alt="" data-size="line"> [Iron Haxel](iron-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/iron_haxel.png?raw=true" alt="" data-size="line"> <a href="iron-haxel.md">Iron Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+* <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
 {% endtab %}
 

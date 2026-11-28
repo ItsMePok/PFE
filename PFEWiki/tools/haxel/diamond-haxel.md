@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Diamond_JE5_BE3.png?542ee" alt="" data-size="line"> [Block of Diamond](https://minecraft.wiki/w/Block_of_Diamond)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Diamond_JE5_BE3.png?542ee" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Diamond">Block of Diamond</a>
 
-* 4x <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> [Diamond](https://minecraft.wiki/w/Diamond)
+* 4x <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Diamond">Diamond</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/emerald_haxel.png?raw=true" alt="" data-size="line"> [Emerald Haxel](emerald-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/emerald_haxel.png?raw=true" alt="" data-size="line"> <a href="emerald-haxel.md">Emerald Haxel</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_haxel.png?raw=true" alt="" data-size="line"> [Diamond Haxel](diamond-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_haxel.png?raw=true" alt="" data-size="line"> <a href="diamond-haxel.md">Diamond Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> [Diamond](https://minecraft.wiki/w/Diamond)
+* <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Diamond">Diamond</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/emerald_haxel.png?raw=true" alt="" data-size="line"> [Emerald Haxel](emerald-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/emerald_haxel.png?raw=true" alt="" data-size="line"> <a href="emerald-haxel.md">Emerald Haxel</a>
 
 {% endtab %}
 

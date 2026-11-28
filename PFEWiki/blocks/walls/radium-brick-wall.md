@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> [Radium Bricks](..\bricks\radium-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\radium-bricks.md">Radium Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBrickWall.png?raw=true" alt="" data-size="line"> [Radium Brick Wall](radium-brick-wall.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBrickWall.png?raw=true" alt="" data-size="line"> <a href="radium-brick-wall.md">Radium Brick Wall</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\ore-blocks\block-of-radium.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> [Radium Bricks](..\bricks\radium-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\radium-bricks.md">Radium Bricks</a>
 
 {% endtab %}
 

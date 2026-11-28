@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/receiver.png?raw=true" alt="" data-size="line"> [Receiver](receiver.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/receiver.png?raw=true" alt="" data-size="line"> <a href="receiver.md">Receiver</a>
 
-*  <img src="https://minecraft.wiki/images/Iron_Bars_%28EW%29_JE9.png?17b79" alt="" data-size="line"> [Iron Bars](https://minecraft.wiki/w/Iron_Bars)
+*  <img src="https://minecraft.wiki/images/Iron_Bars_%28EW%29_JE9.png?17b79" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Bars">Iron Bars</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](electric-component.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="electric-component.md">Electric Component</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](antenna.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="antenna.md">Antenna</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="electric-component.md">Electric Component</a>
 
 {% endtab %}
 

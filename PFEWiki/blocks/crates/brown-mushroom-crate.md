@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Brown_Mushroom_JE9.png?7c3c4" alt="" data-size="line"> [Brown Mushroom](https://minecraft.wiki/w/Brown_Mushroom)
+* 8x <img src="https://minecraft.wiki/images/Brown_Mushroom_JE9.png?7c3c4" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Brown_Mushroom">Brown Mushroom</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BrownMushroomCrate.png?raw=true" alt="" data-size="line"> [Brown Mushroom Crate](brown-mushroom-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BrownMushroomCrate.png?raw=true" alt="" data-size="line"> <a href="brown-mushroom-crate.md">Brown Mushroom Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Brown_Mushroom_JE9.png?7c3c4" alt="" data-size="line"> [Brown Mushroom](https://minecraft.wiki/w/Brown_Mushroom)
+* <img src="https://minecraft.wiki/images/Brown_Mushroom_JE9.png?7c3c4" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Brown_Mushroom">Brown Mushroom</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

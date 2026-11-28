@@ -28,35 +28,35 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\..\items\crafting-components\plastic.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\plastic.md">Plastic</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](..\..\items\crafting-components\antenna.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\antenna.md">Antenna</a>
 
-*  <img src="https://minecraft.wiki/images/Armor_Stand_%28item%29_JE3_BE2.png?d5904" alt="" data-size="line"> [Armor Stand](https://minecraft.wiki/w/Armor_Stand)
+*  <img src="https://minecraft.wiki/images/Armor_Stand_%28item%29_JE3_BE2.png?d5904" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Armor_Stand">Armor Stand</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> [Red Button](..\..\items\crafting-components\red-button.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\red-button.md">Red Button</a>
 
-*  <img src="https://minecraft.wiki/images/Glass_JE4.png?d0e06" alt="" data-size="line"> [Glass](https://minecraft.wiki/w/Glass)
+*  <img src="https://minecraft.wiki/images/Glass_JE4.png?d0e06" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glass">Glass</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\..\items\ingots\shade-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_hider.png?raw=true" alt="" data-size="line"> [Armor Stand Hider](armor-stand-hider.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_hider.png?raw=true" alt="" data-size="line"> <a href="armor-stand-hider.md">Armor Stand Hider</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Armor_Stand_%28item%29_JE3_BE2.png?d5904" alt="" data-size="line"> [Armor Stand](https://minecraft.wiki/w/Armor_Stand)
+* <img src="https://minecraft.wiki/images/Armor_Stand_%28item%29_JE3_BE2.png?d5904" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Armor_Stand">Armor Stand</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\..\items\ingots\shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\..\items\crafting-components\plastic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\plastic.md">Plastic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](..\..\items\crafting-components\antenna.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\antenna.md">Antenna</a>
 
 {% endtab %}
 

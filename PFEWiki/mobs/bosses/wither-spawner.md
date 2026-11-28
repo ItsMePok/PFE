@@ -28,17 +28,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://minecraft.wiki/images/Wither_Skeleton_Skull_%28S%29_JE2.png?0a739" alt="" data-size="line"> [Wither Skeleton Skull](https://minecraft.wiki/w/Wither_Skeleton_Skull)
+* 3x <img src="https://minecraft.wiki/images/Wither_Skeleton_Skull_%28S%29_JE2.png?0a739" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Wither_Skeleton_Skull">Wither Skeleton Skull</a>
 
-* 4x <img src="https://minecraft.wiki/images/Soul_Sand_JE2_BE2.png?2334d" alt="" data-size="line"> [Soul Sand](https://minecraft.wiki/w/Soul_Sand)
+* 4x <img src="https://minecraft.wiki/images/Soul_Sand_JE2_BE2.png?2334d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Soul_Sand">Soul Sand</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wither_spawner.png?raw=true" alt="" data-size="line"> [Wither Spawner](wither-spawner.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wither_spawner.png?raw=true" alt="" data-size="line"> <a href="wither-spawner.md">Wither Spawner</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Wither_Skeleton_Skull_%28S%29_JE2.png?0a739" alt="" data-size="line"> [Wither Skeleton Skull](https://minecraft.wiki/w/Wither_Skeleton_Skull)
+* <img src="https://minecraft.wiki/images/Wither_Skeleton_Skull_%28S%29_JE2.png?0a739" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Wither_Skeleton_Skull">Wither Skeleton Skull</a>
 
 {% endtab %}
 

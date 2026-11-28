@@ -29,15 +29,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* 5x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/stone_helmet.png?raw=true" alt="" data-size="line"> [Cobblestone Helmet](stone-helmet.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/stone_helmet.png?raw=true" alt="" data-size="line"> <a href="stone-helmet.md">Cobblestone Helmet</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
 {% endtab %}
 

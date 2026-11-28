@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](..\..\items\gem-holders\diamond-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zeus_gem.png?raw=true" alt="" data-size="line"> [Zeus Gem](..\..\items\gems\zeus-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zeus_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\zeus-gem.md">Zeus Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zeus_ring.png?raw=true" alt="" data-size="line"> [Zeus Ring](zeus-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zeus_ring.png?raw=true" alt="" data-size="line"> <a href="zeus-ring.md">Zeus Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zeus_gem.png?raw=true" alt="" data-size="line"> [Zeus Gem](..\..\items\gems\zeus-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zeus_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\zeus-gem.md">Zeus Gem</a>
 
 {% endtab %}
 

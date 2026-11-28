@@ -27,15 +27,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](..\..\blocks\raw-ore-blocks\block-of-raw-holy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-holy.md">Block of Raw Holy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_holy.png?raw=true" alt="" data-size="line"> [Raw Holy](raw-holy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_holy.png?raw=true" alt="" data-size="line"> <a href="raw-holy.md">Raw Holy</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Holy](..\..\blocks\raw-ore-blocks\block-of-raw-holy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHolyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-holy.md">Block of Raw Holy</a>
 
 {% endtab %}
 

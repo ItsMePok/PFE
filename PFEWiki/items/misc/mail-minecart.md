@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://minecraft.wiki/images/Minecart_with_Chest_%28item%29_JE2_BE2.png?7d774" alt="" data-size="line"> [Minecart with Chest](https://minecraft.wiki/w/Minecart_with_Chest)
+*  <img src="https://minecraft.wiki/images/Minecart_with_Chest_%28item%29_JE2_BE2.png?7d774" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Minecart_with_Chest">Minecart with Chest</a>
 
-*  <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> [Paper](https://minecraft.wiki/w/Paper)
+*  <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/mail_cart.png?raw=true" alt="" data-size="line"> [Mail Minecart](mail-minecart.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/mail_cart.png?raw=true" alt="" data-size="line"> <a href="mail-minecart.md">Mail Minecart</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Minecart_with_Chest_%28item%29_JE2_BE2.png?7d774" alt="" data-size="line"> [Minecart with Chest](https://minecraft.wiki/w/Minecart_with_Chest)
+* <img src="https://minecraft.wiki/images/Minecart_with_Chest_%28item%29_JE2_BE2.png?7d774" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Minecart_with_Chest">Minecart with Chest</a>
 
-* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> [Paper](https://minecraft.wiki/w/Paper)
+* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a>
 
 {% endtab %}
 

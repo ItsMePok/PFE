@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="" data-size="line"> [Godly Bricks](..\bricks\godly-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\godly-bricks.md">Godly Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBrickStairs.png?raw=true" alt="" data-size="line"> [Godly Brick Stairs](godly-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBrickStairs.png?raw=true" alt="" data-size="line"> <a href="godly-brick-stairs.md">Godly Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="" data-size="line"> [Godly Bricks](..\bricks\godly-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\godly-bricks.md">Godly Bricks</a>
 
 {% endtab %}
 

@@ -37,19 +37,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> [Cut Demonic](..\cut-blocks\cut-demonic.md)
+* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-demonic.md">Cut Demonic</a>
 
-*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> [Glowstone](https://minecraft.wiki/w/Glowstone)
+*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glowstone">Glowstone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBulb.png?raw=true" alt="" data-size="line"> [Demonic Bulb](demonic-bulb.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBulb.png?raw=true" alt="" data-size="line"> <a href="demonic-bulb.md">Demonic Bulb</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\..\items\ingots\demonic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\demonic-ingot.md">Demonic Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> [Cut Demonic](..\cut-blocks\cut-demonic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-demonic.md">Cut Demonic</a>
 
 {% endtab %}
 

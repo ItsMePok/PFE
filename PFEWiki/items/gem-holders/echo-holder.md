@@ -28,17 +28,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> [Echo Shard](https://minecraft.wiki/w/Echo_Shard)
+* 4x <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Echo_Shard">Echo Shard</a>
 
-*  <img src="https://minecraft.wiki/images/Sculk_Sensor_BE2.gif?075c0" alt="" data-size="line"> [Sculk Sensor](https://minecraft.wiki/w/Sculk_Sensor)
+*  <img src="https://minecraft.wiki/images/Sculk_Sensor_BE2.gif?075c0" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Sculk_Sensor">Sculk Sensor</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> [Echo Holder](echo-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> <a href="echo-holder.md">Echo Holder</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> [Echo Shard](https://minecraft.wiki/w/Echo_Shard)
+* <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Echo_Shard">Echo Shard</a>
 
 {% endtab %}
 

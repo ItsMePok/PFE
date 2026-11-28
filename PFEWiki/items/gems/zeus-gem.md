@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Trident_%28item%29_JE2_BE1.png?6f7d2" alt="" data-size="line"> [Trident](https://minecraft.wiki/w/Trident#Item)
+* 4x <img src="https://minecraft.wiki/images/Trident_%28item%29_JE2_BE1.png?6f7d2" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Trident#Item">Trident</a>
 
-* 4x <img src="https://minecraft.wiki/images/Yellow_Glazed_Terracotta_%28S%29_JE1_BE1.png?03e29" alt="" data-size="line"> [Yellow Glazed Terracotta](https://minecraft.wiki/w/Glazed_Terracotta#Yellow)
+* 4x <img src="https://minecraft.wiki/images/Yellow_Glazed_Terracotta_%28S%29_JE1_BE1.png?03e29" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glazed_Terracotta#Yellow">Yellow Glazed Terracotta</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> [Rain Gem](rain-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> <a href="rain-gem.md">Rain Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zeus_gem.png?raw=true" alt="" data-size="line"> [Zeus Gem](zeus-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zeus_gem.png?raw=true" alt="" data-size="line"> <a href="zeus-gem.md">Zeus Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](..\gem-holders\diamond-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
 {% endtab %}
 

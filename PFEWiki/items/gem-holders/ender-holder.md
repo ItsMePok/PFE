@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\ingots\shade-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\shade-ingot.md">Shade Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Eye_of_Ender_JE2_BE2.png?3e29b" alt="" data-size="line"> [Eye of Ender](https://minecraft.wiki/w/Eye_of_Ender)
+*  <img src="https://minecraft.wiki/images/Eye_of_Ender_JE2_BE2.png?3e29b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Eye_of_Ender">Eye of Ender</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Ender Holder](ender-holder.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="ender-holder.md">Ender Holder</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\ingots\shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\shade-ingot.md">Shade Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Eye_of_Ender_JE2_BE2.png?3e29b" alt="" data-size="line"> [Eye of Ender](https://minecraft.wiki/w/Eye_of_Ender)
+* <img src="https://minecraft.wiki/images/Eye_of_Ender_JE2_BE2.png?3e29b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Eye_of_Ender">Eye of Ender</a>
 
 {% endtab %}
 

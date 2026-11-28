@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](..\..\items\gem-holders\diamond-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
-*  <img src="undefined" alt="" data-size="line"> [Gravity Gem](..\..\items\gems\gravity-gem.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gems\gravity-gem.md">Gravity Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gravity_ring.png?raw=true" alt="" data-size="line"> [Gravity Ring](gravity-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gravity_ring.png?raw=true" alt="" data-size="line"> <a href="gravity-ring.md">Gravity Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Gravity Gem](..\..\items\gems\gravity-gem.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gems\gravity-gem.md">Gravity Gem</a>
 
 {% endtab %}
 

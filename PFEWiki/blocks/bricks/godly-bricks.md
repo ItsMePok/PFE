@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> [Cut Godly](..\cut-blocks\cut-godly.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-godly.md">Cut Godly</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="" data-size="line"> [Godly Bricks](godly-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="" data-size="line"> <a href="godly-bricks.md">Godly Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> [Block of Godly](..\ore-blocks\godly-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\godly-block.md">Block of Godly</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\items\ingots\godly-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
 {% endtab %}
 
@@ -61,15 +61,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> [Godly Bricks Slab](..\slabs\brick-slabs\godly-brick-slab.md)
+* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\godly-brick-slab.md">Godly Bricks Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="" data-size="line"> [Godly Bricks](godly-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="" data-size="line"> <a href="godly-bricks.md">Godly Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Godly Bricks Slab](..\slabs\brick-slabs\godly-brick-slab.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\godly-brick-slab.md">Godly Bricks Slab</a>
 
 {% endtab %}
 

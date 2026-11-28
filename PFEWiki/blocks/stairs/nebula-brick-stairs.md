@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="" data-size="line"> [Nebula Bricks](..\bricks\nebula-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\nebula-bricks.md">Nebula Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBrickStairs.png?raw=true" alt="" data-size="line"> [Nebula Brick Stairs](nebula-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBrickStairs.png?raw=true" alt="" data-size="line"> <a href="nebula-brick-stairs.md">Nebula Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="" data-size="line"> [Nebula Bricks](..\bricks\nebula-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\nebula-bricks.md">Nebula Bricks</a>
 
 {% endtab %}
 

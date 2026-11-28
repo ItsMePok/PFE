@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\raw-ore-blocks\block-of-raw-astral.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-astral.md">Block of Raw Astral</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralStairs.png?raw=true" alt="" data-size="line"> [Raw Astral Stairs](raw-astral-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralStairs.png?raw=true" alt="" data-size="line"> <a href="raw-astral-stairs.md">Raw Astral Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\raw-ore-blocks\block-of-raw-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-astral.md">Block of Raw Astral</a>
 
 {% endtab %}
 

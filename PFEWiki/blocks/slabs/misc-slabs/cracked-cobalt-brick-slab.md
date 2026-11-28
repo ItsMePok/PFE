@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="" data-size="line"> [Cracked Cobalt Bricks](..\..\bricks\cracked-cobalt-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\cracked-cobalt-bricks.md">Cracked Cobalt Bricks</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Cracked Cobalt Bricks Slab](cracked-cobalt-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="cracked-cobalt-brick-slab.md">Cracked Cobalt Bricks Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Cobalt](..\..\ore-blocks\cobalt-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\cobalt-block.md">Block of Cobalt</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="undefined" alt="" data-size="line"> [Cobalt Bricks](..\..\bricks\cobalt-bricks.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
 
 {% endtab %}
 

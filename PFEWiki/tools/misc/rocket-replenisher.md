@@ -28,25 +28,25 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\items\ingots\radium-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/receiver.png?raw=true" alt="" data-size="line"> [Receiver](..\..\items\crafting-components\receiver.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/receiver.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\receiver.md">Receiver</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> [Banished Star x4](..\..\items\banished-stars\banished-star-x4.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x4.md">Banished Star x4</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_manipulator.png?raw=true" alt="" data-size="line"> [Item Manipulator](..\..\items\crafting-components\item-manipulator.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_manipulator.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\item-manipulator.md">Item Manipulator</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rocket_replenisher.png?raw=true" alt="" data-size="line"> [Rocket Replenisher](rocket-replenisher.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rocket_replenisher.png?raw=true" alt="" data-size="line"> <a href="rocket-replenisher.md">Rocket Replenisher</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\items\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
 {% endtab %}
 

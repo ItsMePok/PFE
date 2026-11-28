@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShade.png?raw=true" alt="" data-size="line"> [Cut Shade](..\cut-blocks\cut-shade.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShade.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-shade.md">Cut Shade</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShadeStairs.png?raw=true" alt="" data-size="line"> [Cut Shade Stairs](cut-shade-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShadeStairs.png?raw=true" alt="" data-size="line"> <a href="cut-shade-stairs.md">Cut Shade Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShade.png?raw=true" alt="" data-size="line"> [Cut Shade](..\cut-blocks\cut-shade.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShade.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-shade.md">Cut Shade</a>
 
 {% endtab %}
 

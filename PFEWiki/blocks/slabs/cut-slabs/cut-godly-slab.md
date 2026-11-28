@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> [Cut Godly](..\..\cut-blocks\cut-godly.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-godly.md">Cut Godly</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodlySlab.png?raw=true" alt="" data-size="line"> [Cut Godly Slab](cut-godly-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodlySlab.png?raw=true" alt="" data-size="line"> <a href="cut-godly-slab.md">Cut Godly Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> [Godly Ingot](..\..\..\items\ingots\godly-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\godly-ingot.md">Godly Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> [Cut Godly](..\..\cut-blocks\cut-godly.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-godly.md">Cut Godly</a>
 
 {% endtab %}
 

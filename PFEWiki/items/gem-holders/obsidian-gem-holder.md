@@ -28,15 +28,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Obsidian_JE3_BE2.png?0a8ae" alt="" data-size="line"> [Obsidian](https://minecraft.wiki/w/Obsidian)
+* 4x <img src="https://minecraft.wiki/images/Obsidian_JE3_BE2.png?0a8ae" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Obsidian">Obsidian</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> [Obsidian Gem Holder](obsidian-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> <a href="obsidian-gem-holder.md">Obsidian Gem Holder</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Obsidian_JE3_BE2.png?0a8ae" alt="" data-size="line"> [Obsidian](https://minecraft.wiki/w/Obsidian)
+* <img src="https://minecraft.wiki/images/Obsidian_JE3_BE2.png?0a8ae" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Obsidian">Obsidian</a>
 
 {% endtab %}
 

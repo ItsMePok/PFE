@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-*  <img src="https://minecraft.wiki/images/Music_Disc_Pigstep_JE1_BE1.png?b760c" alt="" data-size="line"> [Music Disc - Pigstep](https://minecraft.wiki/w/Music_Disc_Pigstep)
+*  <img src="https://minecraft.wiki/images/Music_Disc_Pigstep_JE1_BE1.png?b760c" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Pigstep">Music Disc - Pigstep</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_pigstep.png?raw=true" alt="" data-size="line"> [Cassette: Pigstep](pigstep.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_pigstep.png?raw=true" alt="" data-size="line"> <a href="pigstep.md">Cassette: Pigstep</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_Pigstep_JE1_BE1.png?b760c" alt="" data-size="line"> [Music Disc - Pigstep](https://minecraft.wiki/w/Music_Disc_Pigstep)
+* <img src="https://minecraft.wiki/images/Music_Disc_Pigstep_JE1_BE1.png?b760c" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Pigstep">Music Disc - Pigstep</a>
 
 {% endtab %}
 

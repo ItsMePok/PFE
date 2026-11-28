@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\ingots\onyx-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7" alt="" data-size="line"> [Crying Obsidian](https://minecraft.wiki/w/Crying_Obsidian)
+*  <img src="https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Crying_Obsidian">Crying Obsidian</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](onyx-shaft.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="onyx-shaft.md">Onyx Stick</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7" alt="" data-size="line"> [Crying Obsidian](https://minecraft.wiki/w/Crying_Obsidian)
+* <img src="https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Crying_Obsidian">Crying Obsidian</a>
 
 {% endtab %}
 

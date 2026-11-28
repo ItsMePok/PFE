@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Void](..\raw-ore-blocks\block-of-raw-void.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-void.md">Block of Raw Void</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidStairs.png?raw=true" alt="" data-size="line"> [Raw Void Stairs](raw-void-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidStairs.png?raw=true" alt="" data-size="line"> <a href="raw-void-stairs.md">Raw Void Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Void](..\raw-ore-blocks\block-of-raw-void.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-void.md">Block of Raw Void</a>
 
 {% endtab %}
 

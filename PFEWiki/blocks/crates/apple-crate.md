@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Apple_JE3_BE3.png?3853a" alt="" data-size="line"> [Apple](https://minecraft.wiki/w/Apple)
+* 8x <img src="https://minecraft.wiki/images/Apple_JE3_BE3.png?3853a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Apple">Apple</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AppleCrate.png?raw=true" alt="" data-size="line"> [Apple Crate](apple-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AppleCrate.png?raw=true" alt="" data-size="line"> <a href="apple-crate.md">Apple Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Apple_JE3_BE3.png?3853a" alt="" data-size="line"> [Apple](https://minecraft.wiki/w/Apple)
+* <img src="https://minecraft.wiki/images/Apple_JE3_BE3.png?3853a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Apple">Apple</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

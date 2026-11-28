@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> [Galaxy Bricks](..\bricks\galaxy-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\galaxy-bricks.md">Galaxy Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBrickWall.png?raw=true" alt="" data-size="line"> [Galaxy Brick Wall](galaxy-brick-wall.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBrickWall.png?raw=true" alt="" data-size="line"> <a href="galaxy-brick-wall.md">Galaxy Brick Wall</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\ore-blocks\galaxy-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> [Galaxy Bricks](..\bricks\galaxy-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\galaxy-bricks.md">Galaxy Bricks</a>
 
 {% endtab %}
 

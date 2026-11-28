@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltGlass.png?raw=true" alt="" data-size="line"> [Cobalt Glass](..\..\blocks\glass\cobalt-glass.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltGlass.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\glass\cobalt-glass.md">Cobalt Glass</a>
 
-* 4x <img src="https://minecraft.wiki/images/Water_Bottle_JE2.png?acae5" alt="" data-size="line"> [Potion (ERROR)](https://minecraft.wiki/w/Potion)
+* 4x <img src="https://minecraft.wiki/images/Water_Bottle_JE2.png?acae5" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Potion">Potion (ERROR)</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\ingots\shade-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\shade-ingot.md">Shade Ingot</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_gem.png?raw=true" alt="" data-size="line"> [Shadow Gem](shadow-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_gem.png?raw=true" alt="" data-size="line"> <a href="shadow-gem.md">Shadow Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](..\gem-holders\diamond-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
 {% endtab %}
 

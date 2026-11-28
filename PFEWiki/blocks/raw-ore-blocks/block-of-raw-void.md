@@ -37,15 +37,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_void.png?raw=true" alt="" data-size="line"> [Raw Void](..\..\items\raw-ore\raw-void.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_void.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-void.md">Raw Void</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Void](block-of-raw-void.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-void.md">Block of Raw Void</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_void.png?raw=true" alt="" data-size="line"> [Raw Void](..\..\items\raw-ore\raw-void.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_void.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-void.md">Raw Void</a>
 
 {% endtab %}
 
@@ -60,15 +60,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidSlab.png?raw=true" alt="" data-size="line"> [Raw Void Slab](..\slabs\raw-ore-slabs\raw-void-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-void-slab.md">Raw Void Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Void](block-of-raw-void.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-void.md">Block of Raw Void</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidSlab.png?raw=true" alt="" data-size="line"> [Raw Void Slab](..\slabs\raw-ore-slabs\raw-void-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-void-slab.md">Raw Void Slab</a>
 
 {% endtab %}
 

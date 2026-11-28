@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Water_Bucket_JE2_BE2.png?db4ce" alt="" data-size="line"> [Water Bucket](https://minecraft.wiki/w/Water_Bucket)
+* 4x <img src="https://minecraft.wiki/images/Water_Bucket_JE2_BE2.png?db4ce" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Water_Bucket">Water Bucket</a>
 
-* 4x <img src="https://minecraft.wiki/images/Lapis_Lazuli_JE2_BE2.png?03506" alt="" data-size="line"> [Lapis Lazuli](https://minecraft.wiki/w/Lapis_Lazuli)
+* 4x <img src="https://minecraft.wiki/images/Lapis_Lazuli_JE2_BE2.png?03506" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Lapis_Lazuli">Lapis Lazuli</a>
 
-*  <img src="https://minecraft.wiki/images/Cauldron_JE8.png?baeb8" alt="" data-size="line"> [Cauldron](https://minecraft.wiki/w/Cauldron)
+*  <img src="https://minecraft.wiki/images/Cauldron_JE8.png?baeb8" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cauldron">Cauldron</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> [Rain Gem](rain-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> <a href="rain-gem.md">Rain Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\gem-holders\golden-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
 {% endtab %}
 

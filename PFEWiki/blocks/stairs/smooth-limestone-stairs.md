@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> [Smooth Limestone](..\misc\smooth-limestone.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> <a href="..\misc\smooth-limestone.md">Smooth Limestone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestoneStairs.png?raw=true" alt="" data-size="line"> [Smooth Limestone Stairs](smooth-limestone-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestoneStairs.png?raw=true" alt="" data-size="line"> <a href="smooth-limestone-stairs.md">Smooth Limestone Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> [Smooth Limestone](..\misc\smooth-limestone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> <a href="..\misc\smooth-limestone.md">Smooth Limestone</a>
 
 {% endtab %}
 

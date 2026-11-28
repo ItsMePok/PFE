@@ -37,33 +37,33 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="" data-size="line"> [Cut Cobalt](..\cut-blocks\cut-cobalt.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-cobalt.md">Cut Cobalt</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> [Wire](..\..\items\crafting-components\wire.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\wire.md">Wire</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> [Rain Gem](..\..\items\gems\rain-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\rain-gem.md">Rain Gem</a>
 
-*  <img src="https://minecraft.wiki/images/Daylight_Detector_JE1_BE1.png?c5bbc" alt="" data-size="line"> [Daylight Detector](https://minecraft.wiki/w/Daylight_Detector)
+*  <img src="https://minecraft.wiki/images/Daylight_Detector_JE1_BE1.png?c5bbc" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Daylight_Detector">Daylight Detector</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Barometer.png?raw=true" alt="" data-size="line"> [Barometer](barometer.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Barometer.png?raw=true" alt="" data-size="line"> <a href="barometer.md">Barometer</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="" data-size="line"> [Cut Cobalt](..\cut-blocks\cut-cobalt.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-cobalt.md">Cut Cobalt</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> [Wire](..\..\items\crafting-components\wire.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\wire.md">Wire</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> [Rain Gem](..\..\items\gems\rain-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\rain-gem.md">Rain Gem</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-* <img src="https://minecraft.wiki/images/Daylight_Detector_JE1_BE1.png?c5bbc" alt="" data-size="line"> [Daylight Detector](https://minecraft.wiki/w/Daylight_Detector)
+* <img src="https://minecraft.wiki/images/Daylight_Detector_JE1_BE1.png?c5bbc" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Daylight_Detector">Daylight Detector</a>
 
 {% endtab %}
 

@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="undefined" alt="" data-size="line"> [Ender Holder](..\..\items\gem-holders\ender-holder.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gem-holders\ender-holder.md">Ender Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> [Warp Gem](..\..\items\gems\warp-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\warp-gem.md">Warp Gem</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_ring.png?raw=true" alt="" data-size="line"> [Warp Ring](warp-ring.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_ring.png?raw=true" alt="" data-size="line"> <a href="warp-ring.md">Warp Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> [Warp Gem](..\..\items\gems\warp-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\warp-gem.md">Warp Gem</a>
 
-* <img src="undefined" alt="" data-size="line"> [Ender Holder](..\..\items\gem-holders\ender-holder.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gem-holders\ender-holder.md">Ender Holder</a>
 
 {% endtab %}
 

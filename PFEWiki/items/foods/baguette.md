@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://minecraft.wiki/images/Wheat_JE2_BE2.png?b8cd3" alt="" data-size="line"> [Wheat](https://minecraft.wiki/w/Wheat)
+* 2x <img src="https://minecraft.wiki/images/Wheat_JE2_BE2.png?b8cd3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Wheat">Wheat</a>
 
-*  <img src="https://minecraft.wiki/images/Bread_JE3_BE3.png?e1046" alt="" data-size="line"> [Bread](https://minecraft.wiki/w/Bread)
+*  <img src="https://minecraft.wiki/images/Bread_JE3_BE3.png?e1046" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Bread">Bread</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/baguette.png?raw=true" alt="" data-size="line"> [Baguette](baguette.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/baguette.png?raw=true" alt="" data-size="line"> <a href="baguette.md">Baguette</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Bread_JE3_BE3.png?e1046" alt="" data-size="line"> [Bread](https://minecraft.wiki/w/Bread)
+* <img src="https://minecraft.wiki/images/Bread_JE3_BE3.png?e1046" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Bread">Bread</a>
 
-* <img src="https://minecraft.wiki/images/Wheat_JE2_BE2.png?b8cd3" alt="" data-size="line"> [Wheat](https://minecraft.wiki/w/Wheat)
+* <img src="https://minecraft.wiki/images/Wheat_JE2_BE2.png?b8cd3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Wheat">Wheat</a>
 
 {% endtab %}
 

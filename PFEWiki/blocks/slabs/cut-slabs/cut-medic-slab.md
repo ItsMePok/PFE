@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> [Cut Medic](..\..\cut-blocks\cut-medic.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-medic.md">Cut Medic</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicSlab.png?raw=true" alt="" data-size="line"> [Cut Medic Slab](cut-medic-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicSlab.png?raw=true" alt="" data-size="line"> <a href="cut-medic-slab.md">Cut Medic Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> [Medic Ingot](..\..\..\items\ingots\medic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\medic-ingot.md">Medic Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> [Cut Medic](..\..\cut-blocks\cut-medic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-medic.md">Cut Medic</a>
 
 {% endtab %}
 

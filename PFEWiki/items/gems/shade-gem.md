@@ -28,25 +28,25 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\ingots\shade-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\shade-ingot.md">Shade Ingot</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\ingots\radium-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\radium-ingot.md">Radium Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_ring.png?raw=true" alt="" data-size="line"> [Warp Ring](..\..\tools\rings\warp-ring.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_ring.png?raw=true" alt="" data-size="line"> <a href="..\..\tools\rings\warp-ring.md">Warp Ring</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_gem.png?raw=true" alt="" data-size="line"> [Shade Gem](shade-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_gem.png?raw=true" alt="" data-size="line"> <a href="shade-gem.md">Shade Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Ender Holder](..\gem-holders\ender-holder.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\gem-holders\ender-holder.md">Ender Holder</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_ring.png?raw=true" alt="" data-size="line"> [Warp Ring](..\..\tools\rings\warp-ring.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_ring.png?raw=true" alt="" data-size="line"> <a href="..\..\tools\rings\warp-ring.md">Warp Ring</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\radium-ingot.md">Radium Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\ingots\shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\shade-ingot.md">Shade Ingot</a>
 
 {% endtab %}
 

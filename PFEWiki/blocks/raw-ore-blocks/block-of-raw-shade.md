@@ -37,15 +37,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_shade.png?raw=true" alt="" data-size="line"> [Raw Shade](..\..\items\raw-ore\raw-shade.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_shade.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-shade.md">Raw Shade</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Shade](block-of-raw-shade.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-shade.md">Block of Raw Shade</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_shade.png?raw=true" alt="" data-size="line"> [Raw Shade](..\..\items\raw-ore\raw-shade.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_shade.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-shade.md">Raw Shade</a>
 
 {% endtab %}
 
@@ -60,15 +60,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeSlab.png?raw=true" alt="" data-size="line"> [Raw Shade Slab](..\slabs\raw-ore-slabs\raw-shade-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-shade-slab.md">Raw Shade Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Shade](block-of-raw-shade.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-shade.md">Block of Raw Shade</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeSlab.png?raw=true" alt="" data-size="line"> [Raw Shade Slab](..\slabs\raw-ore-slabs\raw-shade-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-shade-slab.md">Raw Shade Slab</a>
 
 {% endtab %}
 

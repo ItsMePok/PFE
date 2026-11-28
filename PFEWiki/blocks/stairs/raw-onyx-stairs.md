@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Onyx](..\raw-ore-blocks\block-of-raw-onyx.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-onyx.md">Block of Raw Onyx</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxStairs.png?raw=true" alt="" data-size="line"> [Raw Onyx Stairs](raw-onyx-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxStairs.png?raw=true" alt="" data-size="line"> <a href="raw-onyx-stairs.md">Raw Onyx Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Onyx](..\raw-ore-blocks\block-of-raw-onyx.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-onyx.md">Block of Raw Onyx</a>
 
 {% endtab %}
 

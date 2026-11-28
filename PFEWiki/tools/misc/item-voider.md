@@ -28,17 +28,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Cactus_BE4.png?9ff95" alt="" data-size="line"> [Cactus](https://minecraft.wiki/w/Cactus)
+*  <img src="https://minecraft.wiki/images/Cactus_BE4.png?9ff95" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cactus">Cactus</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_voider.png?raw=true" alt="" data-size="line"> [Item Voider](item-voider.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_voider.png?raw=true" alt="" data-size="line"> <a href="item-voider.md">Item Voider</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
 {% endtab %}
 

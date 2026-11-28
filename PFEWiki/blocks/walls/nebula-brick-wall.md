@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="" data-size="line"> [Nebula Bricks](..\bricks\nebula-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\nebula-bricks.md">Nebula Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBrickWall.png?raw=true" alt="" data-size="line"> [Nebula Brick Wall](nebula-brick-wall.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBrickWall.png?raw=true" alt="" data-size="line"> <a href="nebula-brick-wall.md">Nebula Brick Wall</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="" data-size="line"> [Block of Nebula](..\ore-blocks\block-of-nebula.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-nebula.md">Block of Nebula</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="" data-size="line"> [Nebula Bricks](..\bricks\nebula-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\nebula-bricks.md">Nebula Bricks</a>
 
 {% endtab %}
 

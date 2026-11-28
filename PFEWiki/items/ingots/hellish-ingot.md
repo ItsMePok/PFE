@@ -43,15 +43,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> [Block of Hellish](..\..\blocks\ore-blocks\hellish-block.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\hellish-block.md">Block of Hellish</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](hellish-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="hellish-ingot.md">Hellish Ingot</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> [Block of Hellish](..\..\blocks\ore-blocks\hellish-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\hellish-block.md">Block of Hellish</a>
 
 {% endtab %}
 
@@ -86,15 +86,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="" data-size="line"> [Hellish Nugget](..\nuggets\hellish-nugget.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="" data-size="line"> <a href="..\nuggets\hellish-nugget.md">Hellish Nugget</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](hellish-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="hellish-ingot.md">Hellish Ingot</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="" data-size="line"> [Hellish Nugget](..\nuggets\hellish-nugget.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="" data-size="line"> <a href="..\nuggets\hellish-nugget.md">Hellish Nugget</a>
 
 {% endtab %}
 

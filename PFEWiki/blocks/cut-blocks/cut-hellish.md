@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> [Block of Hellish](..\ore-blocks\hellish-block.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\hellish-block.md">Block of Hellish</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> [Cut Hellish](cut-hellish.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> <a href="cut-hellish.md">Cut Hellish</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\items\ingots\hellish-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
 {% endtab %}
 
@@ -59,15 +59,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellishSlab.png?raw=true" alt="" data-size="line"> [Cut Hellish Slab](..\slabs\cut-slabs\cut-hellish-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellishSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-hellish-slab.md">Cut Hellish Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> [Cut Hellish](cut-hellish.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> <a href="cut-hellish.md">Cut Hellish</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellishSlab.png?raw=true" alt="" data-size="line"> [Cut Hellish Slab](..\slabs\cut-slabs\cut-hellish-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellishSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-hellish-slab.md">Cut Hellish Slab</a>
 
 {% endtab %}
 

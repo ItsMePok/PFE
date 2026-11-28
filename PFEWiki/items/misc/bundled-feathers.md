@@ -23,15 +23,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://minecraft.wiki/images/Feather_JE3_BE2.png?b869b" alt="" data-size="line"> [Feather](https://minecraft.wiki/w/Feather)
+* 9x <img src="https://minecraft.wiki/images/Feather_JE3_BE2.png?b869b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Feather">Feather</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/bundled_feathers.png?raw=true" alt="" data-size="line"> [Bundled Feathers](bundled-feathers.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/bundled_feathers.png?raw=true" alt="" data-size="line"> <a href="bundled-feathers.md">Bundled Feathers</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Feather_JE3_BE2.png?b869b" alt="" data-size="line"> [Feather](https://minecraft.wiki/w/Feather)
+* <img src="https://minecraft.wiki/images/Feather_JE3_BE2.png?b869b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Feather">Feather</a>
 
 {% endtab %}
 

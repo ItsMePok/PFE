@@ -31,7 +31,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wood_helmet.png?raw=true" alt="" data-size="line"> [Wood Helmet](wood-helmet.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wood_helmet.png?raw=true" alt="" data-size="line"> <a href="wood-helmet.md">Wood Helmet</a>
 
 Recipe can be unlocked with:
 

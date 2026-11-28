@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> [Cut Medic](..\cut-blocks\cut-medic.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-medic.md">Cut Medic</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicStairs.png?raw=true" alt="" data-size="line"> [Cut Medic Stairs](cut-medic-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicStairs.png?raw=true" alt="" data-size="line"> <a href="cut-medic-stairs.md">Cut Medic Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> [Cut Medic](..\cut-blocks\cut-medic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-medic.md">Cut Medic</a>
 
 {% endtab %}
 

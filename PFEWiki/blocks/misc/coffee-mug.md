@@ -34,23 +34,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyMug.png?raw=true" alt="" data-size="line"> [Empty Mug](empty-mug.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyMug.png?raw=true" alt="" data-size="line"> <a href="empty-mug.md">Empty Mug</a>
 
-* 2x <img src="https://minecraft.wiki/images/Cocoa_Beans_JE4_BE3.png?48f20" alt="" data-size="line"> [Cocoa Beans](https://minecraft.wiki/w/Cocoa_Beans)
+* 2x <img src="https://minecraft.wiki/images/Cocoa_Beans_JE4_BE3.png?48f20" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cocoa_Beans">Cocoa Beans</a>
 
-*  <img src="https://minecraft.wiki/images/Water_Bottle_JE2.png?acae5" alt="" data-size="line"> [Potion (ERROR)](https://minecraft.wiki/w/Potion)
+*  <img src="https://minecraft.wiki/images/Water_Bottle_JE2.png?acae5" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Potion">Potion (ERROR)</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CoffeeMug.png?raw=true" alt="" data-size="line"> [Coffee Mug](coffee-mug.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CoffeeMug.png?raw=true" alt="" data-size="line"> <a href="coffee-mug.md">Coffee Mug</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyMug.png?raw=true" alt="" data-size="line"> [Empty Mug](empty-mug.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyMug.png?raw=true" alt="" data-size="line"> <a href="empty-mug.md">Empty Mug</a>
 
-* <img src="https://minecraft.wiki/images/Cocoa_Beans_JE4_BE3.png?48f20" alt="" data-size="line"> [Cocoa Beans](https://minecraft.wiki/w/Cocoa_Beans)
+* <img src="https://minecraft.wiki/images/Cocoa_Beans_JE4_BE3.png?48f20" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cocoa_Beans">Cocoa Beans</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> [Smooth Limestone](smooth-limestone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="" data-size="line"> <a href="smooth-limestone.md">Smooth Limestone</a>
 
 {% endtab %}
 

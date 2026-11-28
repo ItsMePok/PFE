@@ -32,17 +32,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Elevator.png?raw=true" alt="" data-size="line"> [Elevator](elevator.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Elevator.png?raw=true" alt="" data-size="line"> <a href="elevator.md">Elevator</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Omnivator.png?raw=true" alt="" data-size="line"> [Omnivator](omnivator.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Omnivator.png?raw=true" alt="" data-size="line"> <a href="omnivator.md">Omnivator</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Elevator.png?raw=true" alt="" data-size="line"> [Elevator](elevator.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Elevator.png?raw=true" alt="" data-size="line"> <a href="elevator.md">Elevator</a>
 
 {% endtab %}
 

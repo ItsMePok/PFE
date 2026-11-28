@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> [Banished Star x4](..\..\items\banished-stars\banished-star-x4.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x4.md">Banished Star x4</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x5.png?raw=true" alt="" data-size="line"> [Banished Star x5](..\..\items\banished-stars\banished-star-x5.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x5.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x5.md">Banished Star x5</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x3.png?raw=true" alt="" data-size="line"> [Banished Star x3](..\..\items\banished-stars\banished-star-x3.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x3.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x3.md">Banished Star x3</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> [Banished Stick](..\..\items\sticks\banished-stick.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\banished-stick.md">Banished Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_battleaxe.png?raw=true" alt="" data-size="line"> [Banished Battleaxe](banished-battleaxe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_battleaxe.png?raw=true" alt="" data-size="line"> <a href="banished-battleaxe.md">Banished Battleaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> [Banished Stick](..\..\items\sticks\banished-stick.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\banished-stick.md">Banished Stick</a>
 
 {% endtab %}
 

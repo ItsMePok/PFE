@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricks.png?raw=true" alt="" data-size="line"> [Hellish Bricks](..\bricks\hellish-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\hellish-bricks.md">Hellish Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBrickStairs.png?raw=true" alt="" data-size="line"> [Hellish Brick Stairs](hellish-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBrickStairs.png?raw=true" alt="" data-size="line"> <a href="hellish-brick-stairs.md">Hellish Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricks.png?raw=true" alt="" data-size="line"> [Hellish Bricks](..\bricks\hellish-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\hellish-bricks.md">Hellish Bricks</a>
 
 {% endtab %}
 

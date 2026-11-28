@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> [Polished Shadowstone](..\misc\polished-shadowstone.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> <a href="..\misc\polished-shadowstone.md">Polished Shadowstone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstoneStairs.png?raw=true" alt="" data-size="line"> [Polished Shadowstone Stairs](polished-shadowstone-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstoneStairs.png?raw=true" alt="" data-size="line"> <a href="polished-shadowstone-stairs.md">Polished Shadowstone Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> [Polished Shadowstone](..\misc\polished-shadowstone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> <a href="..\misc\polished-shadowstone.md">Polished Shadowstone</a>
 
 {% endtab %}
 

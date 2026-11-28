@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Fire_Charge_JE2_BE2.png?07e21" alt="" data-size="line"> [Fire Charge](https://minecraft.wiki/w/Fire_Charge)
+* 4x <img src="https://minecraft.wiki/images/Fire_Charge_JE2_BE2.png?07e21" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Fire_Charge">Fire Charge</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\ingots\hellish-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\hellish-ingot.md">Hellish Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> [Netherite Ingot](https://minecraft.wiki/w/Netherite_Ingot)
+*  <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/blaze_gem.png?raw=true" alt="" data-size="line"> [Blaze Gem](blaze-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/blaze_gem.png?raw=true" alt="" data-size="line"> <a href="blaze-gem.md">Blaze Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\gem-holders\golden-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
 {% endtab %}
 

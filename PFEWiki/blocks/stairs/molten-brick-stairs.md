@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> [Molten Bricks](..\bricks\molten-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\molten-bricks.md">Molten Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBrickStairs.png?raw=true" alt="" data-size="line"> [Molten Brick Stairs](molten-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBrickStairs.png?raw=true" alt="" data-size="line"> <a href="molten-brick-stairs.md">Molten Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> [Molten Bricks](..\bricks\molten-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\molten-bricks.md">Molten Bricks</a>
 
 {% endtab %}
 

@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> [Paper](https://minecraft.wiki/w/Paper)
+*  <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\items\ingots\shade-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/config.png?raw=true" alt="" data-size="line"> [Config](config.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/config.png?raw=true" alt="" data-size="line"> <a href="config.md">Config</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> [Paper](https://minecraft.wiki/w/Paper)
+* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\items\ingots\shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
 {% endtab %}
 

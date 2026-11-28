@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/TNT_JE3_BE2.png?62989&format=original" alt="" data-size="line"> [TNT](https://minecraft.wiki/w/TNT)
+* 4x <img src="https://minecraft.wiki/images/TNT_JE3_BE2.png?62989&format=original" alt="" data-size="line"> <a href="https://minecraft.wiki/w/TNT">TNT</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\ingots\onyx-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="" data-size="line"> [Block of Netherite](https://minecraft.wiki/w/Block_of_Netherite)
+*  <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Netherite">Block of Netherite</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_gem.png?raw=true" alt="" data-size="line"> [Kapow Gem](kapow-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_gem.png?raw=true" alt="" data-size="line"> <a href="kapow-gem.md">Kapow Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_holder.png?raw=true" alt="" data-size="line"> [Kapow Holder](..\gem-holders\kapow-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\kapow-holder.md">Kapow Holder</a>
 
 {% endtab %}
 

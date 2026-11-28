@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShade.png?raw=true" alt="" data-size="line"> [Cut Shade](..\cut-blocks\cut-shade.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShade.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-shade.md">Cut Shade</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBricks.png?raw=true" alt="" data-size="line"> [Shade Bricks](shade-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBricks.png?raw=true" alt="" data-size="line"> <a href="shade-bricks.md">Shade Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="" data-size="line"> [Block of Shade](..\ore-blocks\block-of-shade.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-shade.md">Block of Shade</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\..\items\ingots\shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
 {% endtab %}
 
@@ -61,15 +61,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> [Shade Bricks Slab](..\slabs\brick-slabs\shade-brick-slab.md)
+* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\shade-brick-slab.md">Shade Bricks Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBricks.png?raw=true" alt="" data-size="line"> [Shade Bricks](shade-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBricks.png?raw=true" alt="" data-size="line"> <a href="shade-bricks.md">Shade Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Shade Bricks Slab](..\slabs\brick-slabs\shade-brick-slab.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\shade-brick-slab.md">Shade Bricks Slab</a>
 
 {% endtab %}
 

@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-*  <img src="https://minecraft.wiki/images/Music_Disc_Tears_JE1_BE1.png?ff16b" alt="" data-size="line"> [Music Disc - Tears](https://minecraft.wiki/w/Music_Disc_Tears)
+*  <img src="https://minecraft.wiki/images/Music_Disc_Tears_JE1_BE1.png?ff16b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Tears">Music Disc - Tears</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_tears.png?raw=true" alt="" data-size="line"> [Cassette: Tears](cassette-tears.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_tears.png?raw=true" alt="" data-size="line"> <a href="cassette-tears.md">Cassette: Tears</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](..\empty-cassette.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="..\empty-cassette.md">Empty Cassette</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_Tears_JE1_BE1.png?ff16b" alt="" data-size="line"> [Music Disc - Tears](https://minecraft.wiki/w/Music_Disc_Tears)
+* <img src="https://minecraft.wiki/images/Music_Disc_Tears_JE1_BE1.png?ff16b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Tears">Music Disc - Tears</a>
 
 {% endtab %}
 

@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Potato_JE3_BE2.png?27685" alt="" data-size="line"> [Potato](https://minecraft.wiki/w/Potato)
+* 8x <img src="https://minecraft.wiki/images/Potato_JE3_BE2.png?27685" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Potato">Potato</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PotatoCrate.png?raw=true" alt="" data-size="line"> [Potato Crate](potato-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PotatoCrate.png?raw=true" alt="" data-size="line"> <a href="potato-crate.md">Potato Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Potato_JE3_BE2.png?27685" alt="" data-size="line"> [Potato](https://minecraft.wiki/w/Potato)
+* <img src="https://minecraft.wiki/images/Potato_JE3_BE2.png?27685" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Potato">Potato</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

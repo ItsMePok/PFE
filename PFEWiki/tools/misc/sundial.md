@@ -28,31 +28,31 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> [Any Planks](https://minecraft.wiki/w/Planks)
+* 4x <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Planks">Any Planks</a>
 
-*  <img src="https://minecraft.wiki/images/Clock_JE3_BE3.gif?a4011" alt="" data-size="line"> [Clock](https://minecraft.wiki/w/Clock)
+*  <img src="https://minecraft.wiki/images/Clock_JE3_BE3.gif?a4011" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Clock">Clock</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> [Red Button](..\..\items\crafting-components\red-button.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\red-button.md">Red Button</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> [Wire](..\..\items\crafting-components\wire.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\wire.md">Wire</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/sundial.png?raw=true" alt="" data-size="line"> [Sundial](sundial.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/sundial.png?raw=true" alt="" data-size="line"> <a href="sundial.md">Sundial</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Clock_JE3_BE3.gif?a4011" alt="" data-size="line"> [Clock](https://minecraft.wiki/w/Clock)
+* <img src="https://minecraft.wiki/images/Clock_JE3_BE3.gif?a4011" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Clock">Clock</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> [Wire](..\..\items\crafting-components\wire.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wire.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\wire.md">Wire</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\..\items\crafting-components\plastic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\plastic.md">Plastic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> [Red Button](..\..\items\crafting-components\red-button.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\red-button.md">Red Button</a>
 
 {% endtab %}
 

@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Beetroot_JE2_BE2.png?649dc" alt="" data-size="line"> [Beetroot](https://minecraft.wiki/w/Beetroot)
+* 8x <img src="https://minecraft.wiki/images/Beetroot_JE2_BE2.png?649dc" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Beetroot">Beetroot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BeetrootCrate.png?raw=true" alt="" data-size="line"> [Beetroot Crate](beetroot-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BeetrootCrate.png?raw=true" alt="" data-size="line"> <a href="beetroot-crate.md">Beetroot Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Beetroot_JE2_BE2.png?649dc" alt="" data-size="line"> [Beetroot](https://minecraft.wiki/w/Beetroot)
+* <img src="https://minecraft.wiki/images/Beetroot_JE2_BE2.png?649dc" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Beetroot">Beetroot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

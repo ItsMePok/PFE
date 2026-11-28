@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\..\items\gem-holders\golden-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_gem.png?raw=true" alt="" data-size="line"> [Ice Gem](..\..\items\gems\ice-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\ice-gem.md">Ice Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_ring.png?raw=true" alt="" data-size="line"> [Ice Ring](ice-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_ring.png?raw=true" alt="" data-size="line"> <a href="ice-ring.md">Ice Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_gem.png?raw=true" alt="" data-size="line"> [Ice Gem](..\..\items\gems\ice-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\ice-gem.md">Ice Gem</a>
 
 {% endtab %}
 

@@ -28,27 +28,27 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Purpur_Block_JE2_BE2.png?f2101" alt="" data-size="line"> [Purpur Block](https://minecraft.wiki/w/Purpur_Block)
+* 4x <img src="https://minecraft.wiki/images/Purpur_Block_JE2_BE2.png?f2101" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Purpur_Block">Purpur Block</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> [GPS Module](..\crafting-components\gps-module.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\gps-module.md">GPS Module</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Astral](..\..\blocks\raw-ore-blocks\block-of-raw-astral.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-astral.md">Block of Raw Astral</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> [Springy Ring](..\..\undefined)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> <a href="..\..\undefined">Springy Ring</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
 Outputs:
 
-* 1x <img src="undefined" alt="" data-size="line"> [Gravity Gem](gravity-gem.md)
+* 1x <img src="undefined" alt="" data-size="line"> <a href="gravity-gem.md">Gravity Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](..\gem-holders\diamond-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> [Springy Ring](..\..\undefined)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> <a href="..\..\undefined">Springy Ring</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> [Raw Astral](..\raw-ore\raw-astral.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore\raw-astral.md">Raw Astral</a>
 
 {% endtab %}
 

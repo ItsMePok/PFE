@@ -28,31 +28,31 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\items\ingots\hellish-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> [Ender Pearl](https://minecraft.wiki/w/Ender_Pearl)
+*  <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Ender_Pearl">Ender Pearl</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\..\items\ingots\demonic-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\demonic-ingot.md">Demonic Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Phantom_Membrane_JE2_BE2.png?b9c3a" alt="" data-size="line"> [Phantom Membrane](https://minecraft.wiki/w/Phantom_Membrane)
+*  <img src="https://minecraft.wiki/images/Phantom_Membrane_JE2_BE2.png?b9c3a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Phantom_Membrane">Phantom Membrane</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_magnet.png?raw=true" alt="" data-size="line"> [Item Magnet](item-magnet.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_magnet.png?raw=true" alt="" data-size="line"> <a href="item-magnet.md">Item Magnet</a>
 
-*  <img src="https://minecraft.wiki/images/Nautilus_Shell_JE1_BE2.png?d43a1" alt="" data-size="line"> [Nautilus Shell](https://minecraft.wiki/w/Nautilus_Shell)
+*  <img src="https://minecraft.wiki/images/Nautilus_Shell_JE1_BE2.png?d43a1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nautilus_Shell">Nautilus Shell</a>
 
-*  <img src="https://minecraft.wiki/images/Ghast_Tear_JE2_BE2.png?2c989" alt="" data-size="line"> [Ghast Tear](https://minecraft.wiki/w/Ghast_Tear)
+*  <img src="https://minecraft.wiki/images/Ghast_Tear_JE2_BE2.png?2c989" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Ghast_Tear">Ghast Tear</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hostile_mob_magnet.png?raw=true" alt="" data-size="line"> [Hostile Mob Magnet](hostile-mob-magnet.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hostile_mob_magnet.png?raw=true" alt="" data-size="line"> <a href="hostile-mob-magnet.md">Hostile Mob Magnet</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\..\items\ingots\demonic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\demonic-ingot.md">Demonic Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> [Magnet Core](..\..\items\cores\magnet-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\magnet-core.md">Magnet Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
 {% endtab %}
 

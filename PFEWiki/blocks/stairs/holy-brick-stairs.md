@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="" data-size="line"> [Holy Bricks](..\bricks\holy-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\holy-bricks.md">Holy Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBrickStairs.png?raw=true" alt="" data-size="line"> [Holy Brick Stairs](holy-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBrickStairs.png?raw=true" alt="" data-size="line"> <a href="holy-brick-stairs.md">Holy Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="" data-size="line"> [Holy Bricks](..\bricks\holy-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\holy-bricks.md">Holy Bricks</a>
 
 {% endtab %}
 

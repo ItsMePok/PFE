@@ -38,17 +38,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> [Medic Bricks](..\bricks\medic-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\medic-bricks.md">Medic Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBrickWall.png?raw=true" alt="" data-size="line"> [Medic Brick Wall](medic-brick-wall.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBrickWall.png?raw=true" alt="" data-size="line"> <a href="medic-brick-wall.md">Medic Brick Wall</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBlock.png?raw=true" alt="" data-size="line"> [Block of Medic](..\ore-blocks\medic-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\medic-block.md">Block of Medic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> [Medic Bricks](..\bricks\medic-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\medic-bricks.md">Medic Bricks</a>
 
 {% endtab %}
 

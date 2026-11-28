@@ -30,53 +30,53 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_sword.png?raw=true" alt="" data-size="line"> [Astral Sword](astral-sword.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_sword.png?raw=true" alt="" data-size="line"> <a href="astral-sword.md">Astral Sword</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_sword.png?raw=true" alt="" data-size="line"> [Death Sword](death-sword.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_sword.png?raw=true" alt="" data-size="line"> <a href="death-sword.md">Death Sword</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_scythe.png?raw=true" alt="" data-size="line"> [Nebula Scythe](..\scythes\nebula-scythe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_scythe.png?raw=true" alt="" data-size="line"> <a href="..\scythes\nebula-scythe.md">Nebula Scythe</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> [Nebula Core](..\..\items\cores\nebula-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\nebula-core.md">Nebula Core</a>
 
-*  <img src="undefined" alt="" data-size="line"> [Nebula Battleaxe](..\battleaxes\nebula-battleaxe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="..\battleaxes\nebula-battleaxe.md">Nebula Battleaxe</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_haxel.png?raw=true" alt="" data-size="line"> [Nebula Haxel](..\..\tools\haxel\nebula-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_haxel.png?raw=true" alt="" data-size="line"> <a href="..\..\tools\haxel\nebula-haxel.md">Nebula Haxel</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_stick.png?raw=true" alt="" data-size="line"> [Nebula Stick](..\..\items\sticks\nebula_stick.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\nebula_stick.md">Nebula Stick</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_claymore.png?raw=true" alt="" data-size="line"> [Nebula Claymore](..\claymores\nebula-claymore.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_claymore.png?raw=true" alt="" data-size="line"> <a href="..\claymores\nebula-claymore.md">Nebula Claymore</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_sword.png?raw=true" alt="" data-size="line"> [Nebula Sword](nebula-sword.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_sword.png?raw=true" alt="" data-size="line"> <a href="nebula-sword.md">Nebula Sword</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_stick.png?raw=true" alt="" data-size="line"> [Nebula Stick](..\..\items\sticks\nebula_stick.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\nebula_stick.md">Nebula Stick</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_haxel.png?raw=true" alt="" data-size="line"> [Nebula Haxel](..\..\tools\haxel\nebula-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_haxel.png?raw=true" alt="" data-size="line"> <a href="..\..\tools\haxel\nebula-haxel.md">Nebula Haxel</a>
 
-* <img src="undefined" alt="" data-size="line"> [Nebula Battleaxe](..\battleaxes\nebula-battleaxe.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\battleaxes\nebula-battleaxe.md">Nebula Battleaxe</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> [Nebula Core](..\..\items\cores\nebula-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\nebula-core.md">Nebula Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_scythe.png?raw=true" alt="" data-size="line"> [Nebula Scythe](..\scythes\nebula-scythe.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_scythe.png?raw=true" alt="" data-size="line"> <a href="..\scythes\nebula-scythe.md">Nebula Scythe</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_sword.png?raw=true" alt="" data-size="line"> [Void Sword](void-sword.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_sword.png?raw=true" alt="" data-size="line"> <a href="void-sword.md">Void Sword</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> [Platinum Upgrade Core](..\..\items\cores\platinum-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_sword.png?raw=true" alt="" data-size="line"> [Death Sword](death-sword.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_sword.png?raw=true" alt="" data-size="line"> <a href="death-sword.md">Death Sword</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> [Nebula Core](..\..\items\cores\nebula-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\nebula-core.md">Nebula Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_claymore.png?raw=true" alt="" data-size="line"> [Nebula Claymore](..\claymores\nebula-claymore.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_claymore.png?raw=true" alt="" data-size="line"> <a href="..\claymores\nebula-claymore.md">Nebula Claymore</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\..\items\ingots\nebula-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\nebula-ingot.md">Nebula Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_sword.png?raw=true" alt="" data-size="line"> [Astral Sword](astral-sword.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_sword.png?raw=true" alt="" data-size="line"> <a href="astral-sword.md">Astral Sword</a>
 
 {% endtab %}
 

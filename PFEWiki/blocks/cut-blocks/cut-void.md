@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="" data-size="line"> [Block of Void](..\ore-blocks\void-block.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\void-block.md">Block of Void</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> [Cut Void](cut-void.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> <a href="cut-void.md">Cut Void</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
 {% endtab %}
 
@@ -59,15 +59,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidSlab.png?raw=true" alt="" data-size="line"> [Cut Void Slab](..\slabs\cut-slabs\cut-void-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-void-slab.md">Cut Void Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> [Cut Void](cut-void.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> <a href="cut-void.md">Cut Void</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidSlab.png?raw=true" alt="" data-size="line"> [Cut Void Slab](..\slabs\cut-slabs\cut-void-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-void-slab.md">Cut Void Slab</a>
 
 {% endtab %}
 

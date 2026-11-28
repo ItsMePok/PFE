@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\ore-blocks\galaxy-block.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="" data-size="line"> [Cut Galaxy](cut-galaxy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="" data-size="line"> <a href="cut-galaxy.md">Cut Galaxy</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
 {% endtab %}
 
@@ -59,15 +59,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxySlab.png?raw=true" alt="" data-size="line"> [Cut Galaxy Slab](..\slabs\cut-slabs\cut-galaxy-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxySlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-galaxy-slab.md">Cut Galaxy Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="" data-size="line"> [Cut Galaxy](cut-galaxy.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="" data-size="line"> <a href="cut-galaxy.md">Cut Galaxy</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxySlab.png?raw=true" alt="" data-size="line"> [Cut Galaxy Slab](..\slabs\cut-slabs\cut-galaxy-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxySlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-galaxy-slab.md">Cut Galaxy Slab</a>
 
 {% endtab %}
 

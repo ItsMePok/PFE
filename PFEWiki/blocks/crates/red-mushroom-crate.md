@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Red_Mushroom_JE9.png?c234a" alt="" data-size="line"> [Red Mushroom](https://minecraft.wiki/w/Red_Mushroom)
+* 8x <img src="https://minecraft.wiki/images/Red_Mushroom_JE9.png?c234a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Red_Mushroom">Red Mushroom</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RedMushroomCrate.png?raw=true" alt="" data-size="line"> [Red Mushroom Crate](red-mushroom-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RedMushroomCrate.png?raw=true" alt="" data-size="line"> <a href="red-mushroom-crate.md">Red Mushroom Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Red_Mushroom_JE9.png?c234a" alt="" data-size="line"> [Red Mushroom](https://minecraft.wiki/w/Red_Mushroom)
+* <img src="https://minecraft.wiki/images/Red_Mushroom_JE9.png?c234a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Red_Mushroom">Red Mushroom</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

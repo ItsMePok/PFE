@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> [Cut Hellish](..\cut-blocks\cut-hellish.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-hellish.md">Cut Hellish</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricks.png?raw=true" alt="" data-size="line"> [Hellish Bricks](hellish-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricks.png?raw=true" alt="" data-size="line"> <a href="hellish-bricks.md">Hellish Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> [Block of Hellish](..\ore-blocks\hellish-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\hellish-block.md">Block of Hellish</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\items\ingots\hellish-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> [Cut Hellish](..\cut-blocks\cut-hellish.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-hellish.md">Cut Hellish</a>
 
 {% endtab %}
 
@@ -63,15 +63,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> [Hellish Bricks Slab](..\slabs\brick-slabs\hellish-brick-slab.md)
+* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\hellish-brick-slab.md">Hellish Bricks Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricks.png?raw=true" alt="" data-size="line"> [Hellish Bricks](hellish-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricks.png?raw=true" alt="" data-size="line"> <a href="hellish-bricks.md">Hellish Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Hellish Bricks Slab](..\slabs\brick-slabs\hellish-brick-slab.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\hellish-brick-slab.md">Hellish Bricks Slab</a>
 
 {% endtab %}
 

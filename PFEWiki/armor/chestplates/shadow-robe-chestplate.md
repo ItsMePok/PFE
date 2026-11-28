@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="" data-size="line"> [Block of Void](..\..\blocks\ore-blocks\void-block.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\void-block.md">Block of Void</a>
 
-* 3x <img src="https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png?09478" alt="" data-size="line"> [Block of Gold](https://minecraft.wiki/w/Block_of_Gold)
+* 3x <img src="https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png?09478" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Gold">Block of Gold</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_chestplate.png?raw=true" alt="" data-size="line"> [Creedite Chestplate](creedite-chestplate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_chestplate.png?raw=true" alt="" data-size="line"> <a href="creedite-chestplate.md">Creedite Chestplate</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_chestplate.png?raw=true" alt="" data-size="line"> [Shadow Robe Chestplate](shadow-robe-chestplate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_chestplate.png?raw=true" alt="" data-size="line"> <a href="shadow-robe-chestplate.md">Shadow Robe Chestplate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_chestplate.png?raw=true" alt="" data-size="line"> [Creedite Chestplate](creedite-chestplate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_chestplate.png?raw=true" alt="" data-size="line"> <a href="creedite-chestplate.md">Creedite Chestplate</a>
 
 {% endtab %}
 

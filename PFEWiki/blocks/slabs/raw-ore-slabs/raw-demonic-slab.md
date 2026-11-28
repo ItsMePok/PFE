@@ -36,21 +36,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](..\..\raw-ore-blocks\block-of-raw-demonic.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-demonic.md">Block of Raw Demonic</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicSlab.png?raw=true" alt="" data-size="line"> [Raw Demonic Slab](raw-demonic-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicSlab.png?raw=true" alt="" data-size="line"> <a href="raw-demonic-slab.md">Raw Demonic Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Demonic](..\..\ore-blocks\demonic-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\demonic-block.md">Block of Demonic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\..\..\items\ingots\demonic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\demonic-ingot.md">Demonic Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](..\..\raw-ore-blocks\block-of-raw-demonic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-demonic.md">Block of Raw Demonic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_demonic.png?raw=true" alt="" data-size="line"> [Raw Demonic](..\..\..\items\raw-ore\raw-demonic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_demonic.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-demonic.md">Raw Demonic</a>
 
 {% endtab %}
 

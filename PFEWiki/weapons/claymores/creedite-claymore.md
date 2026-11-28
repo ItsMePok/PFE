@@ -30,31 +30,31 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://minecraft.wiki/images/Block_of_Amethyst_JE3_BE1.png?14501" alt="" data-size="line"> [Block of Amethyst](https://minecraft.wiki/w/Block_of_Amethyst)
+* 2x <img src="https://minecraft.wiki/images/Block_of_Amethyst_JE3_BE1.png?14501" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Amethyst">Block of Amethyst</a>
 
-* 2x <img src="https://minecraft.wiki/images/Amethyst_Shard_JE2_BE1.png?56555" alt="" data-size="line"> [Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)
+* 2x <img src="https://minecraft.wiki/images/Amethyst_Shard_JE2_BE1.png?56555" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Amethyst_Shard">Amethyst Shard</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_claymore.png?raw=true" alt="" data-size="line"> [Netherite Claymore](netherite-claymore.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_claymore.png?raw=true" alt="" data-size="line"> <a href="netherite-claymore.md">Netherite Claymore</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_claymore.png?raw=true" alt="" data-size="line"> [Creedite Claymore](creedite-claymore.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_claymore.png?raw=true" alt="" data-size="line"> <a href="creedite-claymore.md">Creedite Claymore</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Amethyst_Shard_JE2_BE1.png?56555" alt="" data-size="line"> [Amethyst Shard](https://minecraft.wiki/w/Amethyst_Shard)
+* <img src="https://minecraft.wiki/images/Amethyst_Shard_JE2_BE1.png?56555" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Amethyst_Shard">Amethyst Shard</a>
 
-* <img src="https://minecraft.wiki/images/Block_of_Amethyst_JE3_BE1.png?14501" alt="" data-size="line"> [Block of Amethyst](https://minecraft.wiki/w/Block_of_Amethyst)
+* <img src="https://minecraft.wiki/images/Block_of_Amethyst_JE3_BE1.png?14501" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Amethyst">Block of Amethyst</a>
 
-* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+* <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](..\..\items\cores\upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_claymore.png?raw=true" alt="" data-size="line"> [Netherite Claymore](netherite-claymore.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_claymore.png?raw=true" alt="" data-size="line"> <a href="netherite-claymore.md">Netherite Claymore</a>
 
 {% endtab %}
 

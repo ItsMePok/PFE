@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBlock.png?raw=true" alt="" data-size="line"> [Block of Molten](..\ore-blocks\block-of-molten.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-molten.md">Block of Molten</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> [Cut Molten](cut-molten.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> <a href="cut-molten.md">Cut Molten</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](..\..\items\ingots\molten-slimeball.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\molten-slimeball.md">Molten Slimeball</a>
 
 {% endtab %}
 
@@ -59,15 +59,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenSlab.png?raw=true" alt="" data-size="line"> [Cut Molten Slab](..\slabs\cut-slabs\cut-molten-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-molten-slab.md">Cut Molten Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> [Cut Molten](cut-molten.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> <a href="cut-molten.md">Cut Molten</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenSlab.png?raw=true" alt="" data-size="line"> [Cut Molten Slab](..\slabs\cut-slabs\cut-molten-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-molten-slab.md">Cut Molten Slab</a>
 
 {% endtab %}
 

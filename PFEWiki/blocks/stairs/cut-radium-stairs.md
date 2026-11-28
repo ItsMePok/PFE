@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> [Cut Radium](..\cut-blocks\cut-radium.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-radium.md">Cut Radium</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadiumStairs.png?raw=true" alt="" data-size="line"> [Cut Radium Stairs](cut-radium-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadiumStairs.png?raw=true" alt="" data-size="line"> <a href="cut-radium-stairs.md">Cut Radium Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> [Cut Radium](..\cut-blocks\cut-radium.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-radium.md">Cut Radium</a>
 
 {% endtab %}
 

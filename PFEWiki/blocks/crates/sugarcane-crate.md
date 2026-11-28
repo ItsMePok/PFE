@@ -34,21 +34,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/bundled_sugarcane.png?raw=true" alt="" data-size="line"> [Bundled Sugarcane](..\..\items\misc\bundled-sugarcane.md)
+* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/bundled_sugarcane.png?raw=true" alt="" data-size="line"> <a href="..\..\items\misc\bundled-sugarcane.md">Bundled Sugarcane</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SugarcaneCrate.png?raw=true" alt="" data-size="line"> [Sugarcane Crate](sugarcane-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SugarcaneCrate.png?raw=true" alt="" data-size="line"> <a href="sugarcane-crate.md">Sugarcane Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Sugar_Cane_%28item%29_JE3_BE3.png?f85e1" alt="" data-size="line"> [Sugar Cane](https://minecraft.wiki/w/Sugar_Cane)
+* <img src="https://minecraft.wiki/images/Sugar_Cane_%28item%29_JE3_BE3.png?f85e1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Sugar_Cane">Sugar Cane</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/bundled_sugarcane.png?raw=true" alt="" data-size="line"> [Bundled Sugarcane](..\..\items\misc\bundled-sugarcane.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/bundled_sugarcane.png?raw=true" alt="" data-size="line"> <a href="..\..\items\misc\bundled-sugarcane.md">Bundled Sugarcane</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

@@ -37,15 +37,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_hellish.png?raw=true" alt="" data-size="line"> [Raw Hellish](..\..\items\raw-ore\raw-hellish.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_hellish.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-hellish.md">Raw Hellish</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](block-of-raw-hellish.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-hellish.md">Block of Raw Hellish</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_hellish.png?raw=true" alt="" data-size="line"> [Raw Hellish](..\..\items\raw-ore\raw-hellish.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_hellish.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-hellish.md">Raw Hellish</a>
 
 {% endtab %}
 
@@ -60,15 +60,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishSlab.png?raw=true" alt="" data-size="line"> [Raw Hellish Slab](..\slabs\raw-ore-slabs\raw-hellish-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-hellish-slab.md">Raw Hellish Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Hellish](block-of-raw-hellish.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-hellish.md">Block of Raw Hellish</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishSlab.png?raw=true" alt="" data-size="line"> [Raw Hellish Slab](..\slabs\raw-ore-slabs\raw-hellish-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawHellishSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-hellish-slab.md">Raw Hellish Slab</a>
 
 {% endtab %}
 

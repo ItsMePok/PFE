@@ -30,23 +30,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_haxel.png?raw=true" alt="" data-size="line"> [Creedite Haxel](amethyst-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_haxel.png?raw=true" alt="" data-size="line"> <a href="amethyst-haxel.md">Creedite Haxel</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Onyx](..\..\blocks\ore-blocks\block-of-onyx.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-onyx.md">Block of Onyx</a>
 
-*  <img src="https://minecraft.wiki/images/Nether_Star.gif?fb01f" alt="" data-size="line"> [Nether Star](https://minecraft.wiki/w/Nether_Star)
+*  <img src="https://minecraft.wiki/images/Nether_Star.gif?fb01f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nether_Star">Nether Star</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](..\..\items\sticks\onyx-shaft.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\onyx-shaft.md">Onyx Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_haxel.png?raw=true" alt="" data-size="line"> [Onyx Haxel](onyx-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_haxel.png?raw=true" alt="" data-size="line"> <a href="onyx-haxel.md">Onyx Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_haxel.png?raw=true" alt="" data-size="line"> [Creedite Haxel](amethyst-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_haxel.png?raw=true" alt="" data-size="line"> <a href="amethyst-haxel.md">Creedite Haxel</a>
 
 {% endtab %}
 

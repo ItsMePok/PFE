@@ -28,23 +28,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\ingots\nebula-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\nebula-ingot.md">Nebula Ingot</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="" data-size="line"> [Block of Nebula](..\..\blocks\ore-blocks\block-of-nebula.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-nebula.md">Block of Nebula</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/floppy_disk.png?raw=true" alt="" data-size="line"> [Floppy Disk](..\boss-drops\floppy-disk.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/floppy_disk.png?raw=true" alt="" data-size="line"> <a href="..\boss-drops\floppy-disk.md">Floppy Disk</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> [Nebula Core](nebula-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="" data-size="line"> <a href="nebula-core.md">Nebula Core</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\ingots\nebula-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\nebula-ingot.md">Nebula Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="" data-size="line"> [Block of Nebula](..\..\blocks\ore-blocks\block-of-nebula.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-nebula.md">Block of Nebula</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/floppy_disk.png?raw=true" alt="" data-size="line"> [Floppy Disk](..\boss-drops\floppy-disk.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/floppy_disk.png?raw=true" alt="" data-size="line"> <a href="..\boss-drops\floppy-disk.md">Floppy Disk</a>
 
 {% endtab %}
 

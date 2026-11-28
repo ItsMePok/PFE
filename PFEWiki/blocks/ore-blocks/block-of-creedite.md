@@ -36,25 +36,25 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_shard.png?raw=true" alt="" data-size="line"> [Creedite Shard](..\..\items\ingots\creedite-shard.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_shard.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\creedite-shard.md">Creedite Shard</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CreediteBlock.png?raw=true" alt="" data-size="line"> [Block of Creedite](block-of-creedite.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CreediteBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-creedite.md">Block of Creedite</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_shard.png?raw=true" alt="" data-size="line"> [Creedite Shard](..\..\items\ingots\creedite-shard.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_shard.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\creedite-shard.md">Creedite Shard</a>
 
-* <img src="https://minecraft.wiki/images/Netherite_Sword_JE2_BE2.png?8e866" alt="" data-size="line"> [Netherite Sword](https://minecraft.wiki/w/Netherite_Sword)
+* <img src="https://minecraft.wiki/images/Netherite_Sword_JE2_BE2.png?8e866" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Sword">Netherite Sword</a>
 
-* <img src="https://minecraft.wiki/images/Netherite_Helmet_%28item%29_JE1.png" alt="" data-size="line"> [Netherite Helmet](https://minecraft.wiki/w/Netherite_Helmet)
+* <img src="https://minecraft.wiki/images/Netherite_Helmet_%28item%29_JE1.png" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Helmet">Netherite Helmet</a>
 
-* <img src="https://minecraft.wiki/images/Netherite_Boots_%28item%29_JE1.png?a161f" alt="" data-size="line"> [Netherite Boots](https://minecraft.wiki/w/Netherite_Boots)
+* <img src="https://minecraft.wiki/images/Netherite_Boots_%28item%29_JE1.png?a161f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Boots">Netherite Boots</a>
 
-* <img src="https://minecraft.wiki/images/Netherite_Chestplate_%28item%29_JE1.png?8b56d" alt="" data-size="line"> [Netherite Chestplate](https://minecraft.wiki/w/Netherite_Chestplate)
+* <img src="https://minecraft.wiki/images/Netherite_Chestplate_%28item%29_JE1.png?8b56d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Chestplate">Netherite Chestplate</a>
 
-* <img src="https://minecraft.wiki/images/Netherite_Leggings_%28item%29_JE1.png?fea9e" alt="" data-size="line"> [Netherite Leggings](https://minecraft.wiki/w/Netherite_Leggings)
+* <img src="https://minecraft.wiki/images/Netherite_Leggings_%28item%29_JE1.png?fea9e" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Leggings">Netherite Leggings</a>
 
 {% endtab %}
 

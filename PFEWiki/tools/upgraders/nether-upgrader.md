@@ -28,53 +28,53 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://minecraft.wiki/images/Crimson_Fungus_JE1_BE1.png?e3eed" alt="" data-size="line"> [Crimson Fungus](https://minecraft.wiki/w/Crimson_Fungus)
+*  <img src="https://minecraft.wiki/images/Crimson_Fungus_JE1_BE1.png?e3eed" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Crimson_Fungus">Crimson Fungus</a>
 
-*  <img src="https://minecraft.wiki/images/Magma_Block_BE2.gif?442d4" alt="" data-size="line"> [Magma Block](https://minecraft.wiki/w/Magma_Block)
+*  <img src="https://minecraft.wiki/images/Magma_Block_BE2.gif?442d4" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Magma_Block">Magma Block</a>
 
-*  <img src="https://minecraft.wiki/images/Soul_Sand_JE2_BE2.png?2334d" alt="" data-size="line"> [Soul Sand](https://minecraft.wiki/w/Soul_Sand)
+*  <img src="https://minecraft.wiki/images/Soul_Sand_JE2_BE2.png?2334d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Soul_Sand">Soul Sand</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://minecraft.wiki/images/Warped_Fungus_JE1_BE1.png?95b25" alt="" data-size="line"> [Warped Fungus](https://minecraft.wiki/w/Warped_Fungus)
+*  <img src="https://minecraft.wiki/images/Warped_Fungus_JE1_BE1.png?95b25" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Warped_Fungus">Warped Fungus</a>
 
-*  <img src="https://minecraft.wiki/images/Blaze_Rod_JE1_BE1.png?ae16e" alt="" data-size="line"> [Blaze Rod](https://minecraft.wiki/w/Blaze_Rod)
+*  <img src="https://minecraft.wiki/images/Blaze_Rod_JE1_BE1.png?ae16e" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blaze_Rod">Blaze Rod</a>
 
-*  <img src="https://minecraft.wiki/images/Basalt_%28UD%29_JE1_BE1.png?3adcd" alt="" data-size="line"> [Basalt](https://minecraft.wiki/w/Basalt)
+*  <img src="https://minecraft.wiki/images/Basalt_%28UD%29_JE1_BE1.png?3adcd" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Basalt">Basalt</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nether_upgrader.png?raw=true" alt="" data-size="line"> [Nether Upgrader](nether-upgrader.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nether_upgrader.png?raw=true" alt="" data-size="line"> <a href="nether-upgrader.md">Nether Upgrader</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Magma_Block_BE2.gif?442d4" alt="" data-size="line"> [Magma Block](https://minecraft.wiki/w/Magma_Block)
+* <img src="https://minecraft.wiki/images/Magma_Block_BE2.gif?442d4" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Magma_Block">Magma Block</a>
 
-* <img src="https://minecraft.wiki/images/Warped_Fungus_JE1_BE1.png?95b25" alt="" data-size="line"> [Warped Fungus](https://minecraft.wiki/w/Warped_Fungus)
+* <img src="https://minecraft.wiki/images/Warped_Fungus_JE1_BE1.png?95b25" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Warped_Fungus">Warped Fungus</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-* <img src="https://minecraft.wiki/images/Crimson_Fungus_JE1_BE1.png?e3eed" alt="" data-size="line"> [Crimson Fungus](https://minecraft.wiki/w/Crimson_Fungus)
+* <img src="https://minecraft.wiki/images/Crimson_Fungus_JE1_BE1.png?e3eed" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Crimson_Fungus">Crimson Fungus</a>
 
-* <img src="https://minecraft.wiki/images/Blaze_Rod_JE1_BE1.png?ae16e" alt="" data-size="line"> [Blaze Rod](https://minecraft.wiki/w/Blaze_Rod)
+* <img src="https://minecraft.wiki/images/Blaze_Rod_JE1_BE1.png?ae16e" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blaze_Rod">Blaze Rod</a>
 
-* <img src="https://minecraft.wiki/images/Soul_Sand_JE2_BE2.png?2334d" alt="" data-size="line"> [Soul Sand](https://minecraft.wiki/w/Soul_Sand)
+* <img src="https://minecraft.wiki/images/Soul_Sand_JE2_BE2.png?2334d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Soul_Sand">Soul Sand</a>
 
-* <img src="https://minecraft.wiki/images/Netherrack_JE4_BE2.png?8a940" alt="" data-size="line"> [Netherrack](https://minecraft.wiki/w/Netherrack)
+* <img src="https://minecraft.wiki/images/Netherrack_JE4_BE2.png?8a940" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherrack">Netherrack</a>
 
-* <img src="https://minecraft.wiki/images/Nether_Bricks_JE4_BE5.png?4b270" alt="" data-size="line"> [Nether Bricks](https://minecraft.wiki/w/Nether_Bricks)
+* <img src="https://minecraft.wiki/images/Nether_Bricks_JE4_BE5.png?4b270" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nether_Bricks">Nether Bricks</a>
 
-* <img src="https://minecraft.wiki/images/Shroomlight_BE1.png?deee8" alt="" data-size="line"> [Shroomlight](https://minecraft.wiki/w/Shroomlight)
+* <img src="https://minecraft.wiki/images/Shroomlight_BE1.png?deee8" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Shroomlight">Shroomlight</a>
 
-* <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> [Glowstone](https://minecraft.wiki/w/Glowstone)
+* <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glowstone">Glowstone</a>
 
-* <img src="https://minecraft.wiki/images/Nether_Wart_%28item%29_JE2_BE1.png?65953" alt="" data-size="line"> [Nether Wart](https://minecraft.wiki/w/Nether_Wart)
+* <img src="https://minecraft.wiki/images/Nether_Wart_%28item%29_JE2_BE1.png?65953" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nether_Wart">Nether Wart</a>
 
-* <img src="https://minecraft.wiki/images/Basalt_%28UD%29_JE1_BE1.png?3adcd" alt="" data-size="line"> [Basalt](https://minecraft.wiki/w/Basalt)
+* <img src="https://minecraft.wiki/images/Basalt_%28UD%29_JE1_BE1.png?3adcd" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Basalt">Basalt</a>
 
-* <img src="https://minecraft.wiki/images/Smooth_Basalt_JE1_BE1.png?e9359" alt="" data-size="line"> [Smooth Basalt](https://minecraft.wiki/w/Smooth_Basalt)
+* <img src="https://minecraft.wiki/images/Smooth_Basalt_JE1_BE1.png?e9359" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Smooth_Basalt">Smooth Basalt</a>
 
-* <img src="https://minecraft.wiki/images/Nether_Wart_Block_JE3.png?2555f" alt="" data-size="line"> [Nether Wart Block](https://minecraft.wiki/w/Nether_Wart_Block)
+* <img src="https://minecraft.wiki/images/Nether_Wart_Block_JE3.png?2555f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Nether_Wart_Block">Nether Wart Block</a>
 
 {% endtab %}
 

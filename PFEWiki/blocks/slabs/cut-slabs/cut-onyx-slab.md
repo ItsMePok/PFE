@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="" data-size="line"> [Cut Onyx](..\..\cut-blocks\cut-onyx.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-onyx.md">Cut Onyx</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxSlab.png?raw=true" alt="" data-size="line"> [Cut Onyx Slab](cut-onyx-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxSlab.png?raw=true" alt="" data-size="line"> <a href="cut-onyx-slab.md">Cut Onyx Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="" data-size="line"> [Cut Onyx](..\..\cut-blocks\cut-onyx.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-onyx.md">Cut Onyx</a>
 
 {% endtab %}
 

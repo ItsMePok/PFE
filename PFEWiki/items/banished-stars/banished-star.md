@@ -30,7 +30,7 @@ Items:
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="banished-star.md">Banished Star</a>
 
 Recipe can be unlocked with:
 
@@ -43,15 +43,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* 9x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="banished-star.md">Banished Star</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
 {% endtab %}
 
@@ -62,15 +62,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://minecraft.wiki/images/Blackstone_JE3_BE2.png?abdc1" alt="" data-size="line"> [Blackstone](https://minecraft.wiki/w/Blackstone)
+* 9x <img src="https://minecraft.wiki/images/Blackstone_JE3_BE2.png?abdc1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blackstone">Blackstone</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="banished-star.md">Banished Star</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Blackstone_JE3_BE2.png?abdc1" alt="" data-size="line"> [Blackstone](https://minecraft.wiki/w/Blackstone)
+* <img src="https://minecraft.wiki/images/Blackstone_JE3_BE2.png?abdc1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blackstone">Blackstone</a>
 
 {% endtab %}
 
@@ -81,15 +81,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://minecraft.wiki/images/Cobbled_Deepslate.png?86523" alt="" data-size="line"> [Cobbled Deepslate](https://minecraft.wiki/w/Cobbled_Deepslate)
+* 9x <img src="https://minecraft.wiki/images/Cobbled_Deepslate.png?86523" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobbled_Deepslate">Cobbled Deepslate</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="banished-star.md">Banished Star</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Cobbled_Deepslate.png?86523" alt="" data-size="line"> [Cobbled Deepslate](https://minecraft.wiki/w/Cobbled_Deepslate)
+* <img src="https://minecraft.wiki/images/Cobbled_Deepslate.png?86523" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobbled_Deepslate">Cobbled Deepslate</a>
 
 {% endtab %}
 
@@ -100,15 +100,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://minecraft.wiki/images/End_Stone_JE3_BE2.png?8f71b" alt="" data-size="line"> [End Stone](https://minecraft.wiki/w/End_Stone)
+* 9x <img src="https://minecraft.wiki/images/End_Stone_JE3_BE2.png?8f71b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/End_Stone">End Stone</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="banished-star.md">Banished Star</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/End_Stone_JE3_BE2.png?8f71b" alt="" data-size="line"> [End Stone](https://minecraft.wiki/w/End_Stone)
+* <img src="https://minecraft.wiki/images/End_Stone_JE3_BE2.png?8f71b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/End_Stone">End Stone</a>
 
 {% endtab %}
 
@@ -119,15 +119,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://minecraft.wiki/images/Netherrack_JE4_BE2.png?8a940" alt="" data-size="line"> [Netherrack](https://minecraft.wiki/w/Netherrack)
+* 9x <img src="https://minecraft.wiki/images/Netherrack_JE4_BE2.png?8a940" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherrack">Netherrack</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="banished-star.md">Banished Star</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Netherrack_JE4_BE2.png?8a940" alt="" data-size="line"> [Netherrack](https://minecraft.wiki/w/Netherrack)
+* <img src="https://minecraft.wiki/images/Netherrack_JE4_BE2.png?8a940" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherrack">Netherrack</a>
 
 {% endtab %}
 
@@ -138,15 +138,15 @@ Recipe can be unlocked with:
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> [Banished Star x2](banished-star-x2.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> <a href="banished-star-x2.md">Banished Star x2</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](banished-star.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="banished-star.md">Banished Star</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> [Banished Star x2](banished-star-x2.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> <a href="banished-star-x2.md">Banished Star x2</a>
 
 {% endtab %}
 

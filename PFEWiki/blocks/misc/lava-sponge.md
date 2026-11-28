@@ -27,17 +27,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://minecraft.wiki/images/Sponge_JE3_BE3.png?ded7d" alt="" data-size="line"> [Sponge](https://minecraft.wiki/w/Sponge)
+*  <img src="https://minecraft.wiki/images/Sponge_JE3_BE3.png?ded7d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Sponge">Sponge</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](..\..\items\ingots\molten-slimeball.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\molten-slimeball.md">Molten Slimeball</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LavaSponge.png?raw=true" alt="" data-size="line"> [Lava Sponge](lava-sponge.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LavaSponge.png?raw=true" alt="" data-size="line"> <a href="lava-sponge.md">Lava Sponge</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Sponge_JE3_BE3.png?ded7d" alt="" data-size="line"> [Sponge](https://minecraft.wiki/w/Sponge)
+* <img src="https://minecraft.wiki/images/Sponge_JE3_BE3.png?ded7d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Sponge">Sponge</a>
 
 {% endtab %}
 

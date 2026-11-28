@@ -28,15 +28,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Diamond_JE5_BE3.png?542ee" alt="" data-size="line"> [Block of Diamond](https://minecraft.wiki/w/Block_of_Diamond)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Diamond_JE5_BE3.png?542ee" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Diamond">Block of Diamond</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](diamond-gem-holder.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="diamond-gem-holder.md">Diamond Gem Holder</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> [Diamond](https://minecraft.wiki/w/Diamond)
+* <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Diamond">Diamond</a>
 
 {% endtab %}
 

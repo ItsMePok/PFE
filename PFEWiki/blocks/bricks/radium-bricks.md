@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> [Cut Radium](..\cut-blocks\cut-radium.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-radium.md">Cut Radium</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> [Radium Bricks](radium-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> <a href="radium-bricks.md">Radium Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> [Block of Radium](..\ore-blocks\block-of-radium.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-radium.md">Block of Radium</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> [Radium Ingot](..\..\items\ingots\radium-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\radium-ingot.md">Radium Ingot</a>
 
 {% endtab %}
 
@@ -61,15 +61,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> [Radium Bricks Slab](..\slabs\brick-slabs\radium-brick-slab.md)
+* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\radium-brick-slab.md">Radium Bricks Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> [Radium Bricks](radium-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="" data-size="line"> <a href="radium-bricks.md">Radium Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Radium Bricks Slab](..\slabs\brick-slabs\radium-brick-slab.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\radium-brick-slab.md">Radium Bricks Slab</a>
 
 {% endtab %}
 

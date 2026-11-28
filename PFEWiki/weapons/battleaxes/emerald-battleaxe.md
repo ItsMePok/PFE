@@ -30,19 +30,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://minecraft.wiki/images/Emerald_JE3_BE3.png?4c5f3" alt="" data-size="line"> [Emerald](https://minecraft.wiki/w/Emerald)
+* 5x <img src="https://minecraft.wiki/images/Emerald_JE3_BE3.png?4c5f3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Emerald">Emerald</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-*  <img src="https://minecraft.wiki/images/Block_of_Emerald_JE4_BE3.png?d5a3c" alt="" data-size="line"> [Block of Emerald](https://minecraft.wiki/w/Block_of_Emerald)
+*  <img src="https://minecraft.wiki/images/Block_of_Emerald_JE4_BE3.png?d5a3c" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Emerald">Block of Emerald</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/emerald_battleaxe.png?raw=true" alt="" data-size="line"> [Emerald Battleaxe](emerald-battleaxe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/emerald_battleaxe.png?raw=true" alt="" data-size="line"> <a href="emerald-battleaxe.md">Emerald Battleaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Emerald_JE3_BE3.png?4c5f3" alt="" data-size="line"> [Emerald](https://minecraft.wiki/w/Emerald)
+* <img src="https://minecraft.wiki/images/Emerald_JE3_BE3.png?4c5f3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Emerald">Emerald</a>
 
 {% endtab %}
 

@@ -27,19 +27,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\ingots\nebula-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\nebula-ingot.md">Nebula Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Bowl_JE2_BE2.png?a619b" alt="" data-size="line"> [Bowl](https://minecraft.wiki/w/Bowl)
+*  <img src="https://minecraft.wiki/images/Bowl_JE2_BE2.png?a619b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Bowl">Bowl</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_noodles.png?raw=true" alt="" data-size="line"> [Nebula Noodles](nebula-noodles.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_noodles.png?raw=true" alt="" data-size="line"> <a href="nebula-noodles.md">Nebula Noodles</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Bowl_JE2_BE2.png?a619b" alt="" data-size="line"> [Bowl](https://minecraft.wiki/w/Bowl)
+* <img src="https://minecraft.wiki/images/Bowl_JE2_BE2.png?a619b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Bowl">Bowl</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> [Nebula Ingot](..\ingots\nebula-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\nebula-ingot.md">Nebula Ingot</a>
 
 {% endtab %}
 

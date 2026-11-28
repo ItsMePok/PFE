@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> [Cut Demonic](..\cut-blocks\cut-demonic.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-demonic.md">Cut Demonic</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonicStairs.png?raw=true" alt="" data-size="line"> [Cut Demonic Stairs](cut-demonic-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonicStairs.png?raw=true" alt="" data-size="line"> <a href="cut-demonic-stairs.md">Cut Demonic Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> [Cut Demonic](..\cut-blocks\cut-demonic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-demonic.md">Cut Demonic</a>
 
 {% endtab %}
 

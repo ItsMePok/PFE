@@ -30,19 +30,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Stone_JE5_BE3.png?5780c" alt="" data-size="line"> [Stone](https://minecraft.wiki/w/Stone)
+* 4x <img src="https://minecraft.wiki/images/Stone_JE5_BE3.png?5780c" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stone">Stone</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wooden_haxel.png?raw=true" alt="" data-size="line"> [Wooden Haxel](wooden-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wooden_haxel.png?raw=true" alt="" data-size="line"> <a href="wooden-haxel.md">Wooden Haxel</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/stone_haxel.png?raw=true" alt="" data-size="line"> [Stone Haxel](stone-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/stone_haxel.png?raw=true" alt="" data-size="line"> <a href="stone-haxel.md">Stone Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Stone_JE5_BE3.png?5780c" alt="" data-size="line"> [Stone](https://minecraft.wiki/w/Stone)
+* <img src="https://minecraft.wiki/images/Stone_JE5_BE3.png?5780c" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stone">Stone</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wooden_haxel.png?raw=true" alt="" data-size="line"> [Wooden Haxel](wooden-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wooden_haxel.png?raw=true" alt="" data-size="line"> <a href="wooden-haxel.md">Wooden Haxel</a>
 
 {% endtab %}
 

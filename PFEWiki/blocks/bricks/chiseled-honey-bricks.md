@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> [Honey Brick Slab](..\slabs\brick-slabs\honey-brick-slab.md)
+* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\honey-brick-slab.md">Honey Brick Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledHoneyBricks.png?raw=true" alt="" data-size="line"> [Chiseled Honey Bricks](chiseled-honey-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledHoneyBricks.png?raw=true" alt="" data-size="line"> <a href="chiseled-honey-bricks.md">Chiseled Honey Bricks</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Honey Brick Slab](..\slabs\brick-slabs\honey-brick-slab.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\honey-brick-slab.md">Honey Brick Slab</a>
 
 {% endtab %}
 

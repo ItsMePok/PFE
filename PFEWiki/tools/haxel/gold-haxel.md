@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png?09478" alt="" data-size="line"> [Block of Gold](https://minecraft.wiki/w/Block_of_Gold)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Gold_JE6_BE3.png?09478" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Gold">Block of Gold</a>
 
-* 4x <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="" data-size="line"> [Gold Ingot](https://minecraft.wiki/w/Gold_Ingot)
+* 4x <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/iron_haxel.png?raw=true" alt="" data-size="line"> [Iron Haxel](iron-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/iron_haxel.png?raw=true" alt="" data-size="line"> <a href="iron-haxel.md">Iron Haxel</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_haxel.png?raw=true" alt="" data-size="line"> [Golden Haxel](gold-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_haxel.png?raw=true" alt="" data-size="line"> <a href="gold-haxel.md">Golden Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="" data-size="line"> [Gold Ingot](https://minecraft.wiki/w/Gold_Ingot)
+* <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/iron_haxel.png?raw=true" alt="" data-size="line"> [Iron Haxel](iron-haxel.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/iron_haxel.png?raw=true" alt="" data-size="line"> <a href="iron-haxel.md">Iron Haxel</a>
 
 {% endtab %}
 

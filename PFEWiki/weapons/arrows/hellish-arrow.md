@@ -23,21 +23,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> [Arrow](https://minecraft.wiki/w/Arrow)
+* 8x <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Arrow">Arrow</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="" data-size="line"> [Hellish Nugget](..\..\items\nuggets\hellish-nugget.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="" data-size="line"> <a href="..\..\items\nuggets\hellish-nugget.md">Hellish Nugget</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_arrow.png?raw=true" alt="" data-size="line"> [Hellish Arrow](hellish-arrow.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_arrow.png?raw=true" alt="" data-size="line"> <a href="hellish-arrow.md">Hellish Arrow</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> [Arrow](https://minecraft.wiki/w/Arrow)
+* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Arrow">Arrow</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="" data-size="line"> [Hellish Nugget](..\..\items\nuggets\hellish-nugget.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="" data-size="line"> <a href="..\..\items\nuggets\hellish-nugget.md">Hellish Nugget</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> [Hellish Ingot](..\..\items\ingots\hellish-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
 
 {% endtab %}
 

@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBlock.png?raw=true" alt="" data-size="line"> [Block of Medic](..\ore-blocks\medic-block.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\medic-block.md">Block of Medic</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> [Cut Medic](cut-medic.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> <a href="cut-medic.md">Cut Medic</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> [Medic Ingot](..\..\items\ingots\medic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\medic-ingot.md">Medic Ingot</a>
 
 {% endtab %}
 
@@ -59,15 +59,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicSlab.png?raw=true" alt="" data-size="line"> [Cut Medic Slab](..\slabs\cut-slabs\cut-medic-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-medic-slab.md">Cut Medic Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> [Cut Medic](cut-medic.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="" data-size="line"> <a href="cut-medic.md">Cut Medic</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicSlab.png?raw=true" alt="" data-size="line"> [Cut Medic Slab](..\slabs\cut-slabs\cut-medic-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-medic-slab.md">Cut Medic Slab</a>
 
 {% endtab %}
 

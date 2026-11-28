@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Onyx](..\ore-blocks\block-of-onyx.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\block-of-onyx.md">Block of Onyx</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="" data-size="line"> [Cut Onyx](cut-onyx.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="" data-size="line"> <a href="cut-onyx.md">Cut Onyx</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
 {% endtab %}
 
@@ -59,15 +59,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxSlab.png?raw=true" alt="" data-size="line"> [Cut Onyx Slab](..\slabs\cut-slabs\cut-onyx-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-onyx-slab.md">Cut Onyx Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="" data-size="line"> [Cut Onyx](cut-onyx.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="" data-size="line"> <a href="cut-onyx.md">Cut Onyx</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxSlab.png?raw=true" alt="" data-size="line"> [Cut Onyx Slab](..\slabs\cut-slabs\cut-onyx-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\cut-slabs\cut-onyx-slab.md">Cut Onyx Slab</a>
 
 {% endtab %}
 

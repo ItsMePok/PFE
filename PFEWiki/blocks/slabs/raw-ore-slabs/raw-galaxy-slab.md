@@ -36,21 +36,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](..\..\raw-ore-blocks\block-of-raw-galaxy.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-galaxy.md">Block of Raw Galaxy</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Raw Galaxy Slab](raw-galaxy-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="raw-galaxy-slab.md">Raw Galaxy Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\..\ore-blocks\galaxy-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\..\items\ingots\galaxy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](..\..\raw-ore-blocks\block-of-raw-galaxy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-galaxy.md">Block of Raw Galaxy</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> [Raw Galaxy](..\..\..\items\raw-ore\raw-galaxy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-galaxy.md">Raw Galaxy</a>
 
 {% endtab %}
 

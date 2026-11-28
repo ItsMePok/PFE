@@ -28,23 +28,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+* 4x <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\ingots\cobalt-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> [Block of Redstone](https://minecraft.wiki/w/Block_of_Redstone)
+*  <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Redstone">Block of Redstone</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> [Magnet Core](magnet-core.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> <a href="magnet-core.md">Magnet Core</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+* <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
 {% endtab %}
 

@@ -30,11 +30,11 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+* 2x <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wooden_haxel.png?raw=true" alt="" data-size="line"> [Wooden Haxel](wooden-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wooden_haxel.png?raw=true" alt="" data-size="line"> <a href="wooden-haxel.md">Wooden Haxel</a>
 
 Recipe can be unlocked with:
 
@@ -52,17 +52,17 @@ Recipe can be unlocked with:
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Bamboo_%28UD%29_JE3_BE2.png?a9d59" alt="" data-size="line"> [Block of Bamboo](https://minecraft.wiki/w/Block_of_Bamboo)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Bamboo_%28UD%29_JE3_BE2.png?a9d59" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Bamboo">Block of Bamboo</a>
 
-* 2x <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+* 2x <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wooden_haxel.png?raw=true" alt="" data-size="line"> [Wooden Haxel](wooden-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wooden_haxel.png?raw=true" alt="" data-size="line"> <a href="wooden-haxel.md">Wooden Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Block_of_Bamboo_%28UD%29_JE3_BE2.png?a9d59" alt="" data-size="line"> [Block of Bamboo](https://minecraft.wiki/w/Block_of_Bamboo)
+* <img src="https://minecraft.wiki/images/Block_of_Bamboo_%28UD%29_JE3_BE2.png?a9d59" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Bamboo">Block of Bamboo</a>
 
 {% endtab %}
 

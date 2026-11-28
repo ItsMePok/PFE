@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](..\..\items\gem-holders\diamond-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/strength_gem.png?raw=true" alt="" data-size="line"> [Strength Gem](..\..\items\gems\strength-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/strength_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\strength-gem.md">Strength Gem</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/strength_ring.png?raw=true" alt="" data-size="line"> [Strength Ring](strength-ring.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/strength_ring.png?raw=true" alt="" data-size="line"> <a href="strength-ring.md">Strength Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/strength_gem.png?raw=true" alt="" data-size="line"> [Strength Gem](..\..\items\gems\strength-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/strength_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\strength-gem.md">Strength Gem</a>
 
 {% endtab %}
 

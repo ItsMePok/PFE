@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="" data-size="line"> [Onyx Bricks](..\..\bricks\onyx-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\onyx-bricks.md">Onyx Bricks</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Onyx Bricks Slab](onyx-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="onyx-brick-slab.md">Onyx Bricks Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> [Block of Onyx](..\..\ore-blocks\block-of-onyx.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\block-of-onyx.md">Block of Onyx</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="" data-size="line"> [Onyx Bricks](..\..\bricks\onyx-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\onyx-bricks.md">Onyx Bricks</a>
 
 {% endtab %}
 

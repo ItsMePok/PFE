@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_holder.png?raw=true" alt="" data-size="line"> [Kapow Holder](..\..\items\gem-holders\kapow-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\kapow-holder.md">Kapow Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_gem.png?raw=true" alt="" data-size="line"> [Kapow Gem](..\..\items\gems\kapow-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\kapow-gem.md">Kapow Gem</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_ring.png?raw=true" alt="" data-size="line"> [Kapow Ring](kapow-ring.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_ring.png?raw=true" alt="" data-size="line"> <a href="kapow-ring.md">Kapow Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_gem.png?raw=true" alt="" data-size="line"> [Kapow Gem](..\..\items\gems\kapow-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\kapow-gem.md">Kapow Gem</a>
 
 {% endtab %}
 

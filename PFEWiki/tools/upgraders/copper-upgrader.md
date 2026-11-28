@@ -28,21 +28,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://minecraft.wiki/images/Block_of_Copper_JE1_BE1.png?b75fe" alt="" data-size="line"> [Block of Copper](https://minecraft.wiki/w/Block_of_Copper)
+* 5x <img src="https://minecraft.wiki/images/Block_of_Copper_JE1_BE1.png?b75fe" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Copper">Block of Copper</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/copper_upgrader.png?raw=true" alt="" data-size="line"> [Copper Upgrader](copper-upgrader.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/copper_upgrader.png?raw=true" alt="" data-size="line"> <a href="copper-upgrader.md">Copper Upgrader</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Raw_Copper_JE3_BE2.png?61c79" alt="" data-size="line"> [Raw Copper](https://minecraft.wiki/w/Raw_Copper)
+* <img src="https://minecraft.wiki/images/Raw_Copper_JE3_BE2.png?61c79" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Raw_Copper">Raw Copper</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> [Diamond Upgrade Core](..\..\items\cores\diamond-upgrade-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
 {% endtab %}
 

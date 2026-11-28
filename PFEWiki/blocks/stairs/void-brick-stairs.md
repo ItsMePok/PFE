@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricks.png?raw=true" alt="" data-size="line"> [Void Bricks](..\bricks\void-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\void-bricks.md">Void Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBrickStairs.png?raw=true" alt="" data-size="line"> [Void Brick Stairs](void-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBrickStairs.png?raw=true" alt="" data-size="line"> <a href="void-brick-stairs.md">Void Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricks.png?raw=true" alt="" data-size="line"> [Void Bricks](..\bricks\void-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\void-bricks.md">Void Bricks</a>
 
 {% endtab %}
 

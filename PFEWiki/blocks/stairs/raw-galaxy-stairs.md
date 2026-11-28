@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](..\raw-ore-blocks\block-of-raw-galaxy.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-galaxy.md">Block of Raw Galaxy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyStairs.png?raw=true" alt="" data-size="line"> [Raw Galaxy Stairs](raw-galaxy-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyStairs.png?raw=true" alt="" data-size="line"> <a href="raw-galaxy-stairs.md">Raw Galaxy Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](..\raw-ore-blocks\block-of-raw-galaxy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-galaxy.md">Block of Raw Galaxy</a>
 
 {% endtab %}
 

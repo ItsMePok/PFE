@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/darkness_gem.png?raw=true" alt="" data-size="line"> [Darkness Gem](..\..\items\gems\darkness-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/darkness_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\darkness-gem.md">Darkness Gem</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> [Echo Holder](..\..\items\gem-holders\echo-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\echo-holder.md">Echo Holder</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/darkness_ring.png?raw=true" alt="" data-size="line"> [Darkness Ring](darkness-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/darkness_ring.png?raw=true" alt="" data-size="line"> <a href="darkness-ring.md">Darkness Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/darkness_gem.png?raw=true" alt="" data-size="line"> [Darkness Gem](..\..\items\gems\darkness-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/darkness_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\darkness-gem.md">Darkness Gem</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> [Echo Holder](..\..\items\gem-holders\echo-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\echo-holder.md">Echo Holder</a>
 
 {% endtab %}
 

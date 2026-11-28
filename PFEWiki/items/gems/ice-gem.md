@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Ice_JE4_BE6.png?b2bcc" alt="" data-size="line"> [Ice](https://minecraft.wiki/w/Ice)
+* 4x <img src="https://minecraft.wiki/images/Ice_JE4_BE6.png?b2bcc" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Ice">Ice</a>
 
-* 4x <img src="https://minecraft.wiki/images/Packed_Ice_JE2_BE3.png?b444d" alt="" data-size="line"> [Packed Ice](https://minecraft.wiki/w/Packed_Ice)
+* 4x <img src="https://minecraft.wiki/images/Packed_Ice_JE2_BE3.png?b444d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Packed_Ice">Packed Ice</a>
 
-*  <img src="https://minecraft.wiki/images/Blue_Ice_JE1.png?b5deb" alt="" data-size="line"> [Blue Ice](https://minecraft.wiki/w/Blue_Ice)
+*  <img src="https://minecraft.wiki/images/Blue_Ice_JE1.png?b5deb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blue_Ice">Blue Ice</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_gem.png?raw=true" alt="" data-size="line"> [Ice Gem](ice-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_gem.png?raw=true" alt="" data-size="line"> <a href="ice-gem.md">Ice Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\gem-holders\golden-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
 {% endtab %}
 

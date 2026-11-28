@@ -27,15 +27,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Nebula](..\..\blocks\raw-ore-blocks\block-of-raw-nebula.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-nebula.md">Block of Raw Nebula</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_nebula.png?raw=true" alt="" data-size="line"> [Raw Nebula](raw-nebula.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_nebula.png?raw=true" alt="" data-size="line"> <a href="raw-nebula.md">Raw Nebula</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Nebula](..\..\blocks\raw-ore-blocks\block-of-raw-nebula.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-nebula.md">Block of Raw Nebula</a>
 
 {% endtab %}
 

@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> [Polished Shadowstone](..\..\misc\polished-shadowstone.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\polished-shadowstone.md">Polished Shadowstone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstoneSlab.png?raw=true" alt="" data-size="line"> [Polished Shadowstone Slab](polished-shadowstone-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstoneSlab.png?raw=true" alt="" data-size="line"> <a href="polished-shadowstone-slab.md">Polished Shadowstone Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstone.png?raw=true" alt="" data-size="line"> [Cobbled Shadowstone](..\..\misc\cobbled-shadowstone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstone.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\cobbled-shadowstone.md">Cobbled Shadowstone</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Shadowstone.png?raw=true" alt="" data-size="line"> [Shadowstone](..\..\misc\shadowstone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Shadowstone.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\shadowstone.md">Shadowstone</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> [Polished Shadowstone](..\..\misc\polished-shadowstone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\polished-shadowstone.md">Polished Shadowstone</a>
 
 {% endtab %}
 

@@ -23,21 +23,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> [Arrow](https://minecraft.wiki/w/Arrow)
+* 8x <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Arrow">Arrow</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="" data-size="line"> [Void Nugget](..\..\items\nuggets\void-nugget.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="" data-size="line"> <a href="..\..\items\nuggets\void-nugget.md">Void Nugget</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_arrow.png?raw=true" alt="" data-size="line"> [Void Arrow](void-arrow.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_arrow.png?raw=true" alt="" data-size="line"> <a href="void-arrow.md">Void Arrow</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> [Arrow](https://minecraft.wiki/w/Arrow)
+* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Arrow">Arrow</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="" data-size="line"> [Void Nugget](..\..\items\nuggets\void-nugget.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="" data-size="line"> <a href="..\..\items\nuggets\void-nugget.md">Void Nugget</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> [Void Ingot](..\..\items\ingots\void-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a>
 
 {% endtab %}
 

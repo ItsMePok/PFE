@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Glow_Berries_JE1_BE1.png?7c9cc" alt="" data-size="line"> [Glow Berries](https://minecraft.wiki/w/Glow_Berries)
+* 8x <img src="https://minecraft.wiki/images/Glow_Berries_JE1_BE1.png?7c9cc" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glow_Berries">Glow Berries</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GlowBerryCrate.png?raw=true" alt="" data-size="line"> [Glow Berry Crate](glow-berry-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GlowBerryCrate.png?raw=true" alt="" data-size="line"> <a href="glow-berry-crate.md">Glow Berry Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Glow_Berries_JE1_BE1.png?7c9cc" alt="" data-size="line"> [Glow Berries](https://minecraft.wiki/w/Glow_Berries)
+* <img src="https://minecraft.wiki/images/Glow_Berries_JE1_BE1.png?7c9cc" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glow_Berries">Glow Berries</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

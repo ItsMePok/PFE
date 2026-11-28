@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/toast.png?raw=true" alt="" data-size="line"> [Toast](toast.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/toast.png?raw=true" alt="" data-size="line"> <a href="toast.md">Toast</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cheese.png?raw=true" alt="" data-size="line"> [Cheese](cheese.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cheese.png?raw=true" alt="" data-size="line"> <a href="cheese.md">Cheese</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grilled_cheese.png?raw=true" alt="" data-size="line"> [Grilled Cheese](grilled-cheese.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grilled_cheese.png?raw=true" alt="" data-size="line"> <a href="grilled-cheese.md">Grilled Cheese</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/toast.png?raw=true" alt="" data-size="line"> [Toast](toast.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/toast.png?raw=true" alt="" data-size="line"> <a href="toast.md">Toast</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cheese.png?raw=true" alt="" data-size="line"> [Cheese](cheese.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cheese.png?raw=true" alt="" data-size="line"> <a href="cheese.md">Cheese</a>
 
 {% endtab %}
 

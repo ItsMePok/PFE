@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicSlab.png?raw=true" alt="" data-size="line"> [Raw Demonic Slab](..\slabs\raw-ore-slabs\raw-demonic-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-demonic-slab.md">Raw Demonic Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](block-of-raw-demonic.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-demonic.md">Block of Raw Demonic</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicSlab.png?raw=true" alt="" data-size="line"> [Raw Demonic Slab](..\slabs\raw-ore-slabs\raw-demonic-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-demonic-slab.md">Raw Demonic Slab</a>
 
 {% endtab %}
 
@@ -60,15 +60,15 @@ Recipe can be unlocked with:
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_demonic.png?raw=true" alt="" data-size="line"> [Raw Demonic](..\..\items\raw-ore\raw-demonic.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_demonic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-demonic.md">Raw Demonic</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Demonic](block-of-raw-demonic.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-raw-demonic.md">Block of Raw Demonic</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_demonic.png?raw=true" alt="" data-size="line"> [Raw Demonic](..\..\items\raw-ore\raw-demonic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_demonic.png?raw=true" alt="" data-size="line"> <a href="..\..\items\raw-ore\raw-demonic.md">Raw Demonic</a>
 
 {% endtab %}
 

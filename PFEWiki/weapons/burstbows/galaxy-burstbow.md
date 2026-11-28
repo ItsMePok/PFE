@@ -28,27 +28,27 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-* 3x <img src="https://minecraft.wiki/images/String_JE2_BE2.png?25d69" alt="" data-size="line"> [String](https://minecraft.wiki/w/String)
+* 3x <img src="https://minecraft.wiki/images/String_JE2_BE2.png?25d69" alt="" data-size="line"> <a href="https://minecraft.wiki/w/String">String</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_burstbow.png?raw=true" alt="" data-size="line"> [Galaxy Burstbow](galaxy-burstbow.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_burstbow.png?raw=true" alt="" data-size="line"> <a href="galaxy-burstbow.md">Galaxy Burstbow</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\items\ingots\galaxy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_arrow.png?raw=true" alt="" data-size="line"> [Galaxy Arrow](..\arrows\galaxy-arrow.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_arrow.png?raw=true" alt="" data-size="line"> <a href="..\arrows\galaxy-arrow.md">Galaxy Arrow</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_burstbow.png?raw=true" alt="" data-size="line"> [Holy Burstbow](holy-burstbow.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_burstbow.png?raw=true" alt="" data-size="line"> <a href="holy-burstbow.md">Holy Burstbow</a>
 
-* <img src="https://minecraft.wiki/images/Bow_JE2_BE1.png?c428a" alt="" data-size="line"> [Bow](https://minecraft.wiki/w/Bow)
+* <img src="https://minecraft.wiki/images/Bow_JE2_BE1.png?c428a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Bow">Bow</a>
 
-* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> [Arrow](https://minecraft.wiki/w/Arrow)
+* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Arrow">Arrow</a>
 
-* <img src="https://minecraft.wiki/images/String_JE2_BE2.png?25d69" alt="" data-size="line"> [String](https://minecraft.wiki/w/String)
+* <img src="https://minecraft.wiki/images/String_JE2_BE2.png?25d69" alt="" data-size="line"> <a href="https://minecraft.wiki/w/String">String</a>
 
 {% endtab %}
 

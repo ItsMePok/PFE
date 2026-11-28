@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> [Cut Hellish](..\cut-blocks\cut-hellish.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-hellish.md">Cut Hellish</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellishStairs.png?raw=true" alt="" data-size="line"> [Cut Hellish Stairs](cut-hellish-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellishStairs.png?raw=true" alt="" data-size="line"> <a href="cut-hellish-stairs.md">Cut Hellish Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> [Cut Hellish](..\cut-blocks\cut-hellish.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHellish.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-hellish.md">Cut Hellish</a>
 
 {% endtab %}
 

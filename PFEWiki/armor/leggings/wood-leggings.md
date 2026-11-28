@@ -32,7 +32,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wood_leggings.png?raw=true" alt="" data-size="line"> [Wood Leggings](wood-leggings.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wood_leggings.png?raw=true" alt="" data-size="line"> <a href="wood-leggings.md">Wood Leggings</a>
 
 Recipe can be unlocked with:
 

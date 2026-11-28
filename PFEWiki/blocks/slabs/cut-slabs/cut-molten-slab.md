@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> [Cut Molten](..\..\cut-blocks\cut-molten.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-molten.md">Cut Molten</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenSlab.png?raw=true" alt="" data-size="line"> [Cut Molten Slab](cut-molten-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenSlab.png?raw=true" alt="" data-size="line"> <a href="cut-molten-slab.md">Cut Molten Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](..\..\..\items\ingots\molten-slimeball.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\molten-slimeball.md">Molten Slimeball</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> [Cut Molten](..\..\cut-blocks\cut-molten.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-molten.md">Cut Molten</a>
 
 {% endtab %}
 

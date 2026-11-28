@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="" data-size="line"> [Netherite Scrap](https://minecraft.wiki/w/Netherite_Scrap)
+* 4x <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Scrap">Netherite Scrap</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ScrappyBlock.png?raw=true" alt="" data-size="line"> [Block of Netherite Scrap](block-of-netherite-scrap.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ScrappyBlock.png?raw=true" alt="" data-size="line"> <a href="block-of-netherite-scrap.md">Block of Netherite Scrap</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="" data-size="line"> [Netherite Scrap](https://minecraft.wiki/w/Netherite_Scrap)
+* <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Scrap">Netherite Scrap</a>
 
 {% endtab %}
 

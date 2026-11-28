@@ -30,25 +30,25 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+*  <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/pocket_knife.png?raw=true" alt="" data-size="line"> [Pocket Knife](pocket-knife.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/pocket_knife.png?raw=true" alt="" data-size="line"> <a href="pocket-knife.md">Pocket Knife</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+* <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CarvedMelon.png?raw=true" alt="" data-size="line"> [Carved Melon](..\..\blocks\melons\carved-melon.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CarvedMelon.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\melons\carved-melon.md">Carved Melon</a>
 
-* <img src="https://minecraft.wiki/images/Melon_Slice_JE2_BE2.png?b8c6b" alt="" data-size="line"> [Melon Slice](https://minecraft.wiki/w/Melon_Slice)
+* <img src="https://minecraft.wiki/images/Melon_Slice_JE2_BE2.png?b8c6b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Melon_Slice">Melon Slice</a>
 
-* <img src="https://minecraft.wiki/images/Melon_JE2_BE2.png?1ff8e" alt="" data-size="line"> [Melon Block](https://minecraft.wiki/w/Melon)
+* <img src="https://minecraft.wiki/images/Melon_JE2_BE2.png?1ff8e" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Melon">Melon Block</a>
 
 {% endtab %}
 

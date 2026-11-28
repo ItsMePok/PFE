@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> [Cut Godly](..\cut-blocks\cut-godly.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-godly.md">Cut Godly</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodlyStairs.png?raw=true" alt="" data-size="line"> [Cut Godly Stairs](cut-godly-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodlyStairs.png?raw=true" alt="" data-size="line"> <a href="cut-godly-stairs.md">Cut Godly Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> [Cut Godly](..\cut-blocks\cut-godly.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-godly.md">Cut Godly</a>
 
 {% endtab %}
 

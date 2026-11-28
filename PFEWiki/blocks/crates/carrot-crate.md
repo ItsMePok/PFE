@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Carrot_JE3_BE2.png?5e9c8" alt="" data-size="line"> [Carrot](https://minecraft.wiki/w/Carrot)
+* 8x <img src="https://minecraft.wiki/images/Carrot_JE3_BE2.png?5e9c8" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Carrot">Carrot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CarrotCrate.png?raw=true" alt="" data-size="line"> [Carrot Crate](carrot-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CarrotCrate.png?raw=true" alt="" data-size="line"> <a href="carrot-crate.md">Carrot Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Carrot_JE3_BE2.png?5e9c8" alt="" data-size="line"> [Carrot](https://minecraft.wiki/w/Carrot)
+* <img src="https://minecraft.wiki/images/Carrot_JE3_BE2.png?5e9c8" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Carrot">Carrot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

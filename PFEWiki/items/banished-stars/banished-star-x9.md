@@ -23,15 +23,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> [Banished Star x8](banished-star-x8.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> <a href="banished-star-x8.md">Banished Star x8</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x9.png?raw=true" alt="" data-size="line"> [Banished Star x9](banished-star-x9.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x9.png?raw=true" alt="" data-size="line"> <a href="banished-star-x9.md">Banished Star x9</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> [Banished Star x8](banished-star-x8.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> <a href="banished-star-x8.md">Banished Star x8</a>
 
 {% endtab %}
 

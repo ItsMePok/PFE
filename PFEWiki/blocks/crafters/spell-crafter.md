@@ -38,23 +38,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Purple_Carpet_JE2_BE2.png?20d46" alt="" data-size="line"> [Purple Carpet](https://minecraft.wiki/w/Carpet#Purple)
+*  <img src="https://minecraft.wiki/images/Purple_Carpet_JE2_BE2.png?20d46" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Carpet#Purple">Purple Carpet</a>
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="" data-size="line"> [Limestone](..\misc\limestone.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="" data-size="line"> <a href="..\misc\limestone.md">Limestone</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SpellCrafter.png?raw=true" alt="" data-size="line"> [Spell Crafter](spell-crafter.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SpellCrafter.png?raw=true" alt="" data-size="line"> <a href="spell-crafter.md">Spell Crafter</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Purple_Carpet_JE2_BE2.png?20d46" alt="" data-size="line"> [Purple Carpet](https://minecraft.wiki/w/Carpet#Purple)
+* <img src="https://minecraft.wiki/images/Purple_Carpet_JE2_BE2.png?20d46" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Carpet#Purple">Purple Carpet</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="" data-size="line"> [Limestone](..\misc\limestone.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="" data-size="line"> <a href="..\misc\limestone.md">Limestone</a>
 
 {% endtab %}
 

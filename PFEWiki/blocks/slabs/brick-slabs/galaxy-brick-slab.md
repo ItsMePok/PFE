@@ -36,19 +36,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> [Galaxy Bricks](..\..\bricks\galaxy-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\galaxy-bricks.md">Galaxy Bricks</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Galaxy Bricks Slab](galaxy-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="galaxy-brick-slab.md">Galaxy Bricks Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](..\..\ore-blocks\galaxy-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](..\..\..\items\ingots\galaxy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> [Galaxy Bricks](..\..\bricks\galaxy-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\galaxy-bricks.md">Galaxy Bricks</a>
 
 {% endtab %}
 

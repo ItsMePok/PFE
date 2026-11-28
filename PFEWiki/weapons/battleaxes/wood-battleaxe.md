@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> [Any Planks](https://minecraft.wiki/w/Planks)
+* 5x <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Planks">Any Planks</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-*  <img src="https://minecraft.wiki/images/Oak_Log_%28UD%29_JE8_BE3.png?8a080" alt="" data-size="line"> [Oak Log](https://minecraft.wiki/w/Log#Oak)
+*  <img src="https://minecraft.wiki/images/Oak_Log_%28UD%29_JE8_BE3.png?8a080" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Log#Oak">Oak Log</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Wood Battleaxe](wood-battleaxe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="wood-battleaxe.md">Wood Battleaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> [Any Planks](https://minecraft.wiki/w/Planks)
+* <img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Planks">Any Planks</a>
 
-* <img src="https://minecraft.wiki/images/Oak_Log_%28UD%29_JE8_BE3.png?8a080" alt="" data-size="line"> [Oak Log](https://minecraft.wiki/w/Log#Oak)
+* <img src="https://minecraft.wiki/images/Oak_Log_%28UD%29_JE8_BE3.png?8a080" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Log#Oak">Oak Log</a>
 
 {% endtab %}
 

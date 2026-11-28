@@ -23,17 +23,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> [Obsidian Gem Holder](..\..\items\gem-holders\obsidian-gem-holder.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/obsidian_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\obsidian-gem-holder.md">Obsidian Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/volt_gem.png?raw=true" alt="" data-size="line"> [Volt Gem](..\..\items\gems\volt-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/volt_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\volt-gem.md">Volt Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/volt_ring.png?raw=true" alt="" data-size="line"> [Volt Ring](volt-ring.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/volt_ring.png?raw=true" alt="" data-size="line"> <a href="volt-ring.md">Volt Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/volt_gem.png?raw=true" alt="" data-size="line"> [Volt Gem](..\..\items\gems\volt-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/volt_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\volt-gem.md">Volt Gem</a>
 
 {% endtab %}
 

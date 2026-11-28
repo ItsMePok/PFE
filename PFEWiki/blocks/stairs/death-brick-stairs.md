@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> [Death Bricks](..\bricks\death-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\death-bricks.md">Death Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBrickStairs.png?raw=true" alt="" data-size="line"> [Death Brick Stairs](death-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBrickStairs.png?raw=true" alt="" data-size="line"> <a href="death-brick-stairs.md">Death Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> [Death Bricks](..\bricks\death-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\death-bricks.md">Death Bricks</a>
 
 {% endtab %}
 

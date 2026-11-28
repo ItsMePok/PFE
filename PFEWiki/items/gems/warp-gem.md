@@ -28,17 +28,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\ingots\shade-ingot.md)
+* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\shade-ingot.md">Shade Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> [Diamond](https://minecraft.wiki/w/Diamond)
+*  <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Diamond">Diamond</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> [Warp Gem](warp-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> <a href="warp-gem.md">Warp Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> [Ender Holder](..\gem-holders\ender-holder.md)
+* <img src="undefined" alt="" data-size="line"> <a href="..\gem-holders\ender-holder.md">Ender Holder</a>
 
 {% endtab %}
 

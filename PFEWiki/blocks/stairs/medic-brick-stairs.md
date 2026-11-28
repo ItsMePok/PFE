@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> [Medic Bricks](..\bricks\medic-bricks.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\medic-bricks.md">Medic Bricks</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBrickStairs.png?raw=true" alt="" data-size="line"> [Medic Brick Stairs](medic-brick-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBrickStairs.png?raw=true" alt="" data-size="line"> <a href="medic-brick-stairs.md">Medic Brick Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> [Medic Bricks](..\bricks\medic-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\medic-bricks.md">Medic Bricks</a>
 
 {% endtab %}
 

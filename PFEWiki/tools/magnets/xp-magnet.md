@@ -28,23 +28,23 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="" data-size="line"> [Gold Ingot](https://minecraft.wiki/w/Gold_Ingot)
+* 2x <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a>
 
-* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\..\items\ingots\shade-ingot.md)
+* 5x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> [Magnet Core](..\..\items\cores\magnet-core.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\magnet-core.md">Magnet Core</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/xp_magnet.png?raw=true" alt="" data-size="line"> [XP Magnet](xp-magnet.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/xp_magnet.png?raw=true" alt="" data-size="line"> <a href="xp-magnet.md">XP Magnet</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> [Shade Ingot](..\..\items\ingots\shade-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> [Magnet Core](..\..\items\cores\magnet-core.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\magnet-core.md">Magnet Core</a>
 
-* <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="" data-size="line"> [Gold Ingot](https://minecraft.wiki/w/Gold_Ingot)
+* <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a>
 
 {% endtab %}
 

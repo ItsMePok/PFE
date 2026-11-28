@@ -23,19 +23,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\items\ingots\cobalt-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> [Paper](https://minecraft.wiki/w/Paper)
+*  <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Calendar](calendar.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="calendar.md">Calendar</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\items\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> [Paper](https://minecraft.wiki/w/Paper)
+* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a>
 
 {% endtab %}
 

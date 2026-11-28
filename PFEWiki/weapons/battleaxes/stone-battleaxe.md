@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 5x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* 5x <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-*  <img src="https://minecraft.wiki/images/Stone_JE5_BE3.png?5780c" alt="" data-size="line"> [Stone](https://minecraft.wiki/w/Stone)
+*  <img src="https://minecraft.wiki/images/Stone_JE5_BE3.png?5780c" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stone">Stone</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Stone Battleaxe](stone-battleaxe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="stone-battleaxe.md">Stone Battleaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Stone_JE5_BE3.png?5780c" alt="" data-size="line"> [Stone](https://minecraft.wiki/w/Stone)
+* <img src="https://minecraft.wiki/images/Stone_JE5_BE3.png?5780c" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stone">Stone</a>
 
-* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> [Cobblestone](https://minecraft.wiki/w/Cobblestone)
+* <img src="https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Cobblestone">Cobblestone</a>
 
 {% endtab %}
 

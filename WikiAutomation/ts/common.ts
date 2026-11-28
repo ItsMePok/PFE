@@ -132,17 +132,16 @@ function GetMinecraftIndex(identifier: string) {
   return MC_INDEX_FILE[identifier];
 }
 
-function GetWikiPagePath(identifier1: string, identifier2: string) {
-  const FROM_PAGE = GetWikiPage(identifier1) ?? "";
-  const TO_PAGE = GetWikiPage(identifier2 ?? "") ?? "";
+function GetWikiPagePath(fromIdentifier: string, toIdentifier: string) {
+  const FROM_PAGE = GetWikiPage(fromIdentifier) ?? "";
+  const TO_PAGE = GetWikiPage(toIdentifier) ?? "";
   if (!TO_PAGE) return "";
-  if (IsMinecraftIdentifier(identifier2 ?? "")) {
+  if (IsMinecraftIdentifier(toIdentifier)) {
     return TO_PAGE;
   }
   const FROM_DIR = path.dirname(path.normalize(FROM_PAGE));
-  let isPage: string = path.relative(FROM_DIR, path.normalize(TO_PAGE));
 
-  return isPage;
+  return path.relative(FROM_DIR, path.normalize(TO_PAGE));
 }
 
 function GetDisplayNameByIdentifier(identifier: string) {

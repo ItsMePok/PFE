@@ -34,19 +34,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Melon_JE2_BE2.png?1ff8e" alt="" data-size="line"> [Melon Block](https://minecraft.wiki/w/Melon)
+* 8x <img src="https://minecraft.wiki/images/Melon_JE2_BE2.png?1ff8e" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Melon">Melon Block</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MelonCrate.png?raw=true" alt="" data-size="line"> [Melon Crate](melon-crate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MelonCrate.png?raw=true" alt="" data-size="line"> <a href="melon-crate.md">Melon Crate</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Melon_JE2_BE2.png?1ff8e" alt="" data-size="line"> [Melon Block](https://minecraft.wiki/w/Melon)
+* <img src="https://minecraft.wiki/images/Melon_JE2_BE2.png?1ff8e" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Melon">Melon Block</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
 
 {% endtab %}
 

@@ -23,15 +23,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x6.png?raw=true" alt="" data-size="line"> [Banished Star x6](banished-star-x6.md)
+* 9x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x6.png?raw=true" alt="" data-size="line"> <a href="banished-star-x6.md">Banished Star x6</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x7.png?raw=true" alt="" data-size="line"> [Banished Star x7](banished-star-x7.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x7.png?raw=true" alt="" data-size="line"> <a href="banished-star-x7.md">Banished Star x7</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x6.png?raw=true" alt="" data-size="line"> [Banished Star x6](banished-star-x6.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x6.png?raw=true" alt="" data-size="line"> <a href="banished-star-x6.md">Banished Star x6</a>
 
 {% endtab %}
 
@@ -42,15 +42,15 @@ Recipe can be unlocked with:
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> [Banished Star x8](banished-star-x8.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> <a href="banished-star-x8.md">Banished Star x8</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x7.png?raw=true" alt="" data-size="line"> [Banished Star x7](banished-star-x7.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x7.png?raw=true" alt="" data-size="line"> <a href="banished-star-x7.md">Banished Star x7</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> [Banished Star x8](banished-star-x8.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="" data-size="line"> <a href="banished-star-x8.md">Banished Star x8</a>
 
 {% endtab %}
 

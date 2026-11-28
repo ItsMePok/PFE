@@ -27,17 +27,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_gem.png?raw=true" alt="" data-size="line"> [Shade Gem](..\..\items\gems\shade-gem.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\shade-gem.md">Shade Gem</a>
 
-*  <img src="undefined" alt="" data-size="line"> [Ender Holder](..\..\items\gem-holders\ender-holder.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gem-holders\ender-holder.md">Ender Holder</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ring.png?raw=true" alt="" data-size="line"> [Shade Ring](shade-ring.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ring.png?raw=true" alt="" data-size="line"> <a href="shade-ring.md">Shade Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_gem.png?raw=true" alt="" data-size="line"> [Shade Gem](..\..\items\gems\shade-gem.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\shade-gem.md">Shade Gem</a>
 
 {% endtab %}
 

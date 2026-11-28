@@ -37,35 +37,35 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+* 4x <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+*  <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-*  <img src="https://minecraft.wiki/images/Blue_Ice_JE1.png?b5deb" alt="" data-size="line"> [Blue Ice](https://minecraft.wiki/w/Blue_Ice)
+*  <img src="https://minecraft.wiki/images/Blue_Ice_JE1.png?b5deb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blue_Ice">Blue Ice</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/FlashFreezer.png?raw=true" alt="" data-size="line"> [Flash Freezer](flash-freezer.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/FlashFreezer.png?raw=true" alt="" data-size="line"> <a href="flash-freezer.md">Flash Freezer</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+* <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
-* <img src="https://minecraft.wiki/images/Ice_JE4_BE6.png?b2bcc" alt="" data-size="line"> [Ice](https://minecraft.wiki/w/Ice)
+* <img src="https://minecraft.wiki/images/Ice_JE4_BE6.png?b2bcc" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Ice">Ice</a>
 
-* <img src="https://minecraft.wiki/images/Packed_Ice_JE2_BE3.png?b444d" alt="" data-size="line"> [Packed Ice](https://minecraft.wiki/w/Packed_Ice)
+* <img src="https://minecraft.wiki/images/Packed_Ice_JE2_BE3.png?b444d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Packed_Ice">Packed Ice</a>
 
-* <img src="https://minecraft.wiki/images/Blue_Ice_JE1.png?b5deb" alt="" data-size="line"> [Blue Ice](https://minecraft.wiki/w/Blue_Ice)
+* <img src="https://minecraft.wiki/images/Blue_Ice_JE1.png?b5deb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Blue_Ice">Blue Ice</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\..\items\ingots\onyx-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\..\items\crafting-components\electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
 {% endtab %}
 

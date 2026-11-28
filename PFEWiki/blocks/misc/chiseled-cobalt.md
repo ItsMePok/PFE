@@ -36,15 +36,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltSlab.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt Slab](..\slabs\misc-slabs\chiseled-cobalt-slab.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\misc-slabs\chiseled-cobalt-slab.md">Chiseled Cobalt Slab</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt](chiseled-cobalt.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="" data-size="line"> <a href="chiseled-cobalt.md">Chiseled Cobalt</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltSlab.png?raw=true" alt="" data-size="line"> [Chiseled Cobalt Slab](..\slabs\misc-slabs\chiseled-cobalt-slab.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\misc-slabs\chiseled-cobalt-slab.md">Chiseled Cobalt Slab</a>
 
 {% endtab %}
 

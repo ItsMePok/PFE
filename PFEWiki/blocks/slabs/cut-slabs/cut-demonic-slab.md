@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> [Cut Demonic](..\..\cut-blocks\cut-demonic.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-demonic.md">Cut Demonic</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonicSlab.png?raw=true" alt="" data-size="line"> [Cut Demonic Slab](cut-demonic-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonicSlab.png?raw=true" alt="" data-size="line"> <a href="cut-demonic-slab.md">Cut Demonic Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> [Demonic Ingot](..\..\..\items\ingots\demonic-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\demonic-ingot.md">Demonic Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> [Cut Demonic](..\..\cut-blocks\cut-demonic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-demonic.md">Cut Demonic</a>
 
 {% endtab %}
 

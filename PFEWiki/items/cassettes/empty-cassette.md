@@ -28,53 +28,53 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 7x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\crafting-components\plastic.md)
+* 7x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\plastic.md">Plastic</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\crafting-components\electric-component.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\electric-component.md">Electric Component</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> [Empty Cassette](empty-cassette.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="" data-size="line"> <a href="empty-cassette.md">Empty Cassette</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\crafting-components\plastic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\plastic.md">Plastic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\crafting-components\electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\electric-component.md">Electric Component</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_ward_JE1_BE1.png?91cb9" alt="" data-size="line"> [Music Disc - Ward](https://minecraft.wiki/w/Music_Disc_ward)
+* <img src="https://minecraft.wiki/images/Music_Disc_ward_JE1_BE1.png?91cb9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_ward">Music Disc - Ward</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_13_JE1_BE1.png?3ad74" alt="" data-size="line"> [Music Disc - 13](https://minecraft.wiki/w/Music_Disc_13)
+* <img src="https://minecraft.wiki/images/Music_Disc_13_JE1_BE1.png?3ad74" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_13">Music Disc - 13</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_wait_JE1_BE1.png?f5bea" alt="" data-size="line"> [Music Disc - Wait](https://minecraft.wiki/w/Music_Disc_wait)
+* <img src="https://minecraft.wiki/images/Music_Disc_wait_JE1_BE1.png?f5bea" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_wait">Music Disc - Wait</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_strad_JE1_BE1.png?8fa76" alt="" data-size="line"> [Music Disc - Strad](https://minecraft.wiki/w/Music_Disc_strad)
+* <img src="https://minecraft.wiki/images/Music_Disc_strad_JE1_BE1.png?8fa76" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_strad">Music Disc - Strad</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_stal_JE1_BE1.png?14e21" alt="" data-size="line"> [Music Disc - Stal](https://minecraft.wiki/w/Music_Disc_stal)
+* <img src="https://minecraft.wiki/images/Music_Disc_stal_JE1_BE1.png?14e21" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_stal">Music Disc - Stal</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_Relic_JE1_BE1.png?fed2e" alt="" data-size="line"> [Music Disc - Relic](https://minecraft.wiki/w/Music_Disc_Relic)
+* <img src="https://minecraft.wiki/images/Music_Disc_Relic_JE1_BE1.png?fed2e" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Relic">Music Disc - Relic</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_Pigstep_JE1_BE1.png?b760c" alt="" data-size="line"> [Music Disc - Pigstep](https://minecraft.wiki/w/Music_Disc_Pigstep)
+* <img src="https://minecraft.wiki/images/Music_Disc_Pigstep_JE1_BE1.png?b760c" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_Pigstep">Music Disc - Pigstep</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_otherside_JE1_BE1.png?980f0" alt="" data-size="line"> [Music Disc - Otherside](https://minecraft.wiki/w/Music_Disc_otherside)
+* <img src="https://minecraft.wiki/images/Music_Disc_otherside_JE1_BE1.png?980f0" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_otherside">Music Disc - Otherside</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_mellohi_JE1_BE1.png?0a62d" alt="" data-size="line"> [Music Disc - Mellohi](https://minecraft.wiki/w/Music_Disc_mellohi)
+* <img src="https://minecraft.wiki/images/Music_Disc_mellohi_JE1_BE1.png?0a62d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_mellohi">Music Disc - Mellohi</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_mall_JE1_BE1.png?044bb" alt="" data-size="line"> [Music Disc - Mall](https://minecraft.wiki/w/Music_Disc_mall)
+* <img src="https://minecraft.wiki/images/Music_Disc_mall_JE1_BE1.png?044bb" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_mall">Music Disc - Mall</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_far_JE1_BE1.png?3c3b2" alt="" data-size="line"> [Music Disc - Far](https://minecraft.wiki/w/Music_Disc_far)
+* <img src="https://minecraft.wiki/images/Music_Disc_far_JE1_BE1.png?3c3b2" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_far">Music Disc - Far</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_chirp_JE1_BE1.png?aea36" alt="" data-size="line"> [Music Disc - Chirp](https://minecraft.wiki/w/Music_Disc_chirp)
+* <img src="https://minecraft.wiki/images/Music_Disc_chirp_JE1_BE1.png?aea36" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_chirp">Music Disc - Chirp</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_cat_JE1_BE1.png?611e5" alt="" data-size="line"> [Music Disc - Cat](https://minecraft.wiki/w/Music_Disc_cat)
+* <img src="https://minecraft.wiki/images/Music_Disc_cat_JE1_BE1.png?611e5" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_cat">Music Disc - Cat</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_blocks_JE1_BE1.png?86de0" alt="" data-size="line"> [Music Disc - Blocks](https://minecraft.wiki/w/Music_Disc_blocks)
+* <img src="https://minecraft.wiki/images/Music_Disc_blocks_JE1_BE1.png?86de0" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_blocks">Music Disc - Blocks</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_11_JE2_BE2.png?daaef" alt="" data-size="line"> [Music Disc - 11](https://minecraft.wiki/w/Music_Disc_11)
+* <img src="https://minecraft.wiki/images/Music_Disc_11_JE2_BE2.png?daaef" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_11">Music Disc - 11</a>
 
-* <img src="https://minecraft.wiki/images/Music_Disc_5_JE1_BE1.png?e7088" alt="" data-size="line"> [Music Disc - 5](https://minecraft.wiki/w/Music_Disc_5)
+* <img src="https://minecraft.wiki/images/Music_Disc_5_JE1_BE1.png?e7088" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Music_Disc_5">Music Disc - 5</a>
 
-* <img src="https://minecraft.wiki/images/Disc_Fragment_5_JE1_BE1.png?7433a" alt="" data-size="line"> [Disk Fragment](https://minecraft.wiki/w/Disc_Fragment)
+* <img src="https://minecraft.wiki/images/Disc_Fragment_5_JE1_BE1.png?7433a" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Disc_Fragment">Disk Fragment</a>
 
 {% endtab %}
 

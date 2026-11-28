@@ -27,19 +27,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\ingots\cobalt-ingot.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Bowl_JE2_BE2.png?a619b" alt="" data-size="line"> [Bowl](https://minecraft.wiki/w/Bowl)
+*  <img src="https://minecraft.wiki/images/Bowl_JE2_BE2.png?a619b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Bowl">Bowl</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_soup.png?raw=true" alt="" data-size="line"> [Cobalt Soup](cobalt-soup.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_soup.png?raw=true" alt="" data-size="line"> <a href="cobalt-soup.md">Cobalt Soup</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Bowl_JE2_BE2.png?a619b" alt="" data-size="line"> [Bowl](https://minecraft.wiki/w/Bowl)
+* <img src="https://minecraft.wiki/images/Bowl_JE2_BE2.png?a619b" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Bowl">Bowl</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](..\ingots\cobalt-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
 {% endtab %}
 

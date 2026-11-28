@@ -36,11 +36,11 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> [Banished Star](..\..\items\banished-stars\banished-star.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star.md">Banished Star</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BanishedBricks.png?raw=true" alt="" data-size="line"> [Banished Bricks](banished-bricks.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BanishedBricks.png?raw=true" alt="" data-size="line"> <a href="banished-bricks.md">Banished Bricks</a>
 
 Recipe can be unlocked with:
 

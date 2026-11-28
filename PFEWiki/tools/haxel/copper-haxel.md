@@ -30,21 +30,21 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Copper_JE1_BE1.png?b75fe" alt="" data-size="line"> [Block of Copper](https://minecraft.wiki/w/Block_of_Copper)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Copper_JE1_BE1.png?b75fe" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Copper">Block of Copper</a>
 
-*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> [Stick](https://minecraft.wiki/w/Stick)
+*  <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a>
 
-*  <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot)
+*  <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Copper_Ingot">Copper Ingot</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/copper_haxel.png?raw=true" alt="" data-size="line"> [Copper Haxel](copper-haxel.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/copper_haxel.png?raw=true" alt="" data-size="line"> <a href="copper-haxel.md">Copper Haxel</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot)
+* <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Copper_Ingot">Copper Ingot</a>
 
-* <img src="https://minecraft.wiki/images/Block_of_Copper_JE1_BE1.png?b75fe" alt="" data-size="line"> [Block of Copper](https://minecraft.wiki/w/Block_of_Copper)
+* <img src="https://minecraft.wiki/images/Block_of_Copper_JE1_BE1.png?b75fe" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Copper">Block of Copper</a>
 
 {% endtab %}
 

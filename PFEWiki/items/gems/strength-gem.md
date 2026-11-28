@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Netherite_Sword_JE2_BE2.png?8e866" alt="" data-size="line"> [Netherite Sword](https://minecraft.wiki/w/Netherite_Sword)
+* 4x <img src="https://minecraft.wiki/images/Netherite_Sword_JE2_BE2.png?8e866" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Sword">Netherite Sword</a>
 
-* 4x <img src="https://minecraft.wiki/images/Diamond_Sword_JE3_BE3.png?24296" alt="" data-size="line"> [Diamond Sword](https://minecraft.wiki/w/Diamond_Sword)
+* 4x <img src="https://minecraft.wiki/images/Diamond_Sword_JE3_BE3.png?24296" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Diamond_Sword">Diamond Sword</a>
 
-*  <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="" data-size="line"> [Block of Netherite](https://minecraft.wiki/w/Block_of_Netherite)
+*  <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Netherite">Block of Netherite</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/strength_gem.png?raw=true" alt="" data-size="line"> [Strength Gem](strength-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/strength_gem.png?raw=true" alt="" data-size="line"> <a href="strength-gem.md">Strength Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](..\gem-holders\diamond-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
 {% endtab %}
 

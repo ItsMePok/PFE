@@ -28,35 +28,35 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](..\crafting-components\antenna.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\antenna.md">Antenna</a>
 
-*  <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> [Echo Shard](https://minecraft.wiki/w/Echo_Shard)
+*  <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Echo_Shard">Echo Shard</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\crafting-components\plastic.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\plastic.md">Plastic</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> [GPS Module](..\crafting-components\gps-module.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\gps-module.md">GPS Module</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\crafting-components\electric-component.md)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\electric-component.md">Electric Component</a>
 
-*  <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> [Ender Pearl](https://minecraft.wiki/w/Ender_Pearl)
+*  <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Ender_Pearl">Ender Pearl</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/waypoint_menu.png?raw=true" alt="" data-size="line"> [Waypoint Menu](waypoint-menu.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/waypoint_menu.png?raw=true" alt="" data-size="line"> <a href="waypoint-menu.md">Waypoint Menu</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> [Antenna](..\crafting-components\antenna.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/antenna.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\antenna.md">Antenna</a>
 
-* <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> [Echo Shard](https://minecraft.wiki/w/Echo_Shard)
+* <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Echo_Shard">Echo Shard</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> [Plastic](..\crafting-components\plastic.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/plastic.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\plastic.md">Plastic</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> [GPS Module](..\crafting-components\gps-module.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\gps-module.md">GPS Module</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> [Electric Component](..\crafting-components\electric-component.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\crafting-components\electric-component.md">Electric Component</a>
 
-* <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> [Ender Pearl](https://minecraft.wiki/w/Ender_Pearl)
+* <img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Ender_Pearl">Ender Pearl</a>
 
 {% endtab %}
 

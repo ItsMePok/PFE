@@ -32,7 +32,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wood_chestplate.png?raw=true" alt="" data-size="line"> [Wood Chestplate](wood-chestplate.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/wood_chestplate.png?raw=true" alt="" data-size="line"> <a href="wood-chestplate.md">Wood Chestplate</a>
 
 Recipe can be unlocked with:
 

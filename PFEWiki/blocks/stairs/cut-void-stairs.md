@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> [Cut Void](..\cut-blocks\cut-void.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-void.md">Cut Void</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidStairs.png?raw=true" alt="" data-size="line"> [Cut Void Stairs](cut-void-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidStairs.png?raw=true" alt="" data-size="line"> <a href="cut-void-stairs.md">Cut Void Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> [Cut Void](..\cut-blocks\cut-void.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-void.md">Cut Void</a>
 
 {% endtab %}
 

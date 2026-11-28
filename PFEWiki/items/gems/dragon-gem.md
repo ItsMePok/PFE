@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Elytra_%28item%29_JE2_BE2.png?3ad14" alt="" data-size="line"> [Elytra](https://minecraft.wiki/w/Elytra)
+* 4x <img src="https://minecraft.wiki/images/Elytra_%28item%29_JE2_BE2.png?3ad14" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Elytra">Elytra</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](..\ingots\onyx-ingot.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\onyx-ingot.md">Onyx Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="" data-size="line"> [Block of Netherite](https://minecraft.wiki/w/Block_of_Netherite)
+*  <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Netherite">Block of Netherite</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/dragon_gem.png?raw=true" alt="" data-size="line"> [Dragon Gem](dragon-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/dragon_gem.png?raw=true" alt="" data-size="line"> <a href="dragon-gem.md">Dragon Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> [Golden Gem Holder](..\gem-holders\golden-gem-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
 {% endtab %}
 

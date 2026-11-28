@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Sculk_Sensor_BE2.gif?075c0" alt="" data-size="line"> [Sculk Sensor](https://minecraft.wiki/w/Sculk_Sensor)
+* 4x <img src="https://minecraft.wiki/images/Sculk_Sensor_BE2.gif?075c0" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Sculk_Sensor">Sculk Sensor</a>
 
-* 4x <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> [Echo Shard](https://minecraft.wiki/w/Echo_Shard)
+* 4x <img src="https://minecraft.wiki/images/Echo_Shard_JE1_BE1.png?726c3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Echo_Shard">Echo Shard</a>
 
-*  <img src="https://minecraft.wiki/images/Sculk_Shrieker_JE2_BE3.gif?2c4b9" alt="" data-size="line"> [Sculk Shrieker](https://minecraft.wiki/w/Sculk_Shrieker)
+*  <img src="https://minecraft.wiki/images/Sculk_Shrieker_JE2_BE3.gif?2c4b9" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Sculk_Shrieker">Sculk Shrieker</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/darkness_gem.png?raw=true" alt="" data-size="line"> [Darkness Gem](darkness-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/darkness_gem.png?raw=true" alt="" data-size="line"> <a href="darkness-gem.md">Darkness Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> [Echo Holder](..\gem-holders\echo-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\echo-holder.md">Echo Holder</a>
 
 {% endtab %}
 

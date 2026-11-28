@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Nebula](..\raw-ore-blocks\block-of-raw-nebula.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-nebula.md">Block of Raw Nebula</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaStairs.png?raw=true" alt="" data-size="line"> [Raw Nebula Stairs](raw-nebula-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaStairs.png?raw=true" alt="" data-size="line"> <a href="raw-nebula-stairs.md">Raw Nebula Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Nebula](..\raw-ore-blocks\block-of-raw-nebula.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawNebulaBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-nebula.md">Block of Raw Nebula</a>
 
 {% endtab %}
 

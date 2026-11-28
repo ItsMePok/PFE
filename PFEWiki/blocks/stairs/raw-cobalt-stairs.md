@@ -39,15 +39,15 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Cobalt](..\raw-ore-blocks\block-of-raw-cobalt.md)
+* 6x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-cobalt.md">Block of Raw Cobalt</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltStairs.png?raw=true" alt="" data-size="line"> [Raw Cobalt Stairs](raw-cobalt-stairs.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltStairs.png?raw=true" alt="" data-size="line"> <a href="raw-cobalt-stairs.md">Raw Cobalt Stairs</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Cobalt](..\raw-ore-blocks\block-of-raw-cobalt.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawCobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore-blocks\block-of-raw-cobalt.md">Block of Raw Cobalt</a>
 
 {% endtab %}
 

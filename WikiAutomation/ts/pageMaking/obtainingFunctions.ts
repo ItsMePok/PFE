@@ -42,19 +42,19 @@ function CreateShapelessRecipe(
   for (const ingredient of SHAPELESS_RECIPE.ingredients) {
     if (!ingredient.count) ingredient.count = 1;
 
-    file = `${file}\n* ${ingredient.count !== 1 ? `${ingredient.count}x` : ""} <img src="${GetImageLink(ingredient.item)}" alt="" data-size="line"> ${GetWikiPagePath(item.identifier, ingredient.item) !== "" ? "[" + GetDisplayNameByIdentifier(ingredient.item) + "](" + GetWikiPagePath(item.identifier, ingredient.item) + ")" : GetDisplayNameByIdentifier(ingredient.item)}\n`;
+    file = `${file}\n* ${ingredient.count !== 1 ? `${ingredient.count}x` : ""} <img src="${GetImageLink(ingredient.item)}" alt="" data-size="line"> <a href="${GetWikiPagePath(item.identifier, ingredient.item)}">${GetDisplayNameByIdentifier(ingredient.item)}</a>\n`;
   }
   // Make Outputs:
 
   file = `${file}\nOutputs:\n`;
 
-  file = `${file}\n*${!SHAPELESS_RECIPE.result.count || SHAPELESS_RECIPE.result.count > 1 ? " " : ` ${SHAPELESS_RECIPE.result.count}x`} <img src="${GetImageLink(SHAPELESS_RECIPE.result.item)}" alt="" data-size="line"> ${GetWikiPagePath(item.identifier, SHAPELESS_RECIPE.result.item) !== "" ? "[" + GetDisplayNameByIdentifier(SHAPELESS_RECIPE.result.item) + "](" + GetWikiPagePath(item.identifier, SHAPELESS_RECIPE.result.item) + ")" : GetDisplayNameByIdentifier(SHAPELESS_RECIPE.result.item)}\n`;
+  file = `${file}\n*${!SHAPELESS_RECIPE.result.count || SHAPELESS_RECIPE.result.count > 1 ? " " : ` ${SHAPELESS_RECIPE.result.count}x`} <img src="${GetImageLink(SHAPELESS_RECIPE.result.item)}" alt="" data-size="line"> <a href="${GetWikiPagePath(item.identifier, SHAPELESS_RECIPE.result.item)}">${GetDisplayNameByIdentifier(SHAPELESS_RECIPE.result.item)}</a>\n`;
 
   // Make Unlock:
   file = `${file}\nRecipe can be unlocked with:\n`;
   for (const ingredient of SHAPELESS_RECIPE.unlock) {
     if (!ingredient.item) continue;
-    file = `${file}\n* <img src="${GetImageLink(ingredient.item)}" alt="" data-size="line"> ${GetWikiPagePath(item.identifier, ingredient.item) !== "" ? "[" + GetDisplayNameByIdentifier(ingredient.item) + "](" + GetWikiPagePath(item.identifier, ingredient.item) + ")" : GetDisplayNameByIdentifier(ingredient.item)}\n`;
+    file = `${file}\n* <img src="${GetImageLink(ingredient.item)}" alt="" data-size="line"> <a href="${GetWikiPagePath(item.identifier, ingredient.item)}">${GetDisplayNameByIdentifier(ingredient.item)}</a>\n`;
   }
 
   //End Tab:
@@ -467,19 +467,20 @@ function CreateShapedRecipe(
   ];
   const ITEM_COUNTS = GetCountOfEachItem(RECIPE_ITEMS);
   for (const item of ITEM_COUNTS) {
-    file = `${file}\n* ${item.count !== 1 ? `${item.count}x` : ""} <img src="${GetImageLink(item.value)}" alt="" data-size="line"> ${GetWikiPagePath(ITEM.identifier, item.value) !== "" ? "[" + GetDisplayNameByIdentifier(item.value) + "](" + GetWikiPagePath(ITEM.identifier, item.value) + ")" : GetDisplayNameByIdentifier(item.value)}\n`;
+    file = `${file}\n* ${item.count !== 1 ? `${item.count}x` : ""} <img src="${GetImageLink(item.value)}" alt="" data-size="line"> <a href="${GetWikiPagePath(ITEM.identifier, item.value)}">${GetDisplayNameByIdentifier(item.value)}</a>\n`;
   }
+
   // Make Outputs:
 
   file = `${file}\nOutputs:\n`;
 
-  file = `${file}\n*${!SHAPED_RECIPE.result.count || SHAPED_RECIPE.result.count > 1 ? " " : ` ${SHAPED_RECIPE.result.count}x`} <img src="${GetImageLink(SHAPED_RECIPE.result.item)}" alt="" data-size="line"> ${GetWikiPagePath(ITEM.identifier, SHAPED_RECIPE.result.item) !== "" ? "[" + GetDisplayNameByIdentifier(SHAPED_RECIPE.result.item) + "](" + GetWikiPagePath(ITEM.identifier, SHAPED_RECIPE.result.item) + ")" : GetDisplayNameByIdentifier(SHAPED_RECIPE.result.item)}\n`;
+  file = `${file}\n*${!SHAPED_RECIPE.result.count || SHAPED_RECIPE.result.count > 1 ? " " : ` ${SHAPED_RECIPE.result.count}x`} <img src="${GetImageLink(SHAPED_RECIPE.result.item)}" alt="" data-size="line"> <a href="${GetWikiPagePath(ITEM.identifier, SHAPED_RECIPE.result.item)}">${GetDisplayNameByIdentifier(SHAPED_RECIPE.result.item)}</a>\n`;
 
   // Make Unlock:
   file = `${file}\nRecipe can be unlocked with:\n`;
   for (const item of SHAPED_RECIPE.unlock) {
     if (!item.item) continue;
-    file = `${file}\n* <img src="${GetImageLink(item.item)}" alt="" data-size="line"> ${GetWikiPagePath(ITEM.identifier, item.item) !== "" ? "[" + GetDisplayNameByIdentifier(item.item) + "](" + GetWikiPagePath(ITEM.identifier, item.item) + ")" : GetDisplayNameByIdentifier(item.item)}\n`;
+    file = `${file}\n* <img src="${GetImageLink(item.item)}" alt="" data-size="line"> <a href="${GetWikiPagePath(ITEM.identifier, item.item)}">${GetDisplayNameByIdentifier(item.item)}</a>\n`;
   }
 
   //End Tab:

@@ -36,17 +36,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> [Cut Holy](..\..\cut-blocks\cut-holy.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-holy.md">Cut Holy</a>
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolySlab.png?raw=true" alt="" data-size="line"> [Cut Holy Slab](cut-holy-slab.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolySlab.png?raw=true" alt="" data-size="line"> <a href="cut-holy-slab.md">Cut Holy Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> [Holy Ingot](..\..\..\items\ingots\holy-ingot.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\holy-ingot.md">Holy Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> [Cut Holy](..\..\cut-blocks\cut-holy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="" data-size="line"> <a href="..\..\cut-blocks\cut-holy.md">Cut Holy</a>
 
 {% endtab %}
 

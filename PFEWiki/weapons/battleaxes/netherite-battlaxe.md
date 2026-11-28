@@ -25,19 +25,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_battleaxe.png?raw=true" alt="" data-size="line"> [Diamond Battleaxe](diamond-battlaxe.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_battleaxe.png?raw=true" alt="" data-size="line"> <a href="diamond-battlaxe.md">Diamond Battleaxe</a>
 
-*  <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> [Netherite Ingot](https://minecraft.wiki/w/Netherite_Ingot)
+*  <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a>
 
-*  <img src="https://minecraft.wiki/images/Netherite_Upgrade_Smithing_Template_JE1_BE1.png?055f6" alt="" data-size="line"> [Netherite Upgrade](https://minecraft.wiki/w/Netherite_Upgrade)
+*  <img src="https://minecraft.wiki/images/Netherite_Upgrade_Smithing_Template_JE1_BE1.png?055f6" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Upgrade">Netherite Upgrade</a>
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> [Netherite Battleaxe](netherite-battlaxe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="netherite-battlaxe.md">Netherite Battleaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> [Netherite Ingot](https://minecraft.wiki/w/Netherite_Ingot)
+* <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a>
 
 {% endtab %}
 

@@ -28,19 +28,19 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> [Block of Redstone](https://minecraft.wiki/w/Block_of_Redstone)
+* 4x <img src="https://minecraft.wiki/images/Block_of_Redstone_JE2_BE2.png?bb6e3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Redstone">Block of Redstone</a>
 
-*  <img src="https://minecraft.wiki/images/TNT_JE3_BE2.png?62989&format=original" alt="" data-size="line"> [TNT](https://minecraft.wiki/w/TNT)
+*  <img src="https://minecraft.wiki/images/TNT_JE3_BE2.png?62989&format=original" alt="" data-size="line"> <a href="https://minecraft.wiki/w/TNT">TNT</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_holder.png?raw=true" alt="" data-size="line"> [Kapow Holder](kapow-holder.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_holder.png?raw=true" alt="" data-size="line"> <a href="kapow-holder.md">Kapow Holder</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> [Redstone Dust](https://minecraft.wiki/w/Redstone_Dust)
+* <img src="https://minecraft.wiki/images/Redstone_Dust_JE2_BE2.png?8cf17" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Redstone_Dust">Redstone Dust</a>
 
-* <img src="https://minecraft.wiki/images/Gunpowder_JE2_BE2.png?c4145" alt="" data-size="line"> [Gunpowder](https://minecraft.wiki/w/Gunpowder)
+* <img src="https://minecraft.wiki/images/Gunpowder_JE2_BE2.png?c4145" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Gunpowder">Gunpowder</a>
 
 {% endtab %}
 

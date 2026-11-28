@@ -28,25 +28,25 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot)
+* 4x <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Copper_Ingot">Copper Ingot</a>
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](..\ingots\molten-slimeball.md)
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> <a href="..\ingots\molten-slimeball.md">Molten Slimeball</a>
 
-*  <img src="https://minecraft.wiki/images/Shield_JE2_BE1.png?4837d" alt="" data-size="line"> [Shield](https://minecraft.wiki/w/Shield)
+*  <img src="https://minecraft.wiki/images/Shield_JE2_BE1.png?4837d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Shield">Shield</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/resist_gem.png?raw=true" alt="" data-size="line"> [Resist Gem](resist-gem.md)
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/resist_gem.png?raw=true" alt="" data-size="line"> <a href="resist-gem.md">Resist Gem</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> [Molten Slimeball](..\ingots\molten-slimeball.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_slimeball.png?raw=true" alt="" data-size="line"> <a href="..\ingots\molten-slimeball.md">Molten Slimeball</a>
 
-* <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> [Copper Ingot](https://minecraft.wiki/w/Copper_Ingot)
+* <img src="https://minecraft.wiki/images/Copper_Ingot_JE2_BE1.png?0d410" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Copper_Ingot">Copper Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> [Echo Holder](..\gem-holders\echo-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/echo_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\echo-holder.md">Echo Holder</a>
 
-* <img src="https://minecraft.wiki/images/Shield_JE2_BE1.png?4837d" alt="" data-size="line"> [Shield](https://minecraft.wiki/w/Shield)
+* <img src="https://minecraft.wiki/images/Shield_JE2_BE1.png?4837d" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Shield">Shield</a>
 
 {% endtab %}
 
