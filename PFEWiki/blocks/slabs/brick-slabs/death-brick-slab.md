@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Death Bricks Slab
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricksSlab.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:death\_bricks\_slab**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -40,7 +40,7 @@ Items:
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> <a href="death-brick-slab.md">Death Bricks Slab</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricksSlab.png?raw=true" alt="" data-size="line"> <a href="death-brick-slab.md">Death Bricks Slab</a>
 
 Recipe can be unlocked with:
 
@@ -55,13 +55,13 @@ Recipe can be unlocked with:
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\block-of-death.md">Block of Death</a></td><td><img src="undefined" alt="" data-size="line"> Death Bricks Slab</td><td>8</td></tr></tbody></table>
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\block-of-death.md">Block of Death</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricksSlab.png?raw=true" alt="" data-size="line"> Death Bricks Slab</td><td>8</td></tr></tbody></table>
 
 {% endtab %}
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\death-bricks.md">Death Bricks</a></td><td><img src="undefined" alt="" data-size="line"> Death Bricks Slab</td><td>2</td></tr></tbody></table>
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\death-bricks.md">Death Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricksSlab.png?raw=true" alt="" data-size="line"> Death Bricks Slab</td><td>2</td></tr></tbody></table>
 
 {% endtab %}
 {% endtabs %}

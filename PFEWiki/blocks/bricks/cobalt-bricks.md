@@ -58,12 +58,12 @@ Recipe can be unlocked with:
 
 |||
 | :-: | :-: |
-| ![](undefined) | ![](undefined) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true) |
 
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\cobalt-brick-slab.md">Cobalt Bricks Slab</a>
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\brick-slabs\cobalt-brick-slab.md">Cobalt Bricks Slab</a>
 
 Outputs:
 
@@ -71,7 +71,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\cobalt-brick-slab.md">Cobalt Bricks Slab</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\brick-slabs\cobalt-brick-slab.md">Cobalt Bricks Slab</a>
 
 {% endtab %}
 

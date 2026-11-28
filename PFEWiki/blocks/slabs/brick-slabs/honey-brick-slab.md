@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Honey Brick Slab
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:honey\_bricks\_slab**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -28,7 +28,7 @@ description: Last updated to match v1.3.06
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb_Block">Honeycomb Block</a></td><td><img src="undefined" alt="" data-size="line"> Honey Brick Slab</td><td>2</td></tr></tbody></table>
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb_Block">Honeycomb Block</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt="" data-size="line"> Honey Brick Slab</td><td>2</td></tr></tbody></table>
 
 {% endtab %}
 {% tab title="Crafting" %}
@@ -46,7 +46,7 @@ Items:
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> <a href="honey-brick-slab.md">Honey Brick Slab</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt="" data-size="line"> <a href="honey-brick-slab.md">Honey Brick Slab</a>
 
 Recipe can be unlocked with:
 
@@ -61,7 +61,7 @@ Recipe can be unlocked with:
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\honey-bricks.md">Honey Bricks</a></td><td><img src="undefined" alt="" data-size="line"> Honey Brick Slab</td><td>2</td></tr></tbody></table>
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\honey-bricks.md">Honey Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt="" data-size="line"> Honey Brick Slab</td><td>2</td></tr></tbody></table>
 
 {% endtab %}
 {% endtabs %}

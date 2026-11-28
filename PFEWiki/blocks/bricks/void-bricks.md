@@ -56,12 +56,12 @@ Recipe can be unlocked with:
 
 |||
 | :-: | :-: |
-| ![](undefined) | ![](undefined) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricksSlab.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricksSlab.png?raw=true) |
 
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\void-brick-slab.md">Void Bricks Slab</a>
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricksSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\brick-slabs\void-brick-slab.md">Void Bricks Slab</a>
 
 Outputs:
 
@@ -69,7 +69,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\brick-slabs\void-brick-slab.md">Void Bricks Slab</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricksSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\brick-slabs\void-brick-slab.md">Void Bricks Slab</a>
 
 {% endtab %}
 
