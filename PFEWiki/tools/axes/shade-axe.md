@@ -14,7 +14,7 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://minecraft.wiki/images/Strength_JE3_BE2.png?0494e" alt="Strength Effect." data-size="line"> Attack Damage: <mark style="color:yellow;">4</mark> <a href="#attack-damage" id="attack-damage"></a>
 
-### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">390</mark> <a href="#durability" id="durability"></a>
+## <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">390</mark> <a href="#durability" id="durability"></a>
 
 * Damage Chance:
   * Min: <mark style="color:yellow;">60%</mark>

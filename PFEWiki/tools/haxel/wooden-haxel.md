@@ -14,7 +14,7 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://minecraft.wiki/images/Strength_JE3_BE2.png?0494e" alt="Strength Effect." data-size="line"> Attack Damage: <mark style="color:yellow;">3</mark> <a href="#attack-damage" id="attack-damage"></a>
 
-### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">64</mark> <a href="#durability" id="durability"></a>
+## <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">64</mark> <a href="#durability" id="durability"></a>
 
 * Damage Chance:
   * Min: <mark style="color:yellow;">20%</mark>
@@ -74,7 +74,7 @@ description: Last updated to match v1.3.06
   * <img src="https://minecraft.wiki/images/Spruce_Planks_JE4_BE2.png?5270b" alt="Spruce Planks." data-size="line"> <a href="https://minecraft.wiki/w/Planks#Spruce">Spruce Planks</a> <mark style="color:yellow;">(16)</mark>
   * <img src="https://minecraft.wiki/images/Warped_Planks_JE1_BE1.png?9ea67" alt="Warped Planks." data-size="line"> <a href="https://minecraft.wiki/w/Planks#Warped">Warped Planks</a> <mark style="color:yellow;">(16)</mark>
   * <img src="https://minecraft.wiki/images/Pale_Oak_Planks_JE1_BE1.png?be6ae" alt="Pale Oak Planks." data-size="line"> <a href="https://minecraft.wiki/w/Planks#Pale_Oak">Pale Oak Planks</a> <mark style="color:yellow;">(16)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (stick)." data-size="line"> <a href="">ERROR (stick)</a> <mark style="color:yellow;">(6)</mark>
+  * <img src="https://minecraft.wiki/images/Stick_JE1_BE1.png?1fc15" alt="Stick." data-size="line"> <a href="https://minecraft.wiki/w/Stick">Stick</a> <mark style="color:yellow;">(6)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 

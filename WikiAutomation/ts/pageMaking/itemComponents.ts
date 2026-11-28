@@ -31,7 +31,7 @@ function MakeDurability(file: string, item: IndexItem) {
   
   */
   if (DURABILITY_COMPONENT) {
-    file = `${file}\n### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">${DURABILITY_COMPONENT.max_durability}</mark> <a href="#durability" id="durability"></a>\n`;
+    file = `${file}\n## <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">${DURABILITY_COMPONENT.max_durability}</mark> <a href="#durability" id="durability"></a>\n`;
 
     if (DURABILITY_COMPONENT.damage_chance) {
       file = `${file}\n* Damage Chance:\n  * Min: <mark style="color:yellow;">${DURABILITY_COMPONENT.damage_chance.min}%</mark>\n  * Max <mark style="color:yellow;">${DURABILITY_COMPONENT.damage_chance.max}%</mark>\n`;
@@ -51,14 +51,7 @@ function MakeDurability(file: string, item: IndexItem) {
           ) {
             ITEMS.repair_amount = DURABILITY_COMPONENT.max_durability;
           }
-          if (typeof ITEMS.repair_amount == "string")
-            console.warn(
-              ITEMS.repair_amount
-                .replace("q.max_durability", "")
-                .replace("query.max_durability", "")
-                .replace(/ /g, "")
-                .replace("*", ""),
-            );
+
           file = `${file}\n  * <img src="${GetImageLink(ITEM)}" alt="${GetDisplayNameByIdentifier(ITEM)}." data-size="line"> <a href="${GetWikiPagePath(item.identifier, ITEM)}">${GetDisplayNameByIdentifier(ITEM)}</a> <mark style="color:yellow;">(${
             typeof ITEMS.repair_amount == "number"
               ? ITEMS.repair_amount

@@ -14,7 +14,7 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://minecraft.wiki/images/Diamond_Chestplate_(item)_JE2_BE2.png?d2f93" alt="" data-size="line"> Armor: <mark style="color:yellow;">11</mark> <a href="#armor" id="armor"></a>
 
-### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">4200</mark> <a href="#durability" id="durability"></a>
+## <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">4200</mark> <a href="#durability" id="durability"></a>
 
 * Damage Chance:
   * Min: <mark style="color:yellow;">60%</mark>
