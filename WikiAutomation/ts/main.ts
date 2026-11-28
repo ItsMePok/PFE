@@ -9,6 +9,7 @@ import { MakeIdentifierSection } from "./pageMaking/commonComponents.ts";
 import {
   MakeArmor,
   MakeAttackDamage,
+  MakeCompostingChance,
   MakeDurability,
   MakeRarity,
   MakeStackSize,
@@ -82,16 +83,20 @@ for (let data of index.index) {
   //Make Armor:
   file = MakeArmor(file, item);
 
-  // Make Waterlog:
+  //Make Waterlog:
   file = MakeWaterLogging(file, item);
 
-  // Make Note Sound:
+  //Make Note Sound:
   file = MakeNoteSound(file, item);
 
   //Make Map Color:
   file = MakeMapColor(file, item);
 
+  //Make Durability & Repairing
   file = MakeDurability(file, item);
+
+  //Make Composting Chance:
+  file = MakeCompostingChance(file, item);
 
   //Make Break Info:
   file = MakeDestroySpeed(file, item);

@@ -1,0 +1,17 @@
+{
+  "minecraft:logs": {
+    "wiki_page": "https://minecraft.wiki/w/Log",
+    "icon": "https://minecraft.wiki/images/Oak_Log_%28UD%29_JE8_BE3.png?8a080",
+    "name": "Log (Any)"
+  },
+  "minecraft:stone_crafting_materials": {
+    "wiki_page": "https://minecraft.wiki/w/Log",
+    "icon": "https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024",
+    "name": "Blackstone / Cobbled Deepslate / Cobblestone"
+  },
+  "minecraft:stone_tool_materials": {
+    "wiki_page": "https://minecraft.wiki/w/Log",
+    "icon": "https://minecraft.wiki/images/Cobblestone_JE5_BE3.png?25024",
+    "name": "Blackstone / Cobbled Deepslate / Cobblestone"
+  }
+}

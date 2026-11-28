@@ -72,6 +72,7 @@ type BPItemJSON = {
           repair_amount: number | string;
         }[];
       };
+      "minecraft:compostable"?: { composting_chance: number };
     };
   };
 };

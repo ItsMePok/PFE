@@ -11,7 +11,20 @@ export {
   MakeAttackDamage,
   MakeArmor,
   MakeDurability,
+  MakeCompostingChance,
 };
+
+function MakeCompostingChance(file: string, item: IndexItem) {
+  //## <img src="https://minecraft.wiki/images/thumb/Composter_(level_8)_BE2.png/150px-Composter_(level_8)_BE2.png?7ecec" alt="Composter" data-size="line"> [Composting Chance](https://minecraft.wiki/w/Composter#Composting): <mark style="color:yellow;">${CHANCE}</mark><a href="#composting-chance" id="composting-chance"></a>
+  if (!item.components.item_file_path) return file;
+  const ITEM_FILE = GetItemFile(item);
+  const COMPOSTING_COMPONENT =
+    ITEM_FILE["minecraft:item"].components["minecraft:compostable"];
+  if (COMPOSTING_COMPONENT) {
+    file = `${file}\n## <img src="https://minecraft.wiki/images/thumb/Composter_(level_8)_BE2.png/150px-Composter_(level_8)_BE2.png?7ecec" alt="Composter" data-size="line"> [Composting Chance](https://minecraft.wiki/w/Composter#Composting): <mark style="color:yellow;">${COMPOSTING_COMPONENT.composting_chance}%</mark><a href="#composting-chance" id="composting-chance"></a>\n`;
+  }
+  return file;
+}
 
 function MakeDurability(file: string, item: IndexItem) {
   if (!item.components.item_file_path) return file;
@@ -21,15 +34,6 @@ function MakeDurability(file: string, item: IndexItem) {
   const REPAIRABLE_COMPONENT =
     ITEM_FILE["minecraft:item"].components["minecraft:repairable"];
 
-  /*
-  ### <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Repairing: <a href="#enchanting" id="enchanting"></a>
-
-* Durability: <mark style="color:yellow;">251</mark>
-
-* Repairs with:
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> [Repair Core](items/cores/repair-core.md) <mark style="color:yellow;">(100%)</mark>
-  
-  */
   if (DURABILITY_COMPONENT) {
     file = `${file}\n## <img src="https://minecraft.wiki/images/thumb/Anvil_(N)_JE3.png/150px-Anvil_(N)_JE3.png?d438e" alt="Anvil." data-size="line"> Durability: <mark style="color:yellow;">${DURABILITY_COMPONENT.max_durability}</mark> <a href="#durability" id="durability"></a>\n`;
 

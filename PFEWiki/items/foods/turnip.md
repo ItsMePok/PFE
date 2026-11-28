@@ -18,6 +18,8 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/waypointRed.png?raw=true" alt="" data-size="line"> Map Color: <mark style="color:yellow;">#09a304</mark> <mark style="color:$info;">(hex)</mark>
 
+## <img src="https://minecraft.wiki/images/thumb/Composter_(level_8)_BE2.png/150px-Composter_(level_8)_BE2.png?7ecec" alt="Composter" data-size="line"> [Composting Chance](https://minecraft.wiki/w/Composter#Composting): <mark style="color:yellow;">65%</mark><a href="#composting-chance" id="composting-chance"></a>
+
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">ERROR</mark>
 
 * &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
