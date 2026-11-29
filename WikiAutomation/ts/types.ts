@@ -99,6 +99,13 @@ type BPBlockJSON = {
       };
       "minecraft:loot"?: string;
       "poke_pfe:fortune": {};
+      "minecraft:precipitation_interactions"?: {
+        precipitation_behavior:
+          | "snowlogging"
+          | "none"
+          | "obstruct_rain_accumulate_snow"
+          | "obstruct_rain";
+      };
     };
   };
 };

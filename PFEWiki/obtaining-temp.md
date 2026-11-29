@@ -46,15 +46,15 @@ hidden: true
 
 //## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Waterlog.png?raw=true" alt="" data-size="line"> Can Waterlog: <mark style="color:yellow;">Yes</mark> <a href="#waterlog" id="waterlog"></a>
 
-## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Snowlog.png?raw=true" alt="" data-size="line"> Can Snowlog: <mark style="color:yellow;">Yes</mark>
+//## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Snowlog.png?raw=true" alt="" data-size="line"> Can Snowlog: <mark style="color:yellow;">Yes</mark>
 
 ## <img src="https://minecraft.wiki/images/Shaper_Armor_Trim_Smithing_Template_JE1_BE1.png?0941a" alt="" data-size="line"> Trimmable: <mark style="color:yellow;">**Yes**</mark> <a href="#trimmable" id="trimmable"></a>
 
-## <img src="https://minecraft.wiki/images/thumb/Composter_(level_8)_BE2.png/150px-Composter_(level_8)_BE2.png?7ecec" alt="Composter" data-size="line"> [Composting Chance](https://minecraft.wiki/w/Composter#Composting): <a href="#composting-chance" id="composting-chance"></a>
+//## <img src="https://minecraft.wiki/images/thumb/Composter_(level_8)_BE2.png/150px-Composter_(level_8)_BE2.png?7ecec" alt="Composter" data-size="line"> [Composting Chance](https://minecraft.wiki/w/Composter#Composting): <a href="#composting-chance" id="composting-chance"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/effect_particles.png?raw=true" alt="" data-size="line"> Effects Granted: <a href="#effects-granted" id="effects-granted"></a>
 
-## <img src="https://minecraft.wiki/images/Diamond_Chestplate_(item)_JE2_BE2.png?d2f93" alt="" data-size="line"> Armor: <a href="#armor" id="armor"></a>
+//## <img src="https://minecraft.wiki/images/Diamond_Chestplate_(item)_JE2_BE2.png?d2f93" alt="" data-size="line"> Armor: <a href="#armor" id="armor"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Smelt.png?raw=true" alt="" data-size="line"> Smelting: <a href="#smelting" id="smelting"></a>
 

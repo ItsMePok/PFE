@@ -18,6 +18,7 @@ import {
   MakeDestroySpeed,
   MakeMapColor,
   MakeNoteSound,
+  MakeSnowLogging,
   MakeWaterLogging,
 } from "./pageMaking/blockComponents.ts";
 import { MakeObtainingSection } from "./pageMaking/obtainingFunctions.ts";
@@ -85,6 +86,9 @@ for (let data of index.index) {
 
   //Make Waterlog:
   file = MakeWaterLogging(file, item);
+
+  //Make Snowlog:
+  file = MakeSnowLogging(file, item);
 
   //Make Note Sound:
   file = MakeNoteSound(file, item);

@@ -1,8 +1,29 @@
-export { MakeDestroySpeed, MakeNoteSound, MakeMapColor, MakeWaterLogging };
+export {
+  MakeDestroySpeed,
+  MakeNoteSound,
+  MakeMapColor,
+  MakeWaterLogging,
+  MakeSnowLogging,
+};
 import index from "../../index.json" with { type: "json" };
 import { GetBlockFile } from "../common.ts";
 import { NOTE_SOUND } from "../consts.ts";
 import { type IndexItem } from "../types.ts";
+
+function MakeSnowLogging(file: string, item: IndexItem) {
+  //## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Snowlog.png?raw=true" alt="" data-size="line"> Can Snowlog: <mark style="color:yellow;">Yes</mark>
+  if (!item.components.block_file_path) return file;
+  const BLOCK_FILE = GetBlockFile(item);
+  const SNOWLOG_COMPONENT =
+    BLOCK_FILE["minecraft:block"].components[
+      "minecraft:precipitation_interactions"
+    ];
+
+  if (SNOWLOG_COMPONENT?.precipitation_behavior == "snowlogging") {
+    file = `${file}\n## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Snowlog.png?raw=true" alt="" data-size="line"> Can Snowlog: <mark style="color:yellow;">Yes</mark>\n`;
+  }
+  return file;
+}
 
 function MakeWaterLogging(file: string, item: IndexItem) {
   //## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Waterlog.png?raw=true" alt="" data-size="line"> Can Waterlog: <mark style="color:yellow;">Yes</mark> <a href="#waterlog" id="waterlog"></a>
