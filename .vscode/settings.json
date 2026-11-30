@@ -1,35 +1,36 @@
 {
-  "git.ignoreLimitWarning": true,
-  "editor.formatOnSave": true,
-  "[markdown]": { "prettier.enable": false },
-  "search.exclude": {
-    "**/.git": true,
-    "**/node_modules": true,
-    "**/dist": true,
-    "**/lib": true
-  },
-  "files.exclude": {
-    "**/.git": true,
-    "**/.DS_Store": true,
-    "**/node_modules": true
-  },
-  "editor.tabSize": 2,
-  "git.autorefresh": false,
-  "cSpell.words": [
-    "chestplate",
-    "creedite",
-    "Deepslate",
-    "endtab",
-    "endtabs",
-    "knightling",
-    "Minecart",
-    "Netherite",
-    "Pufferfish",
-    "purpur",
-    "shroomlight",
-    "Shulker",
-    "smithing",
-    "sporefish",
-    "sporeshroom"
-  ]
+	"git.ignoreLimitWarning": true,
+	"editor.formatOnSave": true,
+	"[markdown]": { "prettier.enable": false },
+	"search.exclude": {
+		"**/.git": true,
+		"**/node_modules": true,
+		"**/dist": true,
+		"**/lib": true
+	},
+	"files.eol": "\r\n",
+	"files.exclude": {
+		"**/.git": true,
+		"**/.DS_Store": true,
+		"**/node_modules": true
+	},
+	"editor.tabSize": 2,
+	"git.autorefresh": false,
+	"cSpell.words": [
+		"chestplate",
+		"creedite",
+		"Deepslate",
+		"endtab",
+		"endtabs",
+		"knightling",
+		"Minecart",
+		"Netherite",
+		"Pufferfish",
+		"purpur",
+		"shroomlight",
+		"Shulker",
+		"smithing",
+		"sporefish",
+		"sporeshroom"
+	]
 }

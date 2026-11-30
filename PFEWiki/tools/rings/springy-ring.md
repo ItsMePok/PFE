@@ -19,7 +19,7 @@ description: Last updated to match v1.3.06
   * Max <mark style="color:yellow;">100%</mark>
 
 * Repairs with:
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(2500)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(2500)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
@@ -32,17 +32,17 @@ description: Last updated to match v1.3.06
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="items\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\golden-gem-holder.md">Golden Gem Holder</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_gem.png?raw=true" alt="" data-size="line"> <a href="items\gems\springy-gem.md">Springy Gem</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\springy-gem.md">Springy Gem</a>
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> <a href="undefined">Springy Ring</a>
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> <a href="springy-ring.md">Springy Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_gem.png?raw=true" alt="" data-size="line"> <a href="items\gems\springy-gem.md">Springy Gem</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\springy-gem.md">Springy Gem</a>
 
 {% endtab %}
 

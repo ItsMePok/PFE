@@ -22,8 +22,8 @@ description: Last updated to match v1.3.06
 
 * Repairs with:
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(350)</mark>
-  * <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="Iron Ingot." data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a> <mark style="color:yellow;">(88)</mark>
-  * <img src="https://minecraft.wiki/images/Iron_Nugget_JE1_BE1.png?fa1c7" alt="Iron Nugget." data-size="line"> <a href="https://minecraft.wiki/w/Iron_Nugget">Iron Nugget</a> <mark style="color:yellow;">(10)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (iron_ingot)." data-size="line"> <a href="">ERROR (iron_ingot)</a> <mark style="color:yellow;">(88)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (iron_nugget)." data-size="line"> <a href="">ERROR (iron_nugget)</a> <mark style="color:yellow;">(10)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 

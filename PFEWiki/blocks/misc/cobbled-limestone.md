@@ -51,7 +51,7 @@ Recipe can be unlocked with:
 {% tab title="Block Drop" %}
 <figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt=""><figcaption><p>Obtained by Breaking a Block</p></figcaption></figure>
 
-<table><thead><tr><th>Block</th><th>Drop Amount</th><th data-type="checkbox">Fortune Works?</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="" data-size="line"> <a href="limestone.md">Limestone</a></td><td>1</td><td>false</td></tr></tbody></table>
+<table><thead><tr><th>Block</th><th>Drop Amount</th><th>Chance</th><th data-type="checkbox">Fortune Works?</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="" data-size="line"> <a href="limestone.md">Limestone</a></td><td>1</td><td>0%</td><td>false</td></tr></tbody></table>
 
 {% endtab %}
 

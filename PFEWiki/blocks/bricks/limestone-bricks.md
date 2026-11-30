@@ -64,12 +64,12 @@ Recipe can be unlocked with:
 
 |||
 | :-: | :-: |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickSlab.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickSlab.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ERROR(poke_pfe:limestone_brick_slab).png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ERROR(poke_pfe:limestone_brick_slab).png?raw=true) |
 
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\brick-slabs\limestone-brick-slab.md">Limestone Brick Slab</a>
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ERROR(poke_pfe:limestone_brick_slab).png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:limestone_brick_slab)</a>
 
 Outputs:
 
@@ -77,7 +77,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\brick-slabs\limestone-brick-slab.md">Limestone Brick Slab</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ERROR(poke_pfe:limestone_brick_slab).png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:limestone_brick_slab)</a>
 
 {% endtab %}
 

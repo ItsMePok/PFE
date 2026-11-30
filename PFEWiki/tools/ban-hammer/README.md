@@ -32,7 +32,7 @@ Items:
 
 *  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_head.png?raw=true" alt="" data-size="line"> <a href="">Banished Hammer Head</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\banished-stick.md">Banished Stick</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:banished_stick)</a>
 
 *  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_grip.png?raw=true" alt="" data-size="line"> <a href="">Banished Hammer Grip</a>
 
@@ -44,7 +44,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_grip.png?raw=true" alt="" data-size="line"> <a href="">Banished Hammer Grip</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> <a href="..\..\items\sticks\banished-stick.md">Banished Stick</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_stick.png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:banished_stick)</a>
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_head.png?raw=true" alt="" data-size="line"> <a href="">Banished Hammer Head</a>
 
