@@ -17,38 +17,30 @@ description: Last updated to match v1.3.06
 * Damage Chance:
   * Min: <mark style="color:yellow;">50%</mark>
   * Max <mark style="color:yellow;">100%</mark>
-
 * Repairs with:
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(2000)</mark>
-  * <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="Honeycomb." data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb">Honeycomb</a> <mark style="color:yellow;">(500)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> [Repair Core](../../items/cores/repair-core.md) <mark style="color:yellow;">(2000)</mark>
+  * <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="Honeycomb." data-size="line"> [Honeycomb](https://minecraft.wiki/w/Honeycomb) <mark style="color:yellow;">(500)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
-
 {% tab title="Crafting" %}
-
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
-
 
 Items:
 
-*  <img src="undefined" alt="" data-size="line"> <a href="..\crossbow\honey-crossbow.md">Honey Crossbow</a>
-
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\upgrade-core.md">Upgrade Core</a>
+* &#x20;[Honey Crossbow](../crossbow/honey-crossbow.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade_core.png?raw=true" alt="" data-size="line"> [Upgrade Core](../../items/cores/upgrade-core.md)
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/honey_boltbow.png?raw=true" alt="" data-size="line"> <a href="honey-boltbow.md">Honey Boltbow</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/honey_boltbow.png?raw=true" alt="" data-size="line"> [Honey Boltbow](honey-boltbow.md)
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> <a href="..\crossbow\honey-crossbow.md">Honey Crossbow</a>
-
-* <img src="https://minecraft.wiki/images/Arrow_%28item%29_JE1_BE1.png?93ac1" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Arrow">Arrow</a>
-
+* &#x20;[Honey Crossbow](../crossbow/honey-crossbow.md)
+* <img src="https://minecraft.wiki/images/Arrow_(item)_JE1_BE1.png?93ac1" alt="" data-size="line"> [Arrow](https://minecraft.wiki/w/Arrow)
 {% endtab %}
-
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

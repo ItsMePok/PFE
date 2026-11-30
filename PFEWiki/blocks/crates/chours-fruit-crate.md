@@ -4,8 +4,6 @@ description: Last updated to match v1.3.06
 
 # Chorus Fruit Crate
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
-
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:chorus\_fruit\_crate**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -20,36 +18,29 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">ERROR</mark>
 
-* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
+* Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
 * Time to break by hand: <mark style="color:yellow;">1 second</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
-
 {% tab title="Crafting" %}
-
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
-
 
 Items:
 
-* 8x <img src="https://minecraft.wiki/images/Chorus_Fruit_JE2_BE2.png?c8e41" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Chorus_Fruit">Chorus Fruit</a>
-
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
+* 8x <img src="https://minecraft.wiki/images/Chorus_Fruit_JE2_BE2.png?c8e41" alt="" data-size="line"> [Chorus Fruit](https://minecraft.wiki/w/Chorus_Fruit)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> <a href="chours-fruit-crate.md">Chorus Fruit Crate</a>
+* &#x20;[Chorus Fruit Crate](chours-fruit-crate.md)
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Chorus_Fruit_JE2_BE2.png?c8e41" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Chorus_Fruit">Chorus Fruit</a>
-
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> <a href="empty-crate.md">Empty Crate</a>
-
+* <img src="https://minecraft.wiki/images/Chorus_Fruit_JE2_BE2.png?c8e41" alt="" data-size="line"> [Chorus Fruit](https://minecraft.wiki/w/Chorus_Fruit)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/EmptyCrate.png?raw=true" alt="" data-size="line"> [Empty Crate](empty-crate.md)
 {% endtab %}
-
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

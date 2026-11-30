@@ -18,21 +18,17 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">Pickaxe</mark>
 
-* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
+* Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
 * Time to break by hand: <mark style="color:yellow;">7.5 seconds</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
-
 {% tab title="Smelting" %}
-
 <div><figure><img src="https://minecraft.wiki/images/Lit_Furnace_(S).gif?40e71" alt="Furnace."><figcaption><p>Smelted in a <a href="https://minecraft.wiki/w/Furnace">Furnace</a></p></figcaption></figure> <figure><img src="https://minecraft.wiki/images/thumb/Lit_Blast_Furnace_JE1.gif/150px-Lit_Blast_Furnace_JE1.gif?dc6a7" alt="Blast Furnace."><figcaption><p>Smelted in a <a href="https://minecraft.wiki/w/Blast_Furnace">Blast Furnace</a></p></figcaption></figure></div>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="undefined" alt="Cobalt Bricks." data-size="line"> <a href="cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="Cracked Cobalt Bricks." data-size="line"> Cracked Cobalt Bricks</td><td>1</td></tr></tbody></table>
-
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td> <a href="cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="Cracked Cobalt Bricks." data-size="line"> Cracked Cobalt Bricks</td><td>1</td></tr></tbody></table>
 {% endtab %}
-
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

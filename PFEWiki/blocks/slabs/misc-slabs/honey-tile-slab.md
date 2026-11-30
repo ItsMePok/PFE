@@ -4,8 +4,6 @@ description: Last updated to match v1.3.06
 
 # Honey Tiles Slab
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
-
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:honey\_tiles\_slab**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -18,57 +16,50 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">ERROR</mark>
 
-* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
+* Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
 * Time to break by hand: <mark style="color:yellow;">1.3 seconds</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
-
 {% tab title="Crafting" %}
-
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
 
-||||
-| :-: | :-: | :-: |
+|                                                                                           |                                                                                           |                                                                                           |
+| :---------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true) |
-
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\honey-tiles.md">Honey Tiles</a>
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> [Honey Tiles](../../misc/honey-tiles.md)
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> <a href="honey-tile-slab.md">Honey Tiles Slab</a>
+* &#x20;[Honey Tiles Slab](honey-tile-slab.md)
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\honey-tiles.md">Honey Tiles</a>
-
-* <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb">Honeycomb</a>
-
-* <img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb_Block">Honeycomb Block</a>
-
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> [Honey Tiles](../../misc/honey-tiles.md)
+* <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="" data-size="line"> [Honeycomb](https://minecraft.wiki/w/Honeycomb)
+* <img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> [Honeycomb Block](https://minecraft.wiki/w/Honeycomb_Block)
 {% endtab %}
 
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\honey-bricks.md">Honey Bricks</a></td><td><img src="undefined" alt="" data-size="line"> Honey Tiles Slab</td><td>2</td></tr></tbody></table>
-
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBricks.png?raw=true" alt="" data-size="line"> <a href="../../bricks/honey-bricks.md">Honey Bricks</a></td><td> Honey Tiles Slab</td><td>2</td></tr></tbody></table>
 {% endtab %}
+
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb_Block">Honeycomb Block</a></td><td><img src="undefined" alt="" data-size="line"> Honey Tiles Slab</td><td>2</td></tr></tbody></table>
-
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://minecraft.wiki/images/Honeycomb_Block_JE1_BE1.png?ff510" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb_Block">Honeycomb Block</a></td><td> Honey Tiles Slab</td><td>2</td></tr></tbody></table>
 {% endtab %}
+
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="..\..\misc\honey-tiles.md">Honey Tiles</a></td><td><img src="undefined" alt="" data-size="line"> Honey Tiles Slab</td><td>2</td></tr></tbody></table>
-
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="" data-size="line"> <a href="../../misc/honey-tiles.md">Honey Tiles</a></td><td> Honey Tiles Slab</td><td>2</td></tr></tbody></table>
 {% endtab %}
 {% endtabs %}
 

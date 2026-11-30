@@ -18,51 +18,44 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">Pickaxe</mark>
 
-* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
+* Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
 * Time to break by hand: <mark style="color:yellow;">7.5 seconds</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
-
 {% tab title="Crafting" %}
-
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
 
-||||
+|     |     |     |
 | :-: | :-: | :-: |
-| ![](undefined) | ![](undefined) | ![](undefined) |
-
+|     |     |     |
 
 Items:
 
-* 3x <img src="undefined" alt="" data-size="line"> <a href="..\..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
+* 3x  [Cobalt Bricks](../../bricks/cobalt-bricks.md)
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="" data-size="line"> <a href="cobalt-brick-slab.md">Cobalt Bricks Slab</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="" data-size="line"> [Cobalt Bricks Slab](cobalt-brick-slab.md)
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\cobalt-block.md">Block of Cobalt</a>
-
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
-
-* <img src="undefined" alt="" data-size="line"> <a href="..\..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
-
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Cobalt](../../ore-blocks/cobalt-block.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](../../../items/ingots/cobalt-ingot.md)
+* &#x20;[Cobalt Bricks](../../bricks/cobalt-bricks.md)
 {% endtab %}
 
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\cobalt-block.md">Block of Cobalt</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="" data-size="line"> Cobalt Bricks Slab</td><td>8</td></tr></tbody></table>
-
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="../../ore-blocks/cobalt-block.md">Block of Cobalt</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="" data-size="line"> Cobalt Bricks Slab</td><td>8</td></tr></tbody></table>
 {% endtab %}
+
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="undefined" alt="" data-size="line"> <a href="..\..\bricks\cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="" data-size="line"> Cobalt Bricks Slab</td><td>2</td></tr></tbody></table>
-
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td> <a href="../../bricks/cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="" data-size="line"> Cobalt Bricks Slab</td><td>2</td></tr></tbody></table>
 {% endtab %}
 {% endtabs %}
 

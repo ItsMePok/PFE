@@ -17,35 +17,28 @@ description: Last updated to match v1.3.06
 * Damage Chance:
   * Min: <mark style="color:yellow;">60%</mark>
   * Max <mark style="color:yellow;">100%</mark>
-
 * Repairs with:
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(3500)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> [Repair Core](../../items/cores/repair-core.md) <mark style="color:yellow;">(3500)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
-
 {% tab title="Crafting" %}
-
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
-
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
-
-*  <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gems\gravity-gem.md">Gravity Gem</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> [Diamond Gem Holder](../../items/gem-holders/diamond-gem-holder.md)
+* &#x20;[Gravity Gem](../../items/gems/gravity-gem.md)
 
 Outputs:
 
-* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gravity_ring.png?raw=true" alt="" data-size="line"> <a href="gravity-ring.md">Gravity Ring</a>
+* 1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gravity_ring.png?raw=true" alt="" data-size="line"> [Gravity Ring](gravity-ring.md)
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gems\gravity-gem.md">Gravity Gem</a>
-
+* &#x20;[Gravity Gem](../../items/gems/gravity-gem.md)
 {% endtab %}
-
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

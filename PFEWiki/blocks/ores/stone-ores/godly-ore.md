@@ -4,8 +4,6 @@ description: Last updated to match v1.3.06
 
 # Godly Ore
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
-
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:godly\_ore**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -18,7 +16,7 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">Pickaxe</mark>
 
-* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">2.25 seconds</mark>
+* Time to break with preferred tool (baseline): <mark style="color:yellow;">2.25 seconds</mark>
 * Time to break by hand: <mark style="color:yellow;">15 seconds</mark>
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

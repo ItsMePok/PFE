@@ -1,0 +1,2 @@
+# Mushroom Buddy Sticker
+

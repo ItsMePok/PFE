@@ -4,8 +4,6 @@ description: Last updated to match v1.3.06
 
 # Calendar
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
-
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:calendar**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -15,30 +13,23 @@ description: Last updated to match v1.3.06
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
-
 {% tab title="Crafting" %}
-
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
-
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
-
-*  <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](../items/ingots/cobalt-ingot.md)
+* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> [Paper](https://minecraft.wiki/w/Paper)
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> <a href="calendar.md">Calendar</a>
+* &#x20;[Calendar](calendar.md)
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
-
-* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a>
-
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](../items/ingots/cobalt-ingot.md)
+* <img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="" data-size="line"> [Paper](https://minecraft.wiki/w/Paper)
 {% endtab %}
-
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

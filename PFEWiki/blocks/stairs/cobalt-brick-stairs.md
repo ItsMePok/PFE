@@ -20,48 +20,44 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">ERROR</mark>
 
-* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
+* Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
 * Time to break by hand: <mark style="color:yellow;">7.5 seconds</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
-
 {% tab title="Crafting" %}
-
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
 
-||||
-| :-: | :-: | :-: |
-| ![](undefined) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) |
-| ![](undefined) | ![](undefined) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) |
-| ![](undefined) | ![](undefined) | ![](undefined) |
+|     |                                                                                   |                                                                                   |
+| :-: | :-------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: |
+|     | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) |
+|     |                                                                                   | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) |
+|     |                                                                                   |                                                                                   |
 
 Items:
 
-* 6x <img src="undefined" alt="" data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
+* 6x  [Cobalt Bricks](../bricks/cobalt-bricks.md)
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="" data-size="line"> <a href="cobalt-brick-stairs.md">Cobalt Brick Stairs</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="" data-size="line"> [Cobalt Brick Stairs](cobalt-brick-stairs.md)
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
-
+* &#x20;[Cobalt Bricks](../bricks/cobalt-bricks.md)
 {% endtab %}
 
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\ore-blocks\cobalt-block.md">Block of Cobalt</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="" data-size="line"> Cobalt Brick Stairs</td><td>4</td></tr></tbody></table>
-
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="../ore-blocks/cobalt-block.md">Block of Cobalt</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="" data-size="line"> Cobalt Brick Stairs</td><td>4</td></tr></tbody></table>
 {% endtab %}
+
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="undefined" alt="" data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="" data-size="line"> Cobalt Brick Stairs</td><td>1</td></tr></tbody></table>
-
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td> <a href="../bricks/cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="" data-size="line"> Cobalt Brick Stairs</td><td>1</td></tr></tbody></table>
 {% endtab %}
 {% endtabs %}
 
