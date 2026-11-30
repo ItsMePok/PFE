@@ -4,6 +4,8 @@ description: Last updated to match v1.3.06
 
 # Netherite Battleaxe
 
+<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:netherite\_battleaxe**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -17,32 +19,40 @@ description: Last updated to match v1.3.06
 * Damage Chance:
   * Min: <mark style="color:yellow;">60%</mark>
   * Max <mark style="color:yellow;">100%</mark>
+
 * Repairs with:
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> [Repair Core](../../items/cores/repair-core.md) <mark style="color:yellow;">(7000)</mark>
-  * <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="Netherite Ingot." data-size="line"> [Netherite Ingot](https://minecraft.wiki/w/Netherite_Ingot) <mark style="color:yellow;">(7000)</mark>
-  * <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="Block of Netherite." data-size="line"> [Block of Netherite](https://minecraft.wiki/w/Block_of_Netherite) <mark style="color:yellow;">(7000)</mark>
-  * <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="Netherite Scrap." data-size="line"> [Netherite Scrap](https://minecraft.wiki/w/Netherite_Scrap) <mark style="color:yellow;">(1750)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(7000)</mark>
+  * <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="Netherite Ingot." data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a> <mark style="color:yellow;">(7000)</mark>
+  * <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="Block of Netherite." data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Netherite">Block of Netherite</a> <mark style="color:yellow;">(7000)</mark>
+  * <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="Netherite Scrap." data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Scrap">Netherite Scrap</a> <mark style="color:yellow;">(1750)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
+
 {% tab title="Crafting" %}
+
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
 
 Items:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_battleaxe.png?raw=true" alt="" data-size="line"> [Diamond Battleaxe](diamond-battlaxe.md)
-* <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> [Netherite Ingot](https://minecraft.wiki/w/Netherite_Ingot)
-* <img src="https://minecraft.wiki/images/Netherite_Upgrade_Smithing_Template_JE1_BE1.png?055f6" alt="" data-size="line"> [Netherite Upgrade](https://minecraft.wiki/w/Netherite_Upgrade)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_battleaxe.png?raw=true" alt="" data-size="line"> <a href="diamond-battlaxe.md">Diamond Battleaxe</a>
+
+*  <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a>
+
+*  <img src="https://minecraft.wiki/images/Netherite_Upgrade_Smithing_Template_JE1_BE1.png?055f6" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Upgrade">Netherite Upgrade</a>
 
 Outputs:
 
-* &#x20;[Netherite Battleaxe](netherite-battlaxe.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="netherite-battlaxe.md">Netherite Battleaxe</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> [Netherite Ingot](https://minecraft.wiki/w/Netherite_Ingot)
+* <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a>
+
 {% endtab %}
+
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

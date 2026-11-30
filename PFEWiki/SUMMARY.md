@@ -957,7 +957,7 @@
     * [Brick Slabs](blocks/slabs/brick-slabs/README.md)
       * [Hellish Bricks Slab](blocks/slabs/brick-slabs/hellish-brick-slab.md)
       * [Molten Bricks Slab](blocks/slabs/brick-slabs/molten-brick-slab.md)
-      * [Honey Bricks Slab](blocks/slabs/brick-slabs/honey-brick-slab.md)
+      * [Honey Brick Slab](blocks/slabs/brick-slabs/honey-brick-slab.md)
       * [Radium Bricks Slab](blocks/slabs/brick-slabs/radium-brick-slab.md)
       * [Shade Bricks Slab](blocks/slabs/brick-slabs/shade-brick-slab.md)
       * [Cobalt Bricks Slab](blocks/slabs/brick-slabs/cobalt-brick-slab.md)

@@ -67,7 +67,7 @@ Recipe can be unlocked with:
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt="" data-size="line"> <a href="">Honey Brick Slab</a>
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\brick-slabs\honey-brick-slab.md">Honey Brick Slab</a>
 
 Outputs:
 
@@ -75,7 +75,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt="" data-size="line"> <a href="">Honey Brick Slab</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\brick-slabs\honey-brick-slab.md">Honey Brick Slab</a>
 
 {% endtab %}
 

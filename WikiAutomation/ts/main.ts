@@ -52,7 +52,6 @@ COMPONENTS
 for (let data of index.index) {
 	const item = data as unknown as IndexItem;
 	if (!item.wiki_page) {
-		console.warn(item.identifier);
 		continue;
 	}
 	//if (item.run == false) continue;

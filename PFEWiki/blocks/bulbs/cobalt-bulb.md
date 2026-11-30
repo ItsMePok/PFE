@@ -4,6 +4,8 @@ description: Last updated to match v1.3.06
 
 # Cobalt Bulb
 
+<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:cobalt\_bulb**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -16,35 +18,41 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">Pickaxe</mark>
 
-* Time to break with preferred tool (baseline): <mark style="color:yellow;">0.75 seconds</mark>
+* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">0.75 seconds</mark>
 * Time to break by hand: <mark style="color:yellow;">5 seconds</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
+
 {% tab title="Crafting" %}
+
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
 
-|                                                                                          |                                                                                          |                                                                                          |
-| :--------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------: |
+||||
+| :-: | :-: | :-: |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) |                 ![](https://minecraft.wiki/images/Glowstone_BE.png?28fa3)                | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) | ![](https://minecraft.wiki/images/Glowstone_BE.png?28fa3) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true) |
 
 Items:
 
-* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="" data-size="line"> [Cut Cobalt](../cut-blocks/cut-cobalt.md)
-* <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> [Glowstone](https://minecraft.wiki/w/Glowstone)
+* 8x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-cobalt.md">Cut Cobalt</a>
+
+*  <img src="https://minecraft.wiki/images/Glowstone_BE.png?28fa3" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Glowstone">Glowstone</a>
 
 Outputs:
 
-* &#x20;[Cobalt Bulb](cobalt-bulb.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="cobalt-bulb.md">Cobalt Bulb</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](../../items/ingots/cobalt-ingot.md)
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="" data-size="line"> [Cut Cobalt](../cut-blocks/cut-cobalt.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="" data-size="line"> <a href="..\cut-blocks\cut-cobalt.md">Cut Cobalt</a>
+
 {% endtab %}
+
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

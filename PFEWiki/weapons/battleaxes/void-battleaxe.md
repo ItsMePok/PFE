@@ -4,6 +4,8 @@ description: Last updated to match v1.3.06
 
 # Void Battleaxe
 
+<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:void\_battleaxe**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -17,10 +19,11 @@ description: Last updated to match v1.3.06
 * Damage Chance:
   * Min: <mark style="color:yellow;">60%</mark>
   * Max <mark style="color:yellow;">100%</mark>
+
 * Repairs with:
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> [Repair Core](../../items/cores/repair-core.md) <mark style="color:yellow;">(2750)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="Block of Void." data-size="line"> [Block of Void](../../blocks/ore-blocks/void-block.md) <mark style="color:yellow;">(2750)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="Void Ingot." data-size="line"> [Void Ingot](../../items/ingots/void-ingot.md) <mark style="color:yellow;">(688)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="Void Nugget." data-size="line"> [Void Nugget](../../items/nuggets/void-nugget.md) <mark style="color:yellow;">(77)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(2750)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="Block of Void." data-size="line"> <a href="..\..\blocks\ore-blocks\void-block.md">Block of Void</a> <mark style="color:yellow;">(2750)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="Void Ingot." data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a> <mark style="color:yellow;">(688)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="Void Nugget." data-size="line"> <a href="..\..\items\nuggets\void-nugget.md">Void Nugget</a> <mark style="color:yellow;">(77)</mark>
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -17,29 +17,37 @@ description: Last updated to match v1.3.06
 * Damage Chance:
   * Min: <mark style="color:yellow;">60%</mark>
   * Max <mark style="color:yellow;">100%</mark>
+
 * Repairs with:
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> [Repair Core](../../items/cores/repair-core.md) <mark style="color:yellow;">(1500)</mark>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(1500)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
+
 {% tab title="Crafting" %}
+
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
+
 
 Items:
 
-* &#x20;[Ender Holder](../../items/gem-holders/ender-holder.md)
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> [Warp Gem](../../items/gems/warp-gem.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gem-holders\ender-holder.md">Ender Holder</a>
+
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\warp-gem.md">Warp Gem</a>
 
 Outputs:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_ring.png?raw=true" alt="" data-size="line"> [Warp Ring](warp-ring.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_ring.png?raw=true" alt="" data-size="line"> <a href="warp-ring.md">Warp Ring</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> [Warp Gem](../../items/gems/warp-gem.md)
-* &#x20;[Ender Holder](../../items/gem-holders/ender-holder.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/warp_gem.png?raw=true" alt="" data-size="line"> <a href="..\..\items\gems\warp-gem.md">Warp Gem</a>
+
+* <img src="undefined" alt="" data-size="line"> <a href="..\..\items\gem-holders\ender-holder.md">Ender Holder</a>
+
 {% endtab %}
+
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

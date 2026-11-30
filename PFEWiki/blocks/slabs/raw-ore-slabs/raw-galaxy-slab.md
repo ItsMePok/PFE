@@ -4,6 +4,8 @@ description: Last updated to match v1.3.06
 
 # Raw Galaxy Slab
 
+<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:raw\_galaxy\_slab**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -16,34 +18,42 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">Pickaxe</mark>
 
-* Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
+* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
 * Time to break by hand: <mark style="color:yellow;">7.5 seconds</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
+
 {% tab title="Crafting" %}
+
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
 
-|                                                                                               |                                                                                               |                                                                                               |
-| :-------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------: |
+||||
+| :-: | :-: | :-: |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true) |
+
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](../../raw-ore-blocks/block-of-raw-galaxy.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-galaxy.md">Block of Raw Galaxy</a>
 
 Outputs:
 
-* &#x20;[Raw Galaxy Slab](raw-galaxy-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="raw-galaxy-slab.md">Raw Galaxy Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Galaxy](../../ore-blocks/galaxy-block.md)
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> [Galaxy Ingot](../../../items/ingots/galaxy-ingot.md)
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> [Block of Raw Galaxy](../../raw-ore-blocks/block-of-raw-galaxy.md)
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> [Raw Galaxy](../../../items/raw-ore/raw-galaxy.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\galaxy-block.md">Block of Galaxy</a>
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\galaxy-ingot.md">Galaxy Ingot</a>
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\raw-ore-blocks\block-of-raw-galaxy.md">Block of Raw Galaxy</a>
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_galaxy.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\raw-ore\raw-galaxy.md">Raw Galaxy</a>
+
 {% endtab %}
+
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

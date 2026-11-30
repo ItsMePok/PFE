@@ -20,16 +20,18 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">Pickaxe</mark>
 
-* Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
+* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
 * Time to break by hand: <mark style="color:yellow;">7.5 seconds</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
+
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td> <a href="../bricks/cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickWall.png?raw=true" alt="" data-size="line"> Cobalt Brick Wall</td><td>1</td></tr></tbody></table>
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="undefined" alt="" data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickWall.png?raw=true" alt="" data-size="line"> Cobalt Brick Wall</td><td>1</td></tr></tbody></table>
+
 {% endtab %}
 {% endtabs %}
 

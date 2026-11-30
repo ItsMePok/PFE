@@ -1,6 +1,5 @@
 ---
 description: Last updated to match v1.3.06
-metaLinks: {}
 ---
 
 # Onyx Stick
@@ -16,29 +15,35 @@ metaLinks: {}
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
+
 {% tab title="Crafting" %}
+
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
 
-|                                                                                       |
-| :-----------------------------------------------------------------------------------: |
+||
+| :-: |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true) |
-|          ![](https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7)         |
+| ![](https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7) |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true) |
 
 Items:
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](../ingots/onyx-ingot.md)
-* <img src="https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7" alt="" data-size="line"> [Crying Obsidian](https://minecraft.wiki/w/Crying_Obsidian)
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\onyx-ingot.md">Onyx Ingot</a>
+
+*  <img src="https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Crying_Obsidian">Crying Obsidian</a>
 
 Outputs:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> [Onyx Stick](onyx-shaft.md)
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_stick.png?raw=true" alt="" data-size="line"> <a href="onyx-shaft.md">Onyx Stick</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> [Onyx Ingot](../ingots/onyx-ingot.md)
-* <img src="https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7" alt="" data-size="line"> [Crying Obsidian](https://minecraft.wiki/w/Crying_Obsidian)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="..\ingots\onyx-ingot.md">Onyx Ingot</a>
+
+* <img src="https://minecraft.wiki/images/Crying_Obsidian_JE1_BE1.png?9ebf7" alt="" data-size="line"> <a href="https://minecraft.wiki/w/Crying_Obsidian">Crying Obsidian</a>
+
 {% endtab %}
+
 {% endtabs %}
 
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -86,11 +86,13 @@ function GetImageLink(identifier?: string) {
 	if (!identifier || identifier === "EMPTY") return TEXTURE_INDEX["EMPTY"];
 	let path = "";
 	const PREFIX = identifier?.split(":").at(0);
-	if (!(
-		identifier?.includes(NAMESPACE) ||
-		identifier?.includes("minecraft") ||
-		identifier == "EMPTY"
-	)) {
+	if (
+		!(
+			identifier?.includes(NAMESPACE) ||
+			identifier?.includes("minecraft") ||
+			identifier == "EMPTY"
+		)
+	) {
 		console.error(`NO PREFIX FOR: ${identifier}`);
 	}
 	if (PREFIX == "minecraft") {
@@ -112,6 +114,9 @@ function GetImageLink(identifier?: string) {
 		}
 		if (path.includes("%BR:")) {
 			path = `https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/${path.replace("%BR:", "")}.png?raw=true`;
+		}
+		if (path.includes("%WM:")) {
+			path = `https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/${path.replace("%WM:", "")}.png?raw=true`;
 		}
 	}
 

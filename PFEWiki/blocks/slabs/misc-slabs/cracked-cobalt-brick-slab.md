@@ -4,6 +4,8 @@ description: Last updated to match v1.3.06
 
 # Cracked Cobalt Bricks Slab
 
+<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:cracked\_cobalt\_bricks\_slab**</mark> <a href="#identifier" id="identifier"></a>
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Rarity.png?raw=true" alt="Rarity." data-size="line"> Rarity: <mark style="color:yellow;">Common</mark> <a href="#rarity" id="rarity"></a>
@@ -16,38 +18,45 @@ description: Last updated to match v1.3.06
 
 ## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/BlockBreak.png?raw=true" alt="" data-size="line"> Preferred Tool: <mark style="color:yellow;">Pickaxe</mark>
 
-* Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
+* &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
 * Time to break by hand: <mark style="color:yellow;">7.5 seconds</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}
+
 {% tab title="Crafting" %}
+
 <figure><img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt=""><figcaption><p>Crafted in the<br><a href="https://minecraft.wiki/w/Crafting_Table">Crafting Table</a></p></figcaption></figure>
 
-|                                                                                                    |                                                                                                    |                                                                                                    |
-| :------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------: |
+||||
+| :-: | :-: | :-: |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true) |
+
 
 Items:
 
-* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="" data-size="line"> [Cracked Cobalt Bricks](../../bricks/cracked-cobalt-bricks.md)
+* 3x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\cracked-cobalt-bricks.md">Cracked Cobalt Bricks</a>
 
 Outputs:
 
-* &#x20;[Cracked Cobalt Bricks Slab](cracked-cobalt-brick-slab.md)
+*  <img src="undefined" alt="" data-size="line"> <a href="cracked-cobalt-brick-slab.md">Cracked Cobalt Bricks Slab</a>
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> [Block of Cobalt](../../ore-blocks/cobalt-block.md)
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> [Cobalt Ingot](../../../items/ingots/cobalt-ingot.md)
-* &#x20;[Cobalt Bricks](../../bricks/cobalt-bricks.md)
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\ore-blocks\cobalt-block.md">Block of Cobalt</a>
+
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
+
+* <img src="undefined" alt="" data-size="line"> <a href="..\..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
+
 {% endtab %}
 
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="" data-size="line"> <a href="../../bricks/cracked-cobalt-bricks.md">Cracked Cobalt Bricks</a></td><td> Cracked Cobalt Bricks Slab</td><td>2</td></tr></tbody></table>
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\cracked-cobalt-bricks.md">Cracked Cobalt Bricks</a></td><td><img src="undefined" alt="" data-size="line"> Cracked Cobalt Bricks Slab</td><td>2</td></tr></tbody></table>
+
 {% endtab %}
 {% endtabs %}
 

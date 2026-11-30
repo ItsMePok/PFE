@@ -120,7 +120,7 @@ function AddWikiPageToIndex(INDEX: IndexFile) {
 		if (item.wiki_page) continue;
 		let name = GetDisplayNameByIdentifier(item.identifier);
 		if (!name) {
-			console.error(`Could not find display name for: ${item.identifier}`);
+			console.error(`Could not find display name for: ${item.identifier}\n`);
 			continue;
 		}
 		if (WIKI_SUMMARY_FILE.includes(name)) {
@@ -135,7 +135,7 @@ function AddWikiPageToIndex(INDEX: IndexFile) {
 			INDEX.index[current].wiki_page = `PFEWiki/${startPos}`;
 		} else {
 			console.error(
-				`Could not find page associated with:\n  - Identifier: ${item.identifier}\n  - Name: ${name}`,
+				`Could not find page associated with:\n  - Identifier: ${item.identifier}\n  - Name: ${name}\n`,
 			);
 		}
 	}
