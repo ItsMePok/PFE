@@ -36,7 +36,7 @@ Items:
 
 * 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\electric-component.md">Electric Component</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:banished_star_x4)</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x4.md">Banished Star x4</a>
 
 *  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_manipulator.png?raw=true" alt="" data-size="line"> <a href="..\..\items\crafting-components\item-manipulator.md">Item Manipulator</a>
 

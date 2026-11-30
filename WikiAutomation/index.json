@@ -4485,7 +4485,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/a-comp/jigarbov-stickers/warped_sporeshroom_sticker.block.json"
-			}
+			},
+			"wiki_page": "PFEWiki/mobs/stickers/warped-sporeshroom-sticker.md"
 		},
 		{
 			"run": false,
@@ -7795,7 +7796,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x10.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x10.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x10.md"
 		},
 		{
 			"run": false,
@@ -7807,7 +7809,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x3_uncraft.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x2.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x2.md"
 		},
 		{
 			"run": false,
@@ -7819,7 +7822,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x4_uncraft.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x3.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x3.md"
 		},
 		{
 			"run": false,
@@ -7831,7 +7835,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x5_uncraft.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x4.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x4.md"
 		},
 		{
 			"run": false,
@@ -7843,7 +7848,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x6_uncraft.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x5.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x5.md"
 		},
 		{
 			"run": false,
@@ -7855,7 +7861,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x7_uncraft.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x6.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x6.md"
 		},
 		{
 			"run": false,
@@ -7867,7 +7874,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x8_uncraft.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x7.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x7.md"
 		},
 		{
 			"run": false,
@@ -7879,7 +7887,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x9_uncraft.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x8.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x8.md"
 		},
 		{
 			"run": false,
@@ -7890,7 +7899,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x9.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x9.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/banished-stars/banished-star-x9.md"
 		},
 		{
 			"run": false,
@@ -8299,7 +8309,8 @@
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/ban_hammer_shaft.recipe.json"],
 				"item_file_path": "%BP_PATH%/items/ingredients/sticks/banished_stick.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/items/sticks/banished-stick.md"
 		},
 		{
 			"run": false,
@@ -8308,7 +8319,8 @@
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/ban_hammer_grip.recipe.json"],
 				"item_file_path": "%BP_PATH%/items/ingredients/hammer/ban_hammer_grip.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/tools/ban-hammer/ban-hammer-grip.md"
 		},
 		{
 			"run": false,
@@ -8317,7 +8329,8 @@
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/ban_hammer_head.recipe.json"],
 				"item_file_path": "%BP_PATH%/items/ingredients/hammer/ban_hammer_head.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/tools/ban-hammer/ban-hammer-head.md"
 		},
 		{
 			"run": false,
@@ -11295,7 +11308,8 @@
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/weapons/swords/medic_sword.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/weapons/swords/medic-sword.md"
 		},
 		{
 			"run": false,
@@ -11620,7 +11634,8 @@
 					"%BP_PATH%/recipes/armor/robes/springy_robey/springy_robey_helmet.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/armor/robes/springy_robey/springy_robey_helmet.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/armor/helmets/springy-robey-helmet.md"
 		},
 		{
 			"run": false,
@@ -11996,7 +12011,8 @@
 					"%BP_PATH%/recipes/armor/robes/springy_robey/springy_robey_chestplate.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/armor/robes/springy_robey/springy_robey_chestplate.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/armor/chestplates/springy-robey-chestplate.md"
 		},
 		{
 			"run": false,

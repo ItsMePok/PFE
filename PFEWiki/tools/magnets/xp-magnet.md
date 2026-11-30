@@ -25,8 +25,8 @@ description: Last updated to match v1.3.06
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="Magnet Core." data-size="line"> <a href="..\..\items\cores\magnet-core.md">Magnet Core</a> <mark style="color:yellow;">(150)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_ingot.png?raw=true" alt="Shade Ingot." data-size="line"> <a href="..\..\items\ingots\shade-ingot.md">Shade Ingot</a> <mark style="color:yellow;">(75)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_nugget.png?raw=true" alt="Shade Nugget." data-size="line"> <a href="..\..\items\nuggets\shade-nugget.md">Shade Nugget</a> <mark style="color:yellow;">(8)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (gold_nugget)." data-size="line"> <a href="">ERROR (gold_nugget)</a> <mark style="color:yellow;">(5)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (gold_ingot)." data-size="line"> <a href="">ERROR (gold_ingot)</a> <mark style="color:yellow;">(45)</mark>
+  * <img src="https://minecraft.wiki/images/Gold_Nugget_JE3_BE2.png?ba665" alt="Gold Nugget." data-size="line"> <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> <mark style="color:yellow;">(5)</mark>
+  * <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="Gold Ingot." data-size="line"> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> <mark style="color:yellow;">(45)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 

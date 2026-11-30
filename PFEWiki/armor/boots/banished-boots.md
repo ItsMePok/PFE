@@ -29,7 +29,7 @@ description: Last updated to match v1.3.06
 
 Items:
 
-* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:banished_star_x4)</a>
+* 4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x4.md">Banished Star x4</a>
 
 Outputs:
 

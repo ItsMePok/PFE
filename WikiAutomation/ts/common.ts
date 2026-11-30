@@ -91,7 +91,7 @@ function GetImageLink(identifier?: string) {
 		identifier?.includes("minecraft") ||
 		identifier == "EMPTY"
 	)) {
-		console.error("NO PREFIX");
+		console.error(`NO PREFIX FOR: ${identifier}`);
 	}
 	if (PREFIX == "minecraft") {
 		const OBJECT: MCIndexFile[string] =

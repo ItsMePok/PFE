@@ -119,7 +119,10 @@ function AddWikiPageToIndex(INDEX: IndexFile) {
 		current++;
 		if (item.wiki_page) continue;
 		let name = GetDisplayNameByIdentifier(item.identifier);
-		if (!name) continue;
+		if (!name) {
+			console.error(`Could not find display name for: ${item.identifier}`);
+			continue;
+		}
 		if (WIKI_SUMMARY_FILE.includes(name)) {
 			//EX: * [NAME](PATH)
 			//      * [Cobalt Ore](blocks/ores/stone-ores/cobalt-ore.md)
@@ -130,6 +133,10 @@ function AddWikiPageToIndex(INDEX: IndexFile) {
 				?.replace("(", "")
 				.replace(")", "");
 			INDEX.index[current].wiki_page = `PFEWiki/${startPos}`;
+		} else {
+			console.error(
+				`Could not find page associated with:\n  - Identifier: ${item.identifier}\n  - Name: ${name}`,
+			);
 		}
 	}
 	writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));

@@ -45,7 +45,7 @@ Items:
 
 *  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_ring.png?raw=true" alt="" data-size="line"> <a href="kapow-ring.md">Kapow Ring</a>
 
-* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x5.png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:banished_star_x5)</a>
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x5.png?raw=true" alt="" data-size="line"> <a href="..\..\items\banished-stars\banished-star-x5.md">Banished Star x5</a>
 
 Outputs:
 

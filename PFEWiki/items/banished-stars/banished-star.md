@@ -138,7 +138,7 @@ Recipe can be unlocked with:
 
 Items:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:banished_star_x2)</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> <a href="banished-star-x2.md">Banished Star x2</a>
 
 Outputs:
 
@@ -146,7 +146,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> <a href="">ERROR (poke_pfe:banished_star_x2)</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x2.png?raw=true" alt="" data-size="line"> <a href="banished-star-x2.md">Banished Star x2</a>
 
 {% endtab %}
 

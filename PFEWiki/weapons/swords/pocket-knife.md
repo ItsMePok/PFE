@@ -25,9 +25,9 @@ description: Last updated to match v1.3.06
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="Block of Cobalt." data-size="line"> <a href="..\..\blocks\ore-blocks\cobalt-block.md">Block of Cobalt</a> <mark style="color:yellow;">(251)</mark>
   * <img src="https://minecraft.wiki/images/Block_of_Iron_JE4_BE3.png?18948" alt="Block of Iron." data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Iron">Block of Iron</a> <mark style="color:yellow;">(251)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="Cobalt Ingot." data-size="line"> <a href="..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a> <mark style="color:yellow;">(63)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (iron_ingot)." data-size="line"> <a href="">ERROR (iron_ingot)</a> <mark style="color:yellow;">(63)</mark>
+  * <img src="https://minecraft.wiki/images/Iron_Ingot_JE3_BE2.png?849cb" alt="Iron Ingot." data-size="line"> <a href="https://minecraft.wiki/w/Iron_Ingot">Iron Ingot</a> <mark style="color:yellow;">(63)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_nugget.png?raw=true" alt="Cobalt Nugget." data-size="line"> <a href="..\..\items\nuggets\cobalt-nugget.md">Cobalt Nugget</a> <mark style="color:yellow;">(7)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (iron_nugget)." data-size="line"> <a href="">ERROR (iron_nugget)</a> <mark style="color:yellow;">(7)</mark>
+  * <img src="https://minecraft.wiki/images/Iron_Nugget_JE1_BE1.png?fa1c7" alt="Iron Nugget." data-size="line"> <a href="https://minecraft.wiki/w/Iron_Nugget">Iron Nugget</a> <mark style="color:yellow;">(7)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
