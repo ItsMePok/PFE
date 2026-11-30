@@ -62,11 +62,11 @@
             "repair_amount": "query.max_durability"
           },
           {
-            "items": ["iron_ingot"],
+            "items": ["minecraft:iron_ingot"],
             "repair_amount": "query.max_durability*0.25"
           },
           {
-            "items": ["iron_nugget"],
+            "items": ["minecraft:iron_nugget"],
             "repair_amount": "query.max_durability*0.028"
           }
         ]

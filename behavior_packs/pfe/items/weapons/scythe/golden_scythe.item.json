@@ -57,11 +57,11 @@
             "repair_amount": "query.max_durability"
           },
           {
-            "items": ["gold_ingot"],
+            "items": ["minecraft:gold_ingot"],
             "repair_amount": "query.max_durability*0.25"
           },
           {
-            "items": ["gold_nugget"],
+            "items": ["minecraft:gold_nugget"],
             "repair_amount": "query.max_durability*0.028"
           }
         ]

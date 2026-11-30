@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Melão esculpido dourado
 poke_pfe.gilded_melon=Melão dourado
 poke_pfe.charred_melon=Melon carbonizado
 poke_pfe.lava_sponge=Esponja de lava
-poke_pfe.pfe_crafting_table=Tabela de criação
+
 poke_pfe.spell_crafter=Spell Crafter
 poke_pfe.dye_unmixer=Dye Unmixer
 poke_pfe.furnace_golem_trophy=Troféu Golem do forno
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Feitiço de gravidade
 poke_pfe.fireball_spell=Feitiço de bola de fogo
 poke_pfe:spell_crafter=Spell Crafter
 poke_pfe:dye_unmixer=Dye Unmixer
-poke_pfe:pfe_crafting_table=Criação de PFE
+
 poke_pfe.platinum_upgrade_core=Núcleo de atualização de platina
 poke_pfe.diamond_upgrade_core=Núcleo de atualização de diamante
 poke_pfe.repair_core=Núcleo de reparo

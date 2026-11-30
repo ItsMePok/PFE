@@ -23,11 +23,11 @@
             "repair_amount": "query.max_durability"
           },
           {
-            "items": ["netherite_ingot", "poke_pfe:scrappy_block"],
+            "items": ["minecraft:netherite_ingot", "poke_pfe:scrappy_block"],
             "repair_amount": "query.max_durability*0.25"
           },
           {
-            "items": ["netherite_scrap"],
+            "items": ["minecraft:netherite_scrap"],
             "repair_amount": "query.max_durability*0.0585"
           }
         ]

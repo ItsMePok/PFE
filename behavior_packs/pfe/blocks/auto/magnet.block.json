@@ -93,7 +93,7 @@
           "size": [10, 4, 3]
         }
       ],
-      "minecraft:display_name": "%poke_pfe.magnet_block\n%poke_pfe.tag",
+      "minecraft:display_name": "%poke_pfe.magnet\n%poke_pfe.tag",
       "minecraft:geometry": {
         "identifier": "geometry.poke_pfe.magnet_block"
       },

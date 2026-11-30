@@ -45,11 +45,11 @@
             "repair_amount": "q.max_durability"
           },
           {
-            "items": ["poke_pfe:cobalt_ingot", "iron_ingot"],
+            "items": ["poke_pfe:cobalt_ingot", "minecraft:iron_ingot"],
             "repair_amount": "q.max_durability *0.25"
           },
           {
-            "items": ["poke_pfe:cobalt_nugget", "iron_nugget"],
+            "items": ["poke_pfe:cobalt_nugget", "minecraft:iron_nugget"],
             "repair_amount": "query.max_durability*0.028"
           }
         ]

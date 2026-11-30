@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Pozlátený vyrezávaný melón
 poke_pfe.gilded_melon=Pozlátený melón
 poke_pfe.charred_melon=Spálený melón
 poke_pfe.lava_sponge=Lávová špongia
-poke_pfe.pfe_crafting_table=Tvorba
+
 poke_pfe.spell_crafter=Kúzlo
 poke_pfe.dye_unmixer=Farbenie
 poke_pfe.furnace_golem_trophy=Trofej
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Gravitačné kúzlo
 poke_pfe.fireball_spell=Kúzlo
 poke_pfe:spell_crafter=Kúzlo
 poke_pfe:dye_unmixer=Farbenie
-poke_pfe:pfe_crafting_table=Tvorba PFE
+
 poke_pfe.platinum_upgrade_core=Jadro aktualizácie platiny
 poke_pfe.diamond_upgrade_core=Jadro modernizácie
 poke_pfe.repair_core=Oprava jadra

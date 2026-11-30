@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=金色の彫刻されたメロン
 poke_pfe.gilded_melon=金色のメロン
 poke_pfe.charred_melon=焦げたメロン
 poke_pfe.lava_sponge=溶岩スポンジ
-poke_pfe.pfe_crafting_table=クラフトテーブル
+
 poke_pfe.spell_crafter=スペルクラフター
 poke_pfe.dye_unmixer=染色ウンミクサー
 poke_pfe.furnace_golem_trophy=炉ゴーレムトロフィー
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=重力呪文
 poke_pfe.fireball_spell=火の玉の呪文
 poke_pfe:spell_crafter=スペルクラフター
 poke_pfe:dye_unmixer=染色ウンミクサー
-poke_pfe:pfe_crafting_table=PFEクラフト
+
 poke_pfe.platinum_upgrade_core=プラチナアップグレードコア
 poke_pfe.diamond_upgrade_core=ダイヤモンドアップグレードコア
 poke_pfe.repair_core=コアを修理します

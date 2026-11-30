@@ -258,7 +258,7 @@
               "max_uses": 2147483647,
               "wants": [
                 {
-                  "item": "diamond",
+                  "item": "minecraft:diamond",
                   "quantity": 1
                 }
               ],

@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Позолоченная резная дыня
 poke_pfe.gilded_melon=Позолоченная дыня
 poke_pfe.charred_melon=Обугленная дыня
 poke_pfe.lava_sponge=Лава губка
-poke_pfe.pfe_crafting_table=ТАБЛИЦА
+
 poke_pfe.spell_crafter=Заклинание
 poke_pfe.dye_unmixer=Краситель Мяксера
 poke_pfe.furnace_golem_trophy=Трофей печи голема
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Гравитационное заклинание
 poke_pfe.fireball_spell=Заклинание огненного шара
 poke_pfe:spell_crafter=Заклинание
 poke_pfe:dye_unmixer=Краситель Мяксера
-poke_pfe:pfe_crafting_table=PFE Crafting
+
 poke_pfe.platinum_upgrade_core=Платиновое обновление ядро
 poke_pfe.diamond_upgrade_core=Алмазное обновление ядро
 poke_pfe.repair_core=Ремонт ядро

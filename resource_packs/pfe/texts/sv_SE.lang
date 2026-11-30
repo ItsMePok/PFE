@@ -755,7 +755,6 @@ poke_pfe.gilded_carved_melon=Förgylld snidad melon
 poke_pfe.gilded_melon=Förgyllad melon
 poke_pfe.charred_melon=Förkolad melon
 poke_pfe.lava_sponge=Lavasvamp
-poke_pfe.pfe_crafting_table=Hantverksbord
 poke_pfe.spell_crafter=Hantverkare
 poke_pfe.dye_unmixer=Färgämne
 poke_pfe.furnace_golem_trophy=Ugnsgolempokal
@@ -1073,7 +1072,7 @@ poke_pfe.gravity_spell=Tyngdkraft
 poke_pfe.fireball_spell=Eldstad
 poke_pfe:spell_crafter=Hantverkare
 poke_pfe:dye_unmixer=Färgämne
-poke_pfe:pfe_crafting_table=Pfe hantverk
+
 poke_pfe.platinum_upgrade_core=Platina uppgradering av kärnan
 poke_pfe.diamond_upgrade_core=Diamantuppgraderingskärna
 poke_pfe.repair_core=Reparationskärna

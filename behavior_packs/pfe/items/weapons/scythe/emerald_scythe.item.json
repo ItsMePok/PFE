@@ -40,7 +40,7 @@
             "repair_amount": "query.max_durability"
           },
           {
-            "items": ["emerald"],
+            "items": ["minecraft:emerald"],
             "repair_amount": "query.max_durability*0.25"
           }
         ]

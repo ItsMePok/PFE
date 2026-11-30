@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Yaldızlı oyma kavun
 poke_pfe.gilded_melon=Yaldızlı kavun
 poke_pfe.charred_melon=Kömürleşmiş kavun
 poke_pfe.lava_sponge=Lav sünger
-poke_pfe.pfe_crafting_table=İşçilik masası
+
 poke_pfe.spell_crafter=Heceleme yapan kimse
 poke_pfe.dye_unmixer=Boya
 poke_pfe.furnace_golem_trophy=Fırın golem kupası
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Yerçekimi büyüsü
 poke_pfe.fireball_spell=Ateş topu büyüsü
 poke_pfe:spell_crafter=Heceleme yapan kimse
 poke_pfe:dye_unmixer=Boya
-poke_pfe:pfe_crafting_table=PFE Üretim
+
 poke_pfe.platinum_upgrade_core=Platinum yükseltme çekirdeği
 poke_pfe.diamond_upgrade_core=Elmas Yükseltme Çekirdeği
 poke_pfe.repair_core=Onarım çekirdeği

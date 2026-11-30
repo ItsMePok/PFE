@@ -79,7 +79,7 @@
             "repair_amount": "query.max_durability"
           },
           {
-            "items": ["honeycomb"],
+            "items": ["minecraft:honeycomb"],
             "repair_amount": "query.max_durability*0.25"
           }
         ]

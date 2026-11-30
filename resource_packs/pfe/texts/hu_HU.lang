@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Aranyozott faragott dinnye
 poke_pfe.gilded_melon=Aranyozott dinnye
 poke_pfe.charred_melon=Elszenesedett dinnye
 poke_pfe.lava_sponge=Láva szivacs
-poke_pfe.pfe_crafting_table=Ravaszkodó asztal
+
 poke_pfe.spell_crafter=Varázslatos kézműves
 poke_pfe.dye_unmixer=Festse az Unmxer -t
 poke_pfe.furnace_golem_trophy=Kemence gólem trófea
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Gravitációs varázslat
 poke_pfe.fireball_spell=Tűzgolyó varázslat
 poke_pfe:spell_crafter=Varázslatos kézműves
 poke_pfe:dye_unmixer=Festse az Unmxer -t
-poke_pfe:pfe_crafting_table=PFE ravaszkodás
+
 poke_pfe.platinum_upgrade_core=Platina frissítőmag
 poke_pfe.diamond_upgrade_core=Gyémánt frissítőmag
 poke_pfe.repair_core=Javítómag

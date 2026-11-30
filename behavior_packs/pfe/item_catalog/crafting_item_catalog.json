@@ -1365,13 +1365,7 @@
               "name": "poke_pfe:itemGroup.name.crafting",
               "icon": "poke_pfe:spell_crafter"
             },
-            "items": [
-              "poke_pfe:spell_crafter",
-              "poke_pfe:dye_unmixer",
-              "poke_pfe:alloy_forge",
-              "poke_pfe:upgrader"
-              //,"poke_pfe:pfe_crafting_table"
-            ]
+            "items": ["poke_pfe:spell_crafter", "poke_pfe:dye_unmixer", "poke_pfe:alloy_forge", "poke_pfe:upgrader"]
           },
           {
             "group_identifier": {

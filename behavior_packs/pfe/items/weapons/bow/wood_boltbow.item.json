@@ -95,7 +95,7 @@
             "repair_amount": "query.max_durability*0.25"
           },
           {
-            "items": ["stick"],
+            "items": ["minecraft:stick"],
             "repair_amount": "query.max_durability*0.1"
           }
         ]

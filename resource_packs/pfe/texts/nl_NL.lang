@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Vergulde gesneden meloen
 poke_pfe.gilded_melon=Vergulde meloen
 poke_pfe.charred_melon=Verkoolde meloen
 poke_pfe.lava_sponge=Lava spons
-poke_pfe.pfe_crafting_table=Knutseltafel
+
 poke_pfe.spell_crafter=Spell Crafter
 poke_pfe.dye_unmixer=Kleurstof
 poke_pfe.furnace_golem_trophy=Oven golem trofee
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Gravity Spell
 poke_pfe.fireball_spell=Vuurbal spreuk
 poke_pfe:spell_crafter=Spell Crafter
 poke_pfe:dye_unmixer=Kleurstof
-poke_pfe:pfe_crafting_table=PFE knutselen
+
 poke_pfe.platinum_upgrade_core=Platinum Upgrade Core
 poke_pfe.diamond_upgrade_core=Diamant upgrade kern
 poke_pfe.repair_core=Reparatie -kern

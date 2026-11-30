@@ -49,7 +49,7 @@
           },
           {
             "items": [
-              "stone",
+              "minecraft:stone",
               {
                 "item_tag": "minecraft:stone_crafting_materials"
               }

@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Melon berukir emas
 poke_pfe.gilded_melon=Melon berlapis emas
 poke_pfe.charred_melon=Melon hangus
 poke_pfe.lava_sponge=Spons lava
-poke_pfe.pfe_crafting_table=Meja Kerajinan
+
 poke_pfe.spell_crafter=Mantra Perajin
 poke_pfe.dye_unmixer=Dye Unmixer
 poke_pfe.furnace_golem_trophy=Piala Golem Tungku
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Mantra gravitasi
 poke_pfe.fireball_spell=Mantra Fireball
 poke_pfe:spell_crafter=Mantra Perajin
 poke_pfe:dye_unmixer=Dye Unmixer
-poke_pfe:pfe_crafting_table=PFE Crafting
+
 poke_pfe.platinum_upgrade_core=Inti Upgrade Platinum
 poke_pfe.diamond_upgrade_core=Inti upgrade berlian
 poke_pfe.repair_core=Inti perbaikan

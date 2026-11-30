@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Позолочена різьблена диня
 poke_pfe.gilded_melon=Позолочена диня
 poke_pfe.charred_melon=Обвуглена диня
 poke_pfe.lava_sponge=Лава Губка
-poke_pfe.pfe_crafting_table=Стіл для майстерності
+
 poke_pfe.spell_crafter=Заклинання
 poke_pfe.dye_unmixer=Барвник unmixer
 poke_pfe.furnace_golem_trophy=Трофей Golem Trophy
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Гравітаційне заклинання
 poke_pfe.fireball_spell=Заклинання вогневого кулі
 poke_pfe:spell_crafter=Заклинання
 poke_pfe:dye_unmixer=Барвник unmixer
-poke_pfe:pfe_crafting_table=Pfe Crafting
+
 poke_pfe.platinum_upgrade_core=Платинове оновлення ядра
 poke_pfe.diamond_upgrade_core=Діамантове ядро ​​оновлення
 poke_pfe.repair_core=Основа ремонту

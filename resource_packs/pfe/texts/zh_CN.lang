@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=镀金雕刻的瓜
 poke_pfe.gilded_melon=镀金的瓜
 poke_pfe.charred_melon=烧焦的瓜
 poke_pfe.lava_sponge=熔岩海绵
-poke_pfe.pfe_crafting_table=手工桌
+
 poke_pfe.spell_crafter=拼写手工艺者
 poke_pfe.dye_unmixer=染料Unmixer
 poke_pfe.furnace_golem_trophy=炉go奖杯
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=重力法术
 poke_pfe.fireball_spell=火球法术
 poke_pfe:spell_crafter=拼写手工艺者
 poke_pfe:dye_unmixer=染料Unmixer
-poke_pfe:pfe_crafting_table=PFE手工制作
+
 poke_pfe.platinum_upgrade_core=白金升级核心
 poke_pfe.diamond_upgrade_core=钻石升级核心
 poke_pfe.repair_core=维修核心

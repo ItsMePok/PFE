@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Pozłacany rzeźbiony melon
 poke_pfe.gilded_melon=Pozłacany melon
 poke_pfe.charred_melon=Zwęglony melon
 poke_pfe.lava_sponge=Lava Sponge
-poke_pfe.pfe_crafting_table=Stół rzemieślniczy
+
 poke_pfe.spell_crafter=Celfter
 poke_pfe.dye_unmixer=Dye Unmixer
 poke_pfe.furnace_golem_trophy=Trofeum pieca Golem
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Zaklęcie grawitacyjne
 poke_pfe.fireball_spell=Zaklęcie kuli ognistej
 poke_pfe:spell_crafter=Celfter
 poke_pfe:dye_unmixer=Dye Unmixer
-poke_pfe:pfe_crafting_table=PFE Crafting
+
 poke_pfe.platinum_upgrade_core=Platinum Upgrade Core
 poke_pfe.diamond_upgrade_core=Rdzeń Diamond Upgrade
 poke_pfe.repair_core=Rdzeń naprawy

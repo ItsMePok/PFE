@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=금색 조각 된 멜론
 poke_pfe.gilded_melon=금화 된 멜론
 poke_pfe.charred_melon=숯불 멜론
 poke_pfe.lava_sponge=용암 스폰지
-poke_pfe.pfe_crafting_table=제작 테이블
+
 poke_pfe.spell_crafter=철자 크래프터
 poke_pfe.dye_unmixer=염료를 혼합기
 poke_pfe.furnace_golem_trophy=용광로 골렘 트로피
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=중력 주문
 poke_pfe.fireball_spell=불 덩어리 주문
 poke_pfe:spell_crafter=철자 크래프터
 poke_pfe:dye_unmixer=염료를 혼합기
-poke_pfe:pfe_crafting_table=PFE 제작
+
 poke_pfe.platinum_upgrade_core=백금 업그레이드 코어
 poke_pfe.diamond_upgrade_core=다이아몬드 업그레이드 코어
 poke_pfe.repair_core=수리 코어

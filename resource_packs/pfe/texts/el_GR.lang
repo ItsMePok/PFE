@@ -755,7 +755,7 @@ poke_pfe.gilded_carved_melon=Επιχρυσωμένο πεπόνι
 poke_pfe.gilded_melon=Επιχρυσωμένο πεπόνι
 poke_pfe.charred_melon=Φρεατένιο πεπόνι
 poke_pfe.lava_sponge=Σφουγγάρι λάβα
-poke_pfe.pfe_crafting_table=Τραπέζι χειροτεχνίας
+
 poke_pfe.spell_crafter=Ξόρκι Crafter
 poke_pfe.dye_unmixer=Βαφή μη εξουσιοδότησης
 poke_pfe.furnace_golem_trophy=Furnace Golem Trophy
@@ -1073,7 +1073,7 @@ poke_pfe.gravity_spell=Ξόρκι βαρύτητας
 poke_pfe.fireball_spell=Ξόρκι πυρκαγιάς
 poke_pfe:spell_crafter=Ξόρκι Crafter
 poke_pfe:dye_unmixer=Βαφή μη εξουσιοδότησης
-poke_pfe:pfe_crafting_table=PFE Crafting
+
 poke_pfe.platinum_upgrade_core=Πυρήνα αναβάθμισης πλατίνας
 poke_pfe.diamond_upgrade_core=Πυρήνα αναβάθμισης διαμαντιών
 poke_pfe.repair_core=Επισκευής
