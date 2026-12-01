@@ -22,7 +22,7 @@ description: Last updated to match v1.3.06
 
 * Repairs with:
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(950)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (diamond)." data-size="line"> <a href="">ERROR (diamond)</a> <mark style="color:yellow;">(238)</mark>
+  * <img src="https://minecraft.wiki/images/Diamond_JE3_BE3.png?986a9" alt="Diamond." data-size="line"> <a href="https://minecraft.wiki/w/Diamond">Diamond</a> <mark style="color:yellow;">(238)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 

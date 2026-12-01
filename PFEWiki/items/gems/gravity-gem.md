@@ -34,7 +34,7 @@ Items:
 
 * 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-astral.md">Block of Raw Astral</a>
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> <a href="..\..\undefined">Springy Ring</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> <a href="..\..\tools\rings\springy-ring.md">Springy Ring</a>
 
 *  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\cores\diamond-upgrade-core.md">Diamond Upgrade Core</a>
 
@@ -46,7 +46,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/diamond_gem_holder.png?raw=true" alt="" data-size="line"> <a href="..\gem-holders\diamond-gem-holder.md">Diamond Gem Holder</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> <a href="..\..\undefined">Springy Ring</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="" data-size="line"> <a href="..\..\tools\rings\springy-ring.md">Springy Ring</a>
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/raw_astral.png?raw=true" alt="" data-size="line"> <a href="..\raw-ore\raw-astral.md">Raw Astral</a>
 

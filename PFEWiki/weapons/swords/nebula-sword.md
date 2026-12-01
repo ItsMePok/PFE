@@ -75,7 +75,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_scythe.png?raw=true" alt="" data-size="line"> <a href="..\scythes\nebula-scythe.md">Nebula Scythe</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_sword.png?raw=true" alt="" data-size="line"> <a href="void-sword.md">Void Sword</a>
+* <img src="undefined" alt="" data-size="line"> <a href="void-sword.md">Void Sword</a>
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 

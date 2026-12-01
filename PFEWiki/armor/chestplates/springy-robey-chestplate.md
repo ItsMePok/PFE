@@ -2,7 +2,7 @@
 description: Last updated to match v1.3.06
 ---
 
-# Springy Robey Chestplate
+# Springy Robe Chestplate
 
 <figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_chestplate.png?raw=true" alt=""><figcaption></figcaption></figure>
 
@@ -49,7 +49,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_chestplate.png?raw=true" alt="" data-size="line"> <a href="springy-robey-chestplate.md">Springy Robey Chestplate</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_chestplate.png?raw=true" alt="" data-size="line"> <a href="springy-robey-chestplate.md">Springy Robe Chestplate</a>
 
 Recipe can be unlocked with:
 

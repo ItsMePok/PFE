@@ -20,7 +20,7 @@ description: Last updated to match v1.3.06
 
 * Repairs with:
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(500)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (honeycomb)." data-size="line"> <a href="">ERROR (honeycomb)</a> <mark style="color:yellow;">(125)</mark>
+  * <img src="https://minecraft.wiki/images/Honeycomb_JE2_BE2.png?2ecff" alt="Honeycomb." data-size="line"> <a href="https://minecraft.wiki/w/Honeycomb">Honeycomb</a> <mark style="color:yellow;">(125)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 

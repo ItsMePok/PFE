@@ -22,8 +22,8 @@ description: Last updated to match v1.3.06
 
 * Repairs with:
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(400)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (gold_ingot)." data-size="line"> <a href="">ERROR (gold_ingot)</a> <mark style="color:yellow;">(100)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (gold_nugget)." data-size="line"> <a href="">ERROR (gold_nugget)</a> <mark style="color:yellow;">(11)</mark>
+  * <img src="https://minecraft.wiki/images/Gold_Ingot_JE4_BE2.png?80cd6" alt="Gold Ingot." data-size="line"> <a href="https://minecraft.wiki/w/Gold_Ingot">Gold Ingot</a> <mark style="color:yellow;">(100)</mark>
+  * <img src="https://minecraft.wiki/images/Gold_Nugget_JE3_BE2.png?ba665" alt="Gold Nugget." data-size="line"> <a href="https://minecraft.wiki/w/Gold_Nugget">Gold Nugget</a> <mark style="color:yellow;">(11)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 

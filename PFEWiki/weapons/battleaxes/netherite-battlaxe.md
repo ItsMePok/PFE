@@ -24,7 +24,7 @@ description: Last updated to match v1.3.06
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(7000)</mark>
   * <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="Netherite Ingot." data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a> <mark style="color:yellow;">(7000)</mark>
   * <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="Block of Netherite." data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Netherite">Block of Netherite</a> <mark style="color:yellow;">(7000)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (netherite_scrap)." data-size="line"> <a href="">ERROR (netherite_scrap)</a> <mark style="color:yellow;">(1750)</mark>
+  * <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="Netherite Scrap." data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Scrap">Netherite Scrap</a> <mark style="color:yellow;">(1750)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 

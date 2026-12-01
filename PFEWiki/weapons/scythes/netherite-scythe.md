@@ -22,9 +22,9 @@ description: Last updated to match v1.3.06
 
 * Repairs with:
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/repair_core.png?raw=true" alt="Repair Core." data-size="line"> <a href="..\..\items\cores\repair-core.md">Repair Core</a> <mark style="color:yellow;">(1250)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (netherite_ingot)." data-size="line"> <a href="">ERROR (netherite_ingot)</a> <mark style="color:yellow;">(313)</mark>
+  * <img src="https://minecraft.wiki/images/Netherite_Ingot_JE1_BE2.png?79364" alt="Netherite Ingot." data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Ingot">Netherite Ingot</a> <mark style="color:yellow;">(313)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ScrappyBlock.png?raw=true" alt="Block of Netherite Scrap." data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-netherite-scrap.md">Block of Netherite Scrap</a> <mark style="color:yellow;">(313)</mark>
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/question.png?raw=true" alt="ERROR (netherite_scrap)." data-size="line"> <a href="">ERROR (netherite_scrap)</a> <mark style="color:yellow;">(73)</mark>
+  * <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="Netherite Scrap." data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Scrap">Netherite Scrap</a> <mark style="color:yellow;">(73)</mark>
 
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 

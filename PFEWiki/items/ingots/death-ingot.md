@@ -44,7 +44,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="" data-size="line"> <a href="onyx-ingot.md">Onyx Ingot</a>
 
-* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_sword.png?raw=true" alt="" data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
+* <img src="undefined" alt="" data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="" data-size="line"> <a href="..\nuggets\void-nugget.md">Void Nugget</a>
 

@@ -2,7 +2,7 @@
 description: Last updated to match v1.3.06
 ---
 
-# Springy Robey Helmet
+# Springy Robe Helmet
 
 <figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_helmet.png?raw=true" alt=""><figcaption></figcaption></figure>
 
@@ -49,7 +49,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_helmet.png?raw=true" alt="" data-size="line"> <a href="springy-robey-helmet.md">Springy Robey Helmet</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_helmet.png?raw=true" alt="" data-size="line"> <a href="springy-robey-helmet.md">Springy Robe Helmet</a>
 
 Recipe can be unlocked with:
 
