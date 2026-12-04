@@ -1265,6 +1265,7 @@
     * [Token Trader Sticker](mobs/stickers/token-trader-sticker.md)
     * [Warped Sporecat Sticker](mobs/stickers/warped-sporecat-sticker.md)
     * [Warped Sporeshroom Sticker](mobs/stickers/warped-sporeshroom-sticker.md)
+    * [Windswept Bear Sticker](mobs/stickers/windswept-bear-sticker.md)
     * [Woods Goat Sticker](mobs/stickers/woods-goat-sticker.md)
     * [Woodspike Guardian Sticker](mobs/stickers/woodspike-guardian-sticker.md)
     * [Yak Sticker](mobs/stickers/yak-sticker.md)
