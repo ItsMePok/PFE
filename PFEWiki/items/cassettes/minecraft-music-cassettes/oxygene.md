@@ -2,7 +2,7 @@
 description: Last updated to match v1.3.06
 ---
 
-# Cassette: Oxygéne
+# Cassette: Oxygène
 
 <figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_oxygene.png?raw=true" alt=""><figcaption></figcaption></figure>
 
