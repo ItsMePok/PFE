@@ -78,14 +78,14 @@ function MakePFECustomRecipesSection(file: string, item: IndexItem) {
 			);
 			continue;
 		}
-		const RESULT_AMOUNT = RECIPE_RESULT?.at(0);
+		const RESULT_AMOUNT = Number(RECIPE_RESULT?.at(0));
 		const RESULT_IDENTIFIER = `${RECIPE_RESULT?.at(1)}:${RECIPE_RESULT?.at(2)}`;
 		const RESULT_IMAGE = GetImageLink(RESULT_IDENTIFIER);
 		const RESULT_PATH = GetWikiPagePath(item.identifier, RESULT_IDENTIFIER);
 		const RESULT_NAME = GetDisplayNameByIdentifier(RESULT_IDENTIFIER);
 
 		//Start Tab
-		file = `${file}\n<h2 align="center">${RESULT_AMOUNT}x <img src="${RESULT_IMAGE}" alt="${RESULT_NAME}" data-size="line"> <a href="${RESULT_PATH}">${RESULT_NAME}</a></h2>\n\n<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr>`;
+		file = `${file}\n<h2 align="center">${RESULT_AMOUNT}${RESULT_AMOUNT > 1 ? "x" : ""} <img src="${RESULT_IMAGE}" alt="${RESULT_NAME}" data-size="line"> <a href="${RESULT_PATH}">${RESULT_NAME}</a></h2>\n\n<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr>`;
 
 		//Add Ingreidents:
 		for (const INGREDIENT of RECIPE.items) {
@@ -105,7 +105,7 @@ function MakePFECustomRecipesSection(file: string, item: IndexItem) {
 			);
 			const INGREDIENT_NAME = GetDisplayNameByIdentifier(INGREDIENT_IDENTIFIER);
 
-			file = `${file} <td>${INGREDIENT_AMOUNT > 0 ? INGREDIENT_AMOUNT : ""}<img src="${INGREDIENT_IMAGE}" alt="${INGREDIENT_NAME}" data-size="line"> <a href="${INGREDIENT_PATH}">${INGREDIENT_NAME}</a></td><td>4</td></tr>`;
+			file = `${file} <td><img src="${INGREDIENT_IMAGE}" alt="${INGREDIENT_NAME}" data-size="line"> <a href="${INGREDIENT_PATH}">${INGREDIENT_NAME}</a></td><td>${INGREDIENT_AMOUNT}</td></tr>`;
 		}
 
 		//End card
