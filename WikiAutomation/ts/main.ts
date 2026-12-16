@@ -5,7 +5,10 @@ import { writeFileSync } from "fs";
 import { VERSION } from "./consts.ts";
 import { type IndexItem, type IndexFile } from "./types.ts";
 import { GetDisplayNameByIdentifier, GetImageLink } from "./common.ts";
-import { MakeIdentifierSection } from "./pageMaking/commonComponents.ts";
+import {
+	MakeIdentifierSection,
+	MakePFECustomRecipesSection,
+} from "./pageMaking/commonComponents.ts";
 import {
 	MakeArmor,
 	MakeAttackDamage,
@@ -104,6 +107,8 @@ for (let data of index.index) {
 	//Make Break Info:
 	file = MakeDestroySpeed(file, item);
 
+	//Make Custom Recies Section:
+	file = MakePFECustomRecipesSection(file, item);
 	//Make Obtaining:
 	file = MakeObtainingSection(file, item);
 

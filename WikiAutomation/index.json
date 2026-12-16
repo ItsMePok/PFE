@@ -4321,7 +4321,8 @@
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/a-comp/jigarbov-stickers/windswept_bear_sticker.block.json",
 				"item_file_path": "%BP_PATH%/items/a-comp/jigarbov-stickers/windswept_bear_sticker.item.json"
-			}
+			},
+			"wiki_page": "PFEWiki/mobs/stickers/windswept-bear-sticker.md"
 		},
 		{
 			"run": false,

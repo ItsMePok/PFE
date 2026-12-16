@@ -11,6 +11,7 @@ export {
 	type NoteSound,
 	type IndexFile,
 	type LootTable,
+	type CustomRecipeComponent,
 };
 
 type LootTable = {
@@ -73,41 +74,53 @@ type BPItemJSON = {
 				}[];
 			};
 			"minecraft:compostable"?: { composting_chance: number };
+			"poke_pfe:custom_recipes": {
+				items: string[]; // AMOUNT:IDENTIFIER ex: 8:poke_pfe:death_ingot
+				result: string[]; // AMOUNT:IDENTIFIER ex: 8:poke_pfe:death_ingot
+				recipe_type: "shapeless";
+			}[];
+			"poke_pfe:recipe_item": CustomRecipeComponent;
 		};
 	};
 };
 
 type BPBlockJSON = {
-  "minecraft:block": {
-    description: { identifier: string };
-    components: {
-      "minecraft:map_color"?: string;
-      "minecraft:destructible_by_mining"?: {
-        seconds_to_destroy: number;
-        item_specific_speeds?: {
-          item: { tags: string };
-          destroy_speed: number; // seconds
-        }[];
-      };
-      "minecraft:instrument_sound"?: { up: (typeof NOTE_SOUND)[string] };
-      "minecraft:liquid_detection"?: {
-        detection_rules: {
-          can_contain_liquid: boolean;
-          liquid_type: string;
-          on_liquid_touches: "no_reaction" | "blocking" | "broken" | "popped";
-        }[];
-      };
-      "minecraft:loot"?: string;
-      "poke_pfe:fortune": {};
-      "minecraft:precipitation_interactions"?: {
-        precipitation_behavior:
-          | "snowlogging"
-          | "none"
-          | "obstruct_rain_accumulate_snow"
-          | "obstruct_rain";
-      };
-    };
-  };
+	"minecraft:block": {
+		description: { identifier: string };
+		components: {
+			"minecraft:map_color"?: string;
+			"minecraft:destructible_by_mining"?: {
+				seconds_to_destroy: number;
+				item_specific_speeds?: {
+					item: { tags: string };
+					destroy_speed: number; // seconds
+				}[];
+			};
+			"minecraft:instrument_sound"?: { up: (typeof NOTE_SOUND)[string] };
+			"minecraft:liquid_detection"?: {
+				detection_rules: {
+					can_contain_liquid: boolean;
+					liquid_type: string;
+					on_liquid_touches: "no_reaction" | "blocking" | "broken" | "popped";
+				}[];
+			};
+			"minecraft:loot"?: string;
+			"poke_pfe:fortune": {};
+			"minecraft:precipitation_interactions"?: {
+				precipitation_behavior:
+					| "snowlogging"
+					| "none"
+					| "obstruct_rain_accumulate_snow"
+					| "obstruct_rain";
+			};
+			"poke_pfe:custom_recipes": {
+				items: string[]; // AMOUNT:IDENTIFIER ex: 8:poke_pfe:death_ingot
+				result: string[]; // AMOUNT:IDENTIFIER ex: 8:poke_pfe:death_ingot
+				recipe_type: "shapeless";
+			}[];
+			"poke_pfe:recipe_block": CustomRecipeComponent;
+		};
+	};
 };
 type BPRecipeFile = {
 	format_version: string;
@@ -150,4 +163,12 @@ type BPRecipeFile = {
 		input: string; //Identifier
 		output: string | { item: string; count?: number }; //Identifier
 	};
+};
+
+type CustomRecipeComponent = {
+	id: string; //ex:"poke_pfe:alloy_forge",
+	can_store_items?: boolean; // default false,
+	storage_capacity_limit?: number;
+	name: string; //Translation String ex: "%poke_pfe.alloy_forge",
+	debug_mode?: boolean; // default: false
 };

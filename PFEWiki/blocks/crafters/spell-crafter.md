@@ -23,6 +23,42 @@ description: Last updated to match v1.3.06
 * &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">0</mark>
 * Time to break by hand: <mark style="color:yellow;">1.4 seconds</mark>
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Recipes:
+
+<details>
+
+<summary>Recipes</summary>
+
+<h2 align="center">4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/dodge_spell.png?raw=true" alt="Dodge Spell" data-size="line"> <a href="..\..\tools\spells\dodge-spell.md">Dodge Spell</a></h2>
+
+<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr> <td>1<img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="Paper" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a></td><td>4</td></tr> <td>3<img src="https://minecraft.wiki/images/Feather_JE3_BE2.png?b869b" alt="Feather" data-size="line"> <a href="https://minecraft.wiki/w/Feather">Feather</a></td><td>4</td></tr> <td>1<img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/sugar_water.png?raw=true" alt="Sugar Water" data-size="line"> <a href="..\..\items\foods\sugar-water.md">Sugar Water</a></td><td>4</td></tr></tr></tbody></table>
+
+<h2 align="center">4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/time_anchor_spell.png?raw=true" alt="Time Anchor Spell" data-size="line"> <a href="..\..\tools\spells\time-anchor-spell.md">Time Anchor Spell</a></h2>
+
+<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr> <td>1<img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="Paper" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a></td><td>4</td></tr> <td>1<img src="https://minecraft.wiki/images/Clock_JE3_BE3.gif?a4011" alt="Clock" data-size="line"> <a href="https://minecraft.wiki/w/Clock">Clock</a></td><td>4</td></tr></tr></tbody></table>
+
+<h2 align="center">4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/fireball_spell.png?raw=true" alt="Fireball Spell" data-size="line"> <a href="..\..\tools\spells\fireball-spell.md">Fireball Spell</a></h2>
+
+<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr> <td>1<img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="Paper" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a></td><td>4</td></tr> <td>1<img src="https://minecraft.wiki/images/Fire_Charge_JE2_BE2.png?07e21" alt="Fire Charge" data-size="line"> <a href="https://minecraft.wiki/w/Fire_Charge">Fire Charge</a></td><td>4</td></tr></tr></tbody></table>
+
+<h2 align="center">4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gravity_spell.png?raw=true" alt="Gravity Spell" data-size="line"> <a href="..\..\tools\spells\gravity-spell.md">Gravity Spell</a></h2>
+
+<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr> <td>1<img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="Paper" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a></td><td>4</td></tr> <td>1<img src="https://minecraft.wiki/images/Ender_Pearl_JE3_BE2.png?829a7" alt="Ender Pearl" data-size="line"> <a href="https://minecraft.wiki/w/Ender_Pearl">Ender Pearl</a></td><td>4</td></tr> <td>3<img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="Astral Ingot" data-size="line"> <a href="..\..\items\ingots\astral-ingot.md">Astral Ingot</a></td><td>4</td></tr></tr></tbody></table>
+
+<h2 align="center">4x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_vial.png?raw=true" alt="Empty Vial" data-size="line"> <a href="..\..\items\misc\empty-vial.md">Empty Vial</a></h2>
+
+<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr> <td>1<img src="https://minecraft.wiki/images/Oak_Planks.png?d9efa&format=original" alt="Any Planks" data-size="line"> <a href="https://minecraft.wiki/w/Planks">Any Planks</a></td><td>4</td></tr> <td>2<img src="https://minecraft.wiki/images/Glass_JE4.png?d0e06" alt="Glass" data-size="line"> <a href="https://minecraft.wiki/w/Glass">Glass</a></td><td>4</td></tr></tr></tbody></table>
+
+<h2 align="center">1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spell_pottery_sherd.png?raw=true" alt="Spell Pottery Sherd" data-size="line"> <a href="..\pottery-sherds\spell-pottery-sherd.md">Spell Pottery Sherd</a></h2>
+
+<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr> <td>4<img src="https://minecraft.wiki/images/Paper_JE2_BE2.png?9c3be" alt="Paper" data-size="line"> <a href="https://minecraft.wiki/w/Paper">Paper</a></td><td>4</td></tr> <td>1<img src="https://minecraft.wiki/images/Brick_JE2_BE2.png?1ff17" alt="Brick" data-size="line"> <a href="https://minecraft.wiki/w/Brick">Brick</a></td><td>4</td></tr></tr></tbody></table>
+
+<h2 align="center">1x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Magic8Ball.png?raw=true" alt="Magic 8 Ball" data-size="line"> <a href="..\misc\magic-8-ball.md">Magic 8 Ball</a></h2>
+
+<table data-view="cards"><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr> <td>8<img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_ingot.png?raw=true" alt="Void Ingot" data-size="line"> <a href="..\..\items\ingots\void-ingot.md">Void Ingot</a></td><td>4</td></tr> <td>1<img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="Smooth Limestone" data-size="line"> <a href="..\misc\smooth-limestone.md">Smooth Limestone</a></td><td>4</td></tr></tr></tbody></table>
+
+</details>
+
 ## <img src="https://minecraft.wiki/images/thumb/Crafting_Table_JE4_BE3.png/150px-Crafting_Table_JE4_BE3.png?5767f" alt="" data-size="line"> Obtaining: <a href="#obtaining" id="obtaining"></a>
 
 {% tabs %}

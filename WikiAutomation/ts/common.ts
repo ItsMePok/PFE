@@ -86,13 +86,11 @@ function GetImageLink(identifier?: string) {
 	if (!identifier || identifier === "EMPTY") return TEXTURE_INDEX["EMPTY"];
 	let path = "";
 	const PREFIX = identifier?.split(":").at(0);
-	if (
-		!(
-			identifier?.includes(NAMESPACE) ||
-			identifier?.includes("minecraft") ||
-			identifier == "EMPTY"
-		)
-	) {
+	if (!(
+		identifier?.includes(NAMESPACE) ||
+		identifier?.includes("minecraft") ||
+		identifier == "EMPTY"
+	)) {
 		console.error(`NO PREFIX FOR: ${identifier}`);
 	}
 	if (PREFIX == "minecraft") {

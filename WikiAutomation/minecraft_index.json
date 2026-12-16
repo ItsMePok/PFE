@@ -1239,7 +1239,11 @@
 		"wiki_page": "https://minecraft.wiki/w/Smooth_Stone",
 		"name": "Smooth Stone"
 	},
-	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+	"minecraft:brick": {
+		"icon": "https://minecraft.wiki/images/Brick_JE2_BE2.png?1ff17",
+		"wiki_page": "https://minecraft.wiki/w/Brick",
+		"name": "Brick"
+	},
 	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
 	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
 	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
