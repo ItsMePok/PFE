@@ -9,7 +9,7 @@
     },
     "components": {
       "minecraft:display_name": {
-        "value": "%poke_pfe.gift_box\n%poke_pfe.tag"
+        "value": "%poke_pfe.pfe-gift_box\n%poke_pfe.tag"
       },
       "poke_pfe:icon_path": "textures/poke/pfe/gift_box",
       "minecraft:icon": {
