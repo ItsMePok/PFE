@@ -84,4 +84,42 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="Death Ingot." data-size="line"> <a href="death-ingot.md">Death Ingot</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_voider.png?raw=true" alt="Item Voider." data-size="line"> <a href="..\..\tools\misc\item-voider.md">Item Voider</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Elevator.png?raw=true" alt="Elevator." data-size="line"> <a href="..\..\blocks\automation\elevator.md">Elevator</a>
+
+  * <img src="https://minecraft.wiki/images/Reinforced_Deepslate_JE1_BE1.png?96376" alt="Reinforced Deepslate." data-size="line"> <a href="https://minecraft.wiki/w/Reinforced_Deepslate">Reinforced Deepslate</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="Block of Void." data-size="line"> <a href="..\..\blocks\ore-blocks\void-block.md">Block of Void</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidDrain.png?raw=true" alt="Void Drain." data-size="line"> <a href="..\..\blocks\drains\void-drain.md">Void Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidTrapdoor.png?raw=true" alt="Void Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\void-trapdoor.md">Void Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_gem.png?raw=true" alt="Grim Gem." data-size="line"> <a href="..\gems\grim-gem.md">Grim Gem</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_axe.png?raw=true" alt="Void Axe." data-size="line"> <a href="..\..\tools\axes\void-axe.md">Void Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_hoe.png?raw=true" alt="Void Hoe." data-size="line"> <a href="..\..\tools\hoes\void-hoe.md">Void Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_pickaxe.png?raw=true" alt="Void Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\void-pickaxe.md">Void Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_crossbow.png?raw=true" alt="Void Crossbow." data-size="line"> <a href="..\..\weapons\crossbow\void-crossbow.md">Void Crossbow</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_claymore.png?raw=true" alt="Void Claymore." data-size="line"> <a href="..\..\weapons\claymores\void-claymore.md">Void Claymore</a>
+
+  * <img src="undefined" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="Void Nugget." data-size="line"> <a href="..\nuggets\void-nugget.md">Void Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

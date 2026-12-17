@@ -48,4 +48,16 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralBlock.png?raw=true" alt="Block of Raw Astral." data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-astral.md">Block of Raw Astral</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true" alt="Astral Ingot." data-size="line"> <a href="..\ingots\astral-ingot.md">Astral Ingot</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

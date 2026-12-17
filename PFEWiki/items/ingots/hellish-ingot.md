@@ -100,4 +100,40 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hostile_mob_magnet.png?raw=true" alt="Hostile Mob Magnet." data-size="line"> <a href="..\..\tools\magnets\hostile-mob-magnet.md">Hostile Mob Magnet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishDrain.png?raw=true" alt="Hellish Drain." data-size="line"> <a href="..\..\blocks\drains\hellish-drain.md">Hellish Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishTrapdoor.png?raw=true" alt="Hellish Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\hellish-trapdoor.md">Hellish Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBlock.png?raw=true" alt="Block of Hellish." data-size="line"> <a href="..\..\blocks\ore-blocks\hellish-block.md">Block of Hellish</a>
+
+  * <img src="https://minecraft.wiki/images/Sponge_JE3_BE3.png?ded7d" alt="Sponge." data-size="line"> <a href="https://minecraft.wiki/w/Sponge">Sponge</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/blaze_gem.png?raw=true" alt="Blaze Gem." data-size="line"> <a href="..\gems\blaze-gem.md">Blaze Gem</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_axe.png?raw=true" alt="Hellish Axe." data-size="line"> <a href="..\..\tools\axes\hellish-axe.md">Hellish Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_hoe.png?raw=true" alt="Hellish Hoe." data-size="line"> <a href="..\..\tools\hoes\hellish-hoe.md">Hellish Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_pickaxe.png?raw=true" alt="Hellish Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\hellish-pickaxe.md">Hellish Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_crossbow.png?raw=true" alt="Hellish Crossbow." data-size="line"> <a href="..\..\weapons\crossbow\hellish-crossbow.md">Hellish Crossbow</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_claymore.png?raw=true" alt="Hellish Claymore." data-size="line"> <a href="..\..\weapons\claymores\hellish-claymore.md">Hellish Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_scythe.png?raw=true" alt="Hellish Scythe." data-size="line"> <a href="..\..\weapons\scythes\hellish-scythe.md">Hellish Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_sword.png?raw=true" alt="Hellish Sword." data-size="line"> <a href="..\..\weapons\swords\hellish-sword.md">Hellish Sword</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_nugget.png?raw=true" alt="Hellish Nugget." data-size="line"> <a href="..\nuggets\hellish-nugget.md">Hellish Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -51,4 +51,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxy.png?raw=true" alt="Cut Galaxy." data-size="line"> <a href="..\cut-blocks\cut-galaxy.md">Cut Galaxy</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGalaxyStairs.png?raw=true" alt="Cut Galaxy Stairs." data-size="line"> <a href="..\stairs\cut-galaxy-stairs.md">Cut Galaxy Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricksSlab.png?raw=true" alt="Galaxy Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\galaxy-brick-slab.md">Galaxy Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricks.png?raw=true" alt="Galaxy Bricks." data-size="line"> <a href="..\bricks\galaxy-bricks.md">Galaxy Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBrickStairs.png?raw=true" alt="Galaxy Brick Stairs." data-size="line"> <a href="..\stairs\galaxy-brick-stairs.md">Galaxy Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyTrapdoor.png?raw=true" alt="Galaxy Trapdoor." data-size="line"> <a href="..\trapdoors\galaxy-trapdoor.md">Galaxy Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_haxel.png?raw=true" alt="Galaxy Haxel." data-size="line"> <a href="..\..\tools\haxel\galaxy-haxel.md">Galaxy Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_upgrader.png?raw=true" alt="Galaxy Upgrader." data-size="line"> <a href="..\..\tools\upgraders\galaxy-upgrader.md">Galaxy Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_claymore.png?raw=true" alt="Galaxy Claymore." data-size="line"> <a href="..\..\weapons\claymores\galaxy-claymore.md">Galaxy Claymore</a>
+
+  * <img src="undefined" alt="Galactic Scythe." data-size="line"> <a href="..\..\weapons\scythes\galaxy-scythe.md">Galactic Scythe</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -84,4 +84,76 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_ingot.png?raw=true" alt="Medic Ingot." data-size="line"> <a href="medic-ingot.md">Medic Ingot</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_knightling.png?raw=true" alt="Knightling Spawn Egg." data-size="line"> <a href="">Knightling Spawn Egg</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_scrapper.png?raw=true" alt="Scrapper Spawn Egg." data-size="line"> <a href="">Scrapper Spawn Egg</a>
+
+  * <img src="undefined" alt="Calendar." data-size="line"> <a href="..\..\configs-uis-events\calendar.md">Calendar</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_magnet.png?raw=true" alt="Item Magnet." data-size="line"> <a href="..\..\tools\magnets\item-magnet.md">Item Magnet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/pocket_knife.png?raw=true" alt="Pocket Knife." data-size="line"> <a href="..\..\weapons\swords\pocket-knife.md">Pocket Knife</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_boots.png?raw=true" alt="Cobalt Boots." data-size="line"> <a href="..\..\armor\boots\cobalt-boots.md">Cobalt Boots</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_chestplate.png?raw=true" alt="Cobalt Chestplate." data-size="line"> <a href="">Cobalt Chestplate</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_helmet.png?raw=true" alt="Cobalt Helmet." data-size="line"> <a href="..\..\armor\helmets\cobalt-helmet.md">Cobalt Helmet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_leggings.png?raw=true" alt="Cobalt Leggings." data-size="line"> <a href="">Cobalt Leggings</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/miner_helmet.png?raw=true" alt="Miner Helmet." data-size="line"> <a href="..\..\armor\miner-helmet.md">Miner Helmet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockBreaker.png?raw=true" alt="Block Breaker." data-size="line"> <a href="..\..\blocks\automation\block-breaker.md">Block Breaker</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Dirter.png?raw=true" alt="Dirter." data-size="line"> <a href="..\..\blocks\automation\dirter.md">Dirter</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Duster.png?raw=true" alt="Duster." data-size="line"> <a href="..\..\blocks\automation\duster.md">Duster</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Fisher.png?raw=true" alt="Fisher." data-size="line"> <a href="..\..\blocks\automation\fisher.md">Fisher</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBlock.png?raw=true" alt="Block of Cobalt." data-size="line"> <a href="..\..\blocks\ore-blocks\cobalt-block.md">Block of Cobalt</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltDrain.png?raw=true" alt="Cobalt Drain." data-size="line"> <a href="..\..\blocks\drains\cobalt-drain.md">Cobalt Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltGlass.png?raw=true" alt="Cobalt Glass." data-size="line"> <a href="..\..\blocks\glass\cobalt-glass.md">Cobalt Glass</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltTrapdoor.png?raw=true" alt="Cobalt Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\cobalt-trapdoor.md">Cobalt Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Upgrader.png?raw=true" alt="Upgrader." data-size="line"> <a href="..\..\blocks\crafters\upgrader.md">Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/capacity_core.png?raw=true" alt="Capacity Core." data-size="line"> <a href="..\cores\capacity-core.md">Capacity Core</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/magnet_core.png?raw=true" alt="Magnet Core." data-size="line"> <a href="..\cores\magnet-core.md">Magnet Core</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/electric_component.png?raw=true" alt="Electric Component." data-size="line"> <a href="..\crafting-components\electric-component.md">Electric Component</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="GPS Module." data-size="line"> <a href="..\crafting-components\gps-module.md">GPS Module</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_manipulator.png?raw=true" alt="Item Manipulator." data-size="line"> <a href="..\crafting-components\item-manipulator.md">Item Manipulator</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_axe.png?raw=true" alt="Cobalt Axe." data-size="line"> <a href="..\..\tools\axes\cobalt-axe.md">Cobalt Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_hoe.png?raw=true" alt="Cobalt Hoe." data-size="line"> <a href="..\..\tools\hoes\cobalt-hoe.md">Cobalt Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_pickaxe.png?raw=true" alt="Cobalt Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\cobalt-pickaxe.md">Cobalt Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_battleaxe.png?raw=true" alt="Cobalt Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\cobalt-battlaxe.md">Cobalt Battleaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_crossbow.png?raw=true" alt="Cobalt Crossbow." data-size="line"> <a href="..\..\weapons\crossbow\cobalt-crossbow.md">Cobalt Crossbow</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_claymore.png?raw=true" alt="Cobalt Claymore." data-size="line"> <a href="..\..\weapons\claymores\cobalt-claymore.md">Cobalt Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_nugget.png?raw=true" alt="Cobalt Nugget." data-size="line"> <a href="..\nuggets\cobalt-nugget.md">Cobalt Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

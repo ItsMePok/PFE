@@ -74,4 +74,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidSlab.png?raw=true" alt="Raw Void Slab." data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-void-slab.md">Raw Void Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBlock.png?raw=true" alt="Block of Void." data-size="line"> <a href="..\ore-blocks\void-block.md">Block of Void</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawVoidStairs.png?raw=true" alt="Raw Void Stairs." data-size="line"> <a href="..\stairs\raw-void-stairs.md">Raw Void Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

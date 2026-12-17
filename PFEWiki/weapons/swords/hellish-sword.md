@@ -64,4 +64,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_ingot.png?raw=true" alt="Hellish Ingot." data-size="line"> <a href="..\..\items\ingots\hellish-ingot.md">Hellish Ingot</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicAllayConduit.png?raw=true" alt="Demonic Allay Conduit." data-size="line"> <a href="..\..\blocks\automation\demonic-allay-conduit.md">Demonic Allay Conduit</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_sword.png?raw=true" alt="Demonic Sword." data-size="line"> <a href="demonic-sword.md">Demonic Sword</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -48,4 +48,26 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/night_vision_goggles.png?raw=true" alt="Night Vision Goggles." data-size="line"> <a href="..\..\armor\cosmetics\offhand-cosmetics\night-vision-goggles.md">Night Vision Goggles</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="Panic Button." data-size="line"> <a href="..\..\tools\misc\panic-button.md">Panic Button</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/sundial.png?raw=true" alt="Sundial." data-size="line"> <a href="..\..\tools\misc\sundial.md">Sundial</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/miner_helmet.png?raw=true" alt="Miner Helmet." data-size="line"> <a href="..\..\armor\miner-helmet.md">Miner Helmet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Barometer.png?raw=true" alt="Barometer." data-size="line"> <a href="..\..\blocks\automation\barometer.md">Barometer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChargedCobaltBlock.png?raw=true" alt="Charged Cobalt Block." data-size="line"> <a href="..\..\blocks\misc\charged-cobalt-block.md">Charged Cobalt Block</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_manipulator.png?raw=true" alt="Item Manipulator." data-size="line"> <a href="item-manipulator.md">Item Manipulator</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

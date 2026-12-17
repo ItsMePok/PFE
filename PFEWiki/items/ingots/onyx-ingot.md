@@ -84,4 +84,48 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DyeUnmixer.png?raw=true" alt="Dye Unmixer." data-size="line"> <a href="..\..\blocks\crafters\dye-unmixer.md">Dye Unmixer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_ingot.png?raw=true" alt="Death Ingot." data-size="line"> <a href="death-ingot.md">Death Ingot</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_scrapper.png?raw=true" alt="Scrapper Spawn Egg." data-size="line"> <a href="">Scrapper Spawn Egg</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/FlashFreezer.png?raw=true" alt="Flash Freezer." data-size="line"> <a href="..\..\blocks\automation\flash-freezer.md">Flash Freezer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SpellCrafter.png?raw=true" alt="Spell Crafter." data-size="line"> <a href="..\..\blocks\crafters\spell-crafter.md">Spell Crafter</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="Block of Onyx." data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-onyx.md">Block of Onyx</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxDrain.png?raw=true" alt="Onyx Drain." data-size="line"> <a href="..\..\blocks\drains\onyx-drain.md">Onyx Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxTrapdoor.png?raw=true" alt="Onyx Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\onyx-trapdoor.md">Onyx Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/capacity_core.png?raw=true" alt="Capacity Core." data-size="line"> <a href="..\cores\capacity-core.md">Capacity Core</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/dragon_gem.png?raw=true" alt="Dragon Gem." data-size="line"> <a href="..\gems\dragon-gem.md">Dragon Gem</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/kapow_gem.png?raw=true" alt="Kapow Gem." data-size="line"> <a href="..\gems\kapow-gem.md">Kapow Gem</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_axe.png?raw=true" alt="Onyx Axe." data-size="line"> <a href="..\..\tools\axes\onyx-axe.md">Onyx Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_hoe.png?raw=true" alt="Onyx Hoe." data-size="line"> <a href="..\..\tools\hoes\onyx-hoe.md">Onyx Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_pickaxe.png?raw=true" alt="Onyx Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\onyx-pickaxe.md">Onyx Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_claymore.png?raw=true" alt="Onyx Claymore." data-size="line"> <a href="..\..\weapons\claymores\onyx-claymore.md">Onyx Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_scythe.png?raw=true" alt="Onyx Scythe." data-size="line"> <a href="..\..\weapons\scythes\onyx-scythe.md">Onyx Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_sword.png?raw=true" alt="Onyx Sword." data-size="line"> <a href="..\..\weapons\swords\onyx-sword.md">Onyx Sword</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_nugget.png?raw=true" alt="Onyx Nugget." data-size="line"> <a href="..\nuggets\onyx-nugget.md">Onyx Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -6,6 +6,7 @@ import { GetDisplayNameByIdentifier, GetImageLink } from "./common.ts";
 import {
 	MakeIdentifierSection,
 	MakePFECustomRecipesSection,
+	MakeUsedInSection,
 } from "./pageMaking/commonComponents.ts";
 import {
 	MakeArmor,
@@ -38,7 +39,6 @@ let indexFile: IndexFile = {
 let indexStr = readFileSync("./WikiAutomation/index.json", {
 	encoding: "utf8",
 });
-console.warn(indexStr);
 if (indexStr.includes(`index: [`)) {
 	indexFile = JSON.parse(indexStr);
 }
@@ -49,7 +49,8 @@ AddRecipesToIndex(indexFile as IndexFile);
 AddWikiPageToIndex(indexFile as IndexFile);
 AddBlockLootTableToIndexItem(indexFile as IndexFile);
 AddUsedInRecipesToIndex(indexFile as IndexFile);
-writeFileSync("WikiAutomation/index.json", JSON.stringify(indexFile)); /*
+writeFileSync("WikiAutomation/index.json", JSON.stringify(indexFile));
+/*
 FILE STRUCTURE:
 ---
 description: Last updated to match vX.XX.XX
@@ -63,13 +64,13 @@ COMPONENTS
 
 */
 
-for (let data of indexFile.index) {
-	const item = data as unknown as IndexItem;
+for (let item of indexFile.index) {
 	if (!item.wiki_page) {
 		continue;
 	}
 	//if (item.run == false) continue;
 	const FILE_LOCATION = `${item.wiki_page}`;
+	//console.warn(FILE_LOCATION);
 	let file = ``;
 
 	//Make Page Description:
@@ -119,9 +120,12 @@ for (let data of indexFile.index) {
 
 	//Make Custom Recies Section:
 	file = MakePFECustomRecipesSection(file, item);
+
 	//Make Obtaining:
 	file = MakeObtainingSection(file, item);
 
+	//Make Used in Section:
+	file = MakeUsedInSection(file, item);
 	//Add automated disclaimer:
 	file = `${file}\nThis page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool\n`;
 	//Write File:

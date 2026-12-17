@@ -64,4 +64,16 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_haxel.png?raw=true" alt="Hellish Haxel." data-size="line"> <a href="hellish-haxel.md">Hellish Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_haxel.png?raw=true" alt="Holy Haxel." data-size="line"> <a href="holy-haxel.md">Holy Haxel</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -51,4 +51,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedic.png?raw=true" alt="Cut Medic." data-size="line"> <a href="..\cut-blocks\cut-medic.md">Cut Medic</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicStairs.png?raw=true" alt="Cut Medic Stairs." data-size="line"> <a href="..\stairs\cut-medic-stairs.md">Cut Medic Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricksSlab.png?raw=true" alt="Medic Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\medic-brick-slab.md">Medic Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="Medic Bricks." data-size="line"> <a href="..\bricks\medic-bricks.md">Medic Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBrickStairs.png?raw=true" alt="Medic Brick Stairs." data-size="line"> <a href="..\stairs\medic-brick-stairs.md">Medic Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicTrapdoor.png?raw=true" alt="Medic Trapdoor." data-size="line"> <a href="..\trapdoors\medic-trapdoor.md">Medic Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_haxel.png?raw=true" alt="Medic Haxel." data-size="line"> <a href="..\..\tools\haxel\medic-haxel.md">Medic Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_claymore.png?raw=true" alt="Medic Claymore." data-size="line"> <a href="..\..\weapons\claymores\medic-claymore.md">Medic Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_scythe.png?raw=true" alt="Medic Scythe." data-size="line"> <a href="..\..\weapons\scythes\medic-scythe.md">Medic Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_helmet.png?raw=true" alt="Gluttony Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\gluttony-robe-helmet.md">Gluttony Robe Helmet</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

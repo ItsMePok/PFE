@@ -81,4 +81,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBrickWall.png?raw=true" alt="Shade Brick Wall." data-size="line"> <a href="..\walls\shade-brick-wall.md">Shade Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedShadeBricks.png?raw=true" alt="Cracked Shade Bricks." data-size="line"> <a href="cracked-shade-bricks.md">Cracked Shade Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBricksSlab.png?raw=true" alt="Shade Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\shade-brick-slab.md">Shade Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBrickStairs.png?raw=true" alt="Shade Brick Stairs." data-size="line"> <a href="..\stairs\shade-brick-stairs.md">Shade Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

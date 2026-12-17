@@ -51,4 +51,38 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_furnace_golem.png?raw=true" alt="ERROR (poke_pfe:spawn_furnace_golem)." data-size="line"> <a href="">ERROR (poke_pfe:spawn_furnace_golem)</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/player_magnet.png?raw=true" alt="Player Magnet." data-size="line"> <a href="..\..\tools\magnets\player-magnet.md">Player Magnet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodly.png?raw=true" alt="Cut Godly." data-size="line"> <a href="..\cut-blocks\cut-godly.md">Cut Godly</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutGodlyStairs.png?raw=true" alt="Cut Godly Stairs." data-size="line"> <a href="..\stairs\cut-godly-stairs.md">Cut Godly Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricksSlab.png?raw=true" alt="Godly Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\godly-brick-slab.md">Godly Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricks.png?raw=true" alt="Godly Bricks." data-size="line"> <a href="..\bricks\godly-bricks.md">Godly Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBrickStairs.png?raw=true" alt="Godly Brick Stairs." data-size="line"> <a href="..\stairs\godly-brick-stairs.md">Godly Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyTrapdoor.png?raw=true" alt="Godly Trapdoor." data-size="line"> <a href="..\trapdoors\godly-trapdoor.md">Godly Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_haxel.png?raw=true" alt="Godly Haxel." data-size="line"> <a href="..\..\tools\haxel\godly-haxel.md">Godly Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_upgrader.png?raw=true" alt="Godly Upgrader." data-size="line"> <a href="..\..\tools\upgraders\godly-upgrader.md">Godly Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_claymore.png?raw=true" alt="Godly Claymore." data-size="line"> <a href="..\..\weapons\claymores\godly-claymore.md">Godly Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_scythe.png?raw=true" alt="Godly Scythe." data-size="line"> <a href="..\..\weapons\scythes\godly-scythe.md">Godly Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_helmet.png?raw=true" alt="Hasted Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\hasted-robe-helmet.md">Hasted Robe Helmet</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

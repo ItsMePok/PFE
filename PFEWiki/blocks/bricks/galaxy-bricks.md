@@ -81,4 +81,18 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBrickWall.png?raw=true" alt="Galaxy Brick Wall." data-size="line"> <a href="..\walls\galaxy-brick-wall.md">Galaxy Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBricksSlab.png?raw=true" alt="Galaxy Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\galaxy-brick-slab.md">Galaxy Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBrickStairs.png?raw=true" alt="Galaxy Brick Stairs." data-size="line"> <a href="..\stairs\galaxy-brick-stairs.md">Galaxy Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

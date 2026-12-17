@@ -51,4 +51,40 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_listener.png?raw=true" alt="Listener Spawn Egg." data-size="line"> <a href="">Listener Spawn Egg</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_magnet.png?raw=true" alt="Nebula Magnet." data-size="line"> <a href="..\..\tools\magnets\nebula-magnet.md">Nebula Magnet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebula.png?raw=true" alt="Cut Nebula." data-size="line"> <a href="..\cut-blocks\cut-nebula.md">Cut Nebula</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaStairs.png?raw=true" alt="Cut Nebula Stairs." data-size="line"> <a href="..\stairs\cut-nebula-stairs.md">Cut Nebula Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricksSlab.png?raw=true" alt="Nebula Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\nebula-brick-slab.md">Nebula Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="Nebula Bricks." data-size="line"> <a href="..\bricks\nebula-bricks.md">Nebula Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBrickStairs.png?raw=true" alt="Nebula Brick Stairs." data-size="line"> <a href="..\stairs\nebula-brick-stairs.md">Nebula Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaTrapdoor.png?raw=true" alt="Nebula Trapdoor." data-size="line"> <a href="..\trapdoors\nebula-trapdoor.md">Nebula Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="Nebula Core." data-size="line"> <a href="..\..\items\cores\nebula-core.md">Nebula Core</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_axe.png?raw=true" alt="Nebula Axe." data-size="line"> <a href="..\..\tools\axes\nebula-logger.md">Nebula Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_haxel.png?raw=true" alt="Nebula Haxel." data-size="line"> <a href="..\..\tools\haxel\nebula-haxel.md">Nebula Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_upgrader.png?raw=true" alt="Nebula Upgrader." data-size="line"> <a href="..\..\tools\upgraders\nebula-upgrader.md">Nebula Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_claymore.png?raw=true" alt="Nebula Claymore." data-size="line"> <a href="..\..\weapons\claymores\nebula-claymore.md">Nebula Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_scythe.png?raw=true" alt="Nebula Scythe." data-size="line"> <a href="..\..\weapons\scythes\nebula-scythe.md">Nebula Scythe</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

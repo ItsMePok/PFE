@@ -51,4 +51,42 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_the_logger.png?raw=true" alt="The Logger Spawn Egg." data-size="line"> <a href="">The Logger Spawn Egg</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltSlab.png?raw=true" alt="Chiseled Cobalt Slab." data-size="line"> <a href="..\slabs\misc-slabs\chiseled-cobalt-slab.md">Chiseled Cobalt Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltStairs.png?raw=true" alt="Chiseled Cobalt Stairs." data-size="line"> <a href="..\stairs\chiseled-cobalt-stairs.md">Chiseled Cobalt Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobalt.png?raw=true" alt="Chiseled Cobalt." data-size="line"> <a href="..\misc\chiseled-cobalt.md">Chiseled Cobalt</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="Cobalt Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\cobalt-brick-slab.md">Cobalt Bricks Slab</a>
+
+  * <img src="undefined" alt="Cobalt Bricks." data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="Cobalt Brick Stairs." data-size="line"> <a href="..\stairs\cobalt-brick-stairs.md">Cobalt Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltTrapdoor.png?raw=true" alt="Cobalt Trapdoor." data-size="line"> <a href="..\trapdoors\cobalt-trapdoor.md">Cobalt Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobalt.png?raw=true" alt="Cut Cobalt." data-size="line"> <a href="..\cut-blocks\cut-cobalt.md">Cut Cobalt</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobaltStairs.png?raw=true" alt="Cut Cobalt Stairs." data-size="line"> <a href="..\stairs\cut-cobalt-stairs.md">Cut Cobalt Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_haxel.png?raw=true" alt="Cobalt Haxel." data-size="line"> <a href="..\..\tools\haxel\cobalt-haxel.md">Cobalt Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_upgrader.png?raw=true" alt="Cobalt Upgrader." data-size="line"> <a href="..\..\tools\upgraders\cobalt-upgrader.md">Cobalt Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_battleaxe.png?raw=true" alt="Cobalt Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\cobalt-battlaxe.md">Cobalt Battleaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_claymore.png?raw=true" alt="Cobalt Claymore." data-size="line"> <a href="..\..\weapons\claymores\cobalt-claymore.md">Cobalt Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_scythe.png?raw=true" alt="Cobalt Scythe." data-size="line"> <a href="..\..\weapons\scythes\cobalt-scythe.md">Cobalt Scythe</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

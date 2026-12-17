@@ -60,4 +60,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BlockBreaker.png?raw=true" alt="Block Breaker." data-size="line"> <a href="..\..\blocks\automation\block-breaker.md">Block Breaker</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_haxel.png?raw=true" alt="Cobalt Haxel." data-size="line"> <a href="cobalt-haxel.md">Cobalt Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/golden_haxel.png?raw=true" alt="Golden Haxel." data-size="line"> <a href="gold-haxel.md">Golden Haxel</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

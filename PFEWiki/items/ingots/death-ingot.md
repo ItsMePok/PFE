@@ -100,4 +100,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/jackhammer.png?raw=true" alt="Jackhammer." data-size="line"> <a href="..\..\tools\misc\jackhammer.md">Jackhammer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBlock.png?raw=true" alt="Block of Death." data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-death.md">Block of Death</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathDrain.png?raw=true" alt="Death Drain." data-size="line"> <a href="..\..\blocks\drains\death-drain.md">Death Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathTrapdoor.png?raw=true" alt="Death Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\death-trapdoor.md">Death Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_axe.png?raw=true" alt="Death Axe." data-size="line"> <a href="..\..\tools\axes\death-axe.md">Death Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_hoe.png?raw=true" alt="Death Hoe." data-size="line"> <a href="..\..\tools\hoes\death-hoe.md">Death Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_pickaxe.png?raw=true" alt="Death Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\death-pickaxe.md">Death Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_claymore.png?raw=true" alt="Death Claymore." data-size="line"> <a href="..\..\weapons\claymores\death-claymore.md">Death Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_sword.png?raw=true" alt="Death Sword." data-size="line"> <a href="..\..\weapons\swords\death-sword.md">Death Sword</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_nugget.png?raw=true" alt="Death Nugget." data-size="line"> <a href="..\nuggets\death-nugget.md">Death Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

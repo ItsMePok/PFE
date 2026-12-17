@@ -42,4 +42,40 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_axe.png?raw=true" alt="Molten Axe." data-size="line"> <a href="..\..\tools\axes\molten-axe.md">Molten Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_axe.png?raw=true" alt="Void Axe." data-size="line"> <a href="..\..\tools\axes\void-axe.md">Void Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_haxel.png?raw=true" alt="Hellish Haxel." data-size="line"> <a href="..\..\tools\haxel\hellish-haxel.md">Hellish Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_pickaxe.png?raw=true" alt="Molten Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\molten-pickaxe.md">Molten Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_pickaxe.png?raw=true" alt="Void Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\void-pickaxe.md">Void Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_claymore.png?raw=true" alt="Death Claymore." data-size="line"> <a href="..\..\weapons\claymores\death-claymore.md">Death Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_claymore.png?raw=true" alt="Demonic Claymore." data-size="line"> <a href="..\..\weapons\claymores\demonic-claymore.md">Demonic Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_claymore.png?raw=true" alt="Hellish Claymore." data-size="line"> <a href="..\..\weapons\claymores\hellish-claymore.md">Hellish Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_claymore.png?raw=true" alt="Molten Claymore." data-size="line"> <a href="..\..\weapons\claymores\molten-claymore.md">Molten Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_claymore.png?raw=true" alt="Void Claymore." data-size="line"> <a href="..\..\weapons\claymores\void-claymore.md">Void Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_scythe.png?raw=true" alt="Demonic Scythe." data-size="line"> <a href="..\..\weapons\scythes\demonic-scythe.md">Demonic Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ember_scythe.png?raw=true" alt="Molten Scythe." data-size="line"> <a href="..\..\weapons\scythes\molten-scythe.md">Molten Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_sword.png?raw=true" alt="Death Sword." data-size="line"> <a href="..\..\weapons\swords\death-sword.md">Death Sword</a>
+
+  * <img src="undefined" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

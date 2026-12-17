@@ -79,4 +79,22 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Barometer.png?raw=true" alt="Barometer." data-size="line"> <a href="..\automation\barometer.md">Barometer</a>
+
+  * <img src="undefined" alt="Cobalt Bricks." data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
+
+  * <img src="undefined" alt="Cobalt Bulb." data-size="line"> <a href="..\bulbs\cobalt-bulb.md">Cobalt Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobaltSlab.png?raw=true" alt="Cut Cobalt Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-cobalt-slab.md">Cut Cobalt Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobaltStairs.png?raw=true" alt="Cut Cobalt Stairs." data-size="line"> <a href="..\stairs\cut-cobalt-stairs.md">Cut Cobalt Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

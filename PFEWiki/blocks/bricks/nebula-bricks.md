@@ -81,4 +81,18 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBrickWall.png?raw=true" alt="Nebula Brick Wall." data-size="line"> <a href="..\walls\nebula-brick-wall.md">Nebula Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricksSlab.png?raw=true" alt="Nebula Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\nebula-brick-slab.md">Nebula Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBrickStairs.png?raw=true" alt="Nebula Brick Stairs." data-size="line"> <a href="..\stairs\nebula-brick-stairs.md">Nebula Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

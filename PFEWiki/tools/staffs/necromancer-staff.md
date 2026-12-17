@@ -20,4 +20,18 @@ description: Last updated to match v1.3.06
   * Min: <mark style="color:yellow;">30%</mark>
   * Max <mark style="color:yellow;">100%</mark>
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_scrapper.png?raw=true" alt="Scrapper Spawn Egg." data-size="line"> <a href="">Scrapper Spawn Egg</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/purifier.png?raw=true" alt="Purifier." data-size="line"> <a href="purifier.md">Purifier</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/zombifier.png?raw=true" alt="Zombifier." data-size="line"> <a href="zombifier.md">Zombifier</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

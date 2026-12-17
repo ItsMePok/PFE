@@ -35,4 +35,14 @@ description: Last updated to match v1.3.06
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="undefined" alt="Cracked Cobalt Bricks Slab." data-size="line"> <a href="..\slabs\misc-slabs\cracked-cobalt-brick-slab.md">Cracked Cobalt Bricks Slab</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

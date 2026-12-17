@@ -81,4 +81,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBrickWall.png?raw=true" alt="Death Brick Wall." data-size="line"> <a href="..\walls\death-brick-wall.md">Death Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedDeathBricks.png?raw=true" alt="Cracked Death Bricks." data-size="line"> <a href="cracked-death-bricks.md">Cracked Death Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricksSlab.png?raw=true" alt="Death Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\death-brick-slab.md">Death Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBrickStairs.png?raw=true" alt="Death Brick Stairs." data-size="line"> <a href="..\stairs\death-brick-stairs.md">Death Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

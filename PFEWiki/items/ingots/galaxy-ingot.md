@@ -84,4 +84,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="undefined" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="Block of Galaxy." data-size="line"> <a href="..\..\blocks\ore-blocks\galaxy-block.md">Block of Galaxy</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyDrain.png?raw=true" alt="Galaxy Drain." data-size="line"> <a href="..\..\blocks\drains\galaxy-drain.md">Galaxy Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyTrapdoor.png?raw=true" alt="Galaxy Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\galaxy-trapdoor.md">Galaxy Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_axe.png?raw=true" alt="Galaxy Axe." data-size="line"> <a href="..\..\tools\axes\galaxy-axe.md">Galaxy Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_hoe.png?raw=true" alt="Galaxy Hoe." data-size="line"> <a href="..\..\tools\hoes\galaxy-hoe.md">Galaxy Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_pickaxe.png?raw=true" alt="Galaxy Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\galaxy-pickaxe.md">Galaxy Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_burstbow.png?raw=true" alt="Galaxy Burstbow." data-size="line"> <a href="..\..\weapons\burstbows\galaxy-burstbow.md">Galaxy Burstbow</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_claymore.png?raw=true" alt="Galaxy Claymore." data-size="line"> <a href="..\..\weapons\claymores\galaxy-claymore.md">Galaxy Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_nugget.png?raw=true" alt="Galaxy Nugget." data-size="line"> <a href="..\nuggets\galaxy-nugget.md">Galaxy Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

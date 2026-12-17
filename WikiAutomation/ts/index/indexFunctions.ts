@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 
 import {
 	FindItemByIdentifier,
@@ -109,8 +109,6 @@ function AddBlockLootTableToIndexItem(INDEX: IndexFile) {
 				}
 			}
 		}
-
-		//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 	}
 }
 
@@ -140,7 +138,6 @@ function AddWikiPageToIndex(INDEX: IndexFile) {
 			);
 		}
 	}
-	//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 }
 
 function AddBlocksToIndex(INDEX: IndexFile) {
@@ -175,8 +172,6 @@ function AddBlocksToIndex(INDEX: IndexFile) {
 			});
 			INDEX.index.with(pos, indexItem);
 		}
-
-		//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 	}
 }
 
@@ -212,8 +207,6 @@ function AddItemsToIndex(INDEX: IndexFile) {
 			});
 			INDEX.index.with(pos, indexItem);
 		}
-
-		//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 	}
 }
 
@@ -327,7 +320,6 @@ function AddRecipesToIndex(INDEX: IndexFile) {
 				}
 			}
 		}
-		//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 	}
 }
 
@@ -366,8 +358,6 @@ function AddUsedInRecipesToIndex(INDEX_FILE: IndexFile) {
 			index.index.with(POS, item);
 		}
 	}
-	// Write
-	//writeFileSync("WikiAutomation/index.json", JSON.stringify(index));
 }
 
 function GetResultingItemFromRecipe(RECIPE: BPRecipeFile) {

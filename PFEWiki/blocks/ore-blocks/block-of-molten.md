@@ -51,4 +51,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMolten.png?raw=true" alt="Cut Molten." data-size="line"> <a href="..\cut-blocks\cut-molten.md">Cut Molten</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenStairs.png?raw=true" alt="Cut Molten Stairs." data-size="line"> <a href="..\stairs\cut-molten-stairs.md">Cut Molten Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricksSlab.png?raw=true" alt="Molten Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\molten-brick-slab.md">Molten Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="Molten Bricks." data-size="line"> <a href="..\bricks\molten-bricks.md">Molten Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBrickStairs.png?raw=true" alt="Molten Brick Stairs." data-size="line"> <a href="..\stairs\molten-brick-stairs.md">Molten Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenTrapdoor.png?raw=true" alt="Molten Trapdoor." data-size="line"> <a href="..\trapdoors\molten-trapdoor.md">Molten Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_haxel.png?raw=true" alt="Molten Haxel." data-size="line"> <a href="..\..\tools\haxel\molten-haxel.md">Molten Haxel</a>
+
+  * <img src="undefined" alt="Molten Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\molten-battleaxe.md">Molten Battleaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_claymore.png?raw=true" alt="Molten Claymore." data-size="line"> <a href="..\..\weapons\claymores\molten-claymore.md">Molten Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ember_robe_helmet.png?raw=true" alt="Ember Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\ember-robe-helmet.md">Ember Robe Helmet</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

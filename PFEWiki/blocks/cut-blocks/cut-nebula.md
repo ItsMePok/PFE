@@ -79,4 +79,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBulb.png?raw=true" alt="Nebula Bulb." data-size="line"> <a href="..\bulbs\nebula-bulb.md">Nebula Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaStairs.png?raw=true" alt="Cut Nebula Stairs." data-size="line"> <a href="..\stairs\cut-nebula-stairs.md">Cut Nebula Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutNebulaSlab.png?raw=true" alt="Cut Nebula Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-nebula-slab.md">Cut Nebula Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBricks.png?raw=true" alt="Nebula Bricks." data-size="line"> <a href="..\bricks\nebula-bricks.md">Nebula Bricks</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

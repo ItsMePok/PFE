@@ -46,4 +46,52 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_axe.png?raw=true" alt="Demonic Axe." data-size="line"> <a href="..\..\tools\axes\demonic-axe.md">Demonic Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_axe.png?raw=true" alt="Godly Axe." data-size="line"> <a href="..\..\tools\axes\godly-axe.md">Godly Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_axe.png?raw=true" alt="Hellish Axe." data-size="line"> <a href="..\..\tools\axes\hellish-axe.md">Hellish Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_axe.png?raw=true" alt="Holy Axe." data-size="line"> <a href="..\..\tools\axes\holy-axe.md">Holy Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_axe.png?raw=true" alt="Radium Axe." data-size="line"> <a href="..\..\tools\axes\radium-axe.md">Radium Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_haxel.png?raw=true" alt="Cobalt Haxel." data-size="line"> <a href="..\..\tools\haxel\cobalt-haxel.md">Cobalt Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_haxel.png?raw=true" alt="Onyx Haxel." data-size="line"> <a href="..\..\tools\haxel\onyx-haxel.md">Onyx Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_pickaxe.png?raw=true" alt="Demonic Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\demonic-pickaxe.md">Demonic Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_pickaxe.png?raw=true" alt="Godly Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\godly-pickaxe.md">Godly Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hellish_pickaxe.png?raw=true" alt="Hellish Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\hellish-pickaxe.md">Hellish Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_pickaxe.png?raw=true" alt="Holy Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\holy-pickaxe.md">Holy Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_pickaxe.png?raw=true" alt="Radium Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\radium-pickaxe.md">Radium Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_battleaxe.png?raw=true" alt="Cobalt Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\cobalt-battlaxe.md">Cobalt Battleaxe</a>
+
+  * <img src="undefined" alt="Molten Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\molten-battleaxe.md">Molten Battleaxe</a>
+
+  * <img src="undefined" alt="Radium Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\radium-battlaxe.md">Radium Battleaxe</a>
+
+  * <img src="undefined" alt="Shade Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\shade-battlaxe.md">Shade Battleaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_claymore.png?raw=true" alt="Onyx Claymore." data-size="line"> <a href="..\..\weapons\claymores\onyx-claymore.md">Onyx Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_claymore.png?raw=true" alt="Radium Claymore." data-size="line"> <a href="..\..\weapons\claymores\radium-claymore.md">Radium Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_scythe.png?raw=true" alt="Cobalt Scythe." data-size="line"> <a href="..\..\weapons\scythes\cobalt-scythe.md">Cobalt Scythe</a>
+
+  * <img src="undefined" alt="Galactic Scythe." data-size="line"> <a href="..\..\weapons\scythes\galaxy-scythe.md">Galactic Scythe</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

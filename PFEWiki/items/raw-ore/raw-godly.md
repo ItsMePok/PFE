@@ -41,4 +41,16 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGodlyBlock.png?raw=true" alt="Block of Raw Godly." data-size="line"> <a href="..\..\blocks\raw-ore-blocks\block-of-raw-godly.md">Block of Raw Godly</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_ingot.png?raw=true" alt="Godly Ingot." data-size="line"> <a href="..\ingots\godly-ingot.md">Godly Ingot</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

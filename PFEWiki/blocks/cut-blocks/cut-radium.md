@@ -79,4 +79,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBulb.png?raw=true" alt="Radium Bulb." data-size="line"> <a href="..\bulbs\radium-bulb.md">Radium Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadiumStairs.png?raw=true" alt="Cut Radium Stairs." data-size="line"> <a href="..\stairs\cut-radium-stairs.md">Cut Radium Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadiumSlab.png?raw=true" alt="Cut Radium Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-radium-slab.md">Cut Radium Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBricks.png?raw=true" alt="Radium Bricks." data-size="line"> <a href="..\bricks\radium-bricks.md">Radium Bricks</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

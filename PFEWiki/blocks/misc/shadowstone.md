@@ -35,4 +35,26 @@ description: Last updated to match v1.3.06
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstoneStairs.png?raw=true" alt="Cobbled Shadowstone Stairs." data-size="line"> <a href="..\stairs\cobbled-shadowstone-stairs.md">Cobbled Shadowstone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstoneStairs.png?raw=true" alt="Polished Shadowstone Stairs." data-size="line"> <a href="..\stairs\polished-shadowstone-stairs.md">Polished Shadowstone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstone.png?raw=true" alt="Polished Shadowstone." data-size="line"> <a href="polished-shadowstone.md">Polished Shadowstone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstoneSlab.png?raw=true" alt="Polished Shadowstone Slab." data-size="line"> <a href="..\slabs\misc-slabs\polished-shadowstone-slab.md">Polished Shadowstone Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadowstoneStairs.png?raw=true" alt="Shadowstone Stairs." data-size="line"> <a href="..\stairs\shadowstone-stairs.md">Shadowstone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadowstoneSlab.png?raw=true" alt="Shadowstone Slab." data-size="line"> <a href="..\slabs\misc-slabs\shadowstone-slab.md">Shadowstone Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadowstoneWall.png?raw=true" alt="Shadowstone Wall." data-size="line"> <a href="..\walls\shadowstone-wall.md">Shadowstone Wall</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

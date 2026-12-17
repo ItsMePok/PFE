@@ -42,4 +42,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_axe.png?raw=true" alt="Galaxy Axe." data-size="line"> <a href="..\..\tools\axes\galaxy-axe.md">Galaxy Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_axe.png?raw=true" alt="Medic Axe." data-size="line"> <a href="..\..\tools\axes\medic-axe.md">Medic Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_haxel.png?raw=true" alt="Holy Haxel." data-size="line"> <a href="..\..\tools\haxel\holy-haxel.md">Holy Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_pickaxe.png?raw=true" alt="Galaxy Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\galaxy-pickaxe.md">Galaxy Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_pickaxe.png?raw=true" alt="Medic Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\medic-pickaxe.md">Medic Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_claymore.png?raw=true" alt="Astral Claymore." data-size="line"> <a href="..\..\weapons\claymores\astral-claymore.md">Astral Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_claymore.png?raw=true" alt="Galaxy Claymore." data-size="line"> <a href="..\..\weapons\claymores\galaxy-claymore.md">Galaxy Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_claymore.png?raw=true" alt="Godly Claymore." data-size="line"> <a href="..\..\weapons\claymores\godly-claymore.md">Godly Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_claymore.png?raw=true" alt="Holy Claymore." data-size="line"> <a href="..\..\weapons\claymores\holy-claymore.md">Holy Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_claymore.png?raw=true" alt="Medic Claymore." data-size="line"> <a href="..\..\weapons\claymores\medic-claymore.md">Medic Claymore</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -48,4 +48,22 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/waypoint_menu.png?raw=true" alt="Waypoint Menu." data-size="line"> <a href="..\misc\waypoint-menu.md">Waypoint Menu</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Dirter.png?raw=true" alt="Dirter." data-size="line"> <a href="..\..\blocks\automation\dirter.md">Dirter</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Duster.png?raw=true" alt="Duster." data-size="line"> <a href="..\..\blocks\automation\duster.md">Duster</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/receiver.png?raw=true" alt="Receiver." data-size="line"> <a href="receiver.md">Receiver</a>
+
+  * <img src="undefined" alt="Gravity Gem." data-size="line"> <a href="..\gems\gravity-gem.md">Gravity Gem</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

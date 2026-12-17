@@ -51,4 +51,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyx.png?raw=true" alt="Cut Onyx." data-size="line"> <a href="..\cut-blocks\cut-onyx.md">Cut Onyx</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxStairs.png?raw=true" alt="Cut Onyx Stairs." data-size="line"> <a href="..\stairs\cut-onyx-stairs.md">Cut Onyx Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricksSlab.png?raw=true" alt="Onyx Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\onyx-brick-slab.md">Onyx Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="Onyx Bricks." data-size="line"> <a href="..\bricks\onyx-bricks.md">Onyx Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBrickStairs.png?raw=true" alt="Onyx Brick Stairs." data-size="line"> <a href="..\stairs\onyx-brick-stairs.md">Onyx Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxTrapdoor.png?raw=true" alt="Onyx Trapdoor." data-size="line"> <a href="..\trapdoors\onyx-trapdoor.md">Onyx Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_haxel.png?raw=true" alt="Onyx Haxel." data-size="line"> <a href="..\..\tools\haxel\onyx-haxel.md">Onyx Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_upgrader.png?raw=true" alt="Onyx Upgrader." data-size="line"> <a href="..\..\tools\upgraders\onyx-upgrader.md">Onyx Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_claymore.png?raw=true" alt="Onyx Claymore." data-size="line"> <a href="..\..\weapons\claymores\onyx-claymore.md">Onyx Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_scythe.png?raw=true" alt="Onyx Scythe." data-size="line"> <a href="..\..\weapons\scythes\onyx-scythe.md">Onyx Scythe</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

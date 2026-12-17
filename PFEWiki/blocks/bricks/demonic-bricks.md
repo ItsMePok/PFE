@@ -81,4 +81,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBrickWall.png?raw=true" alt="Demonic Brick Wall." data-size="line"> <a href="..\walls\demonic-brick-wall.md">Demonic Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedDemonicBricks.png?raw=true" alt="Cracked Demonic Bricks." data-size="line"> <a href="cracked-demonic-bricks.md">Cracked Demonic Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBricksSlab.png?raw=true" alt="Demonic Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\demonic-brick-slab.md">Demonic Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBrickStairs.png?raw=true" alt="Demonic Brick Stairs." data-size="line"> <a href="..\stairs\demonic-brick-stairs.md">Demonic Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

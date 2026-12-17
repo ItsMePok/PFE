@@ -56,4 +56,18 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChargedCobaltBlock.png?raw=true" alt="Charged Cobalt Block." data-size="line"> <a href="charged-cobalt-block.md">Charged Cobalt Block</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltSlab.png?raw=true" alt="Chiseled Cobalt Slab." data-size="line"> <a href="..\slabs\misc-slabs\chiseled-cobalt-slab.md">Chiseled Cobalt Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledCobaltStairs.png?raw=true" alt="Chiseled Cobalt Stairs." data-size="line"> <a href="..\stairs\chiseled-cobalt-stairs.md">Chiseled Cobalt Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

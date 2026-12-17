@@ -94,4 +94,34 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rocket_replenisher.png?raw=true" alt="Rocket Replenisher." data-size="line"> <a href="..\..\tools\misc\rocket-replenisher.md">Rocket Replenisher</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumBlock.png?raw=true" alt="Block of Radium." data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-radium.md">Block of Radium</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumDrain.png?raw=true" alt="Radium Drain." data-size="line"> <a href="..\..\blocks\drains\radium-drain.md">Radium Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RadiumTrapdoor.png?raw=true" alt="Radium Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\radium-trapdoor.md">Radium Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_gem.png?raw=true" alt="Shade Gem." data-size="line"> <a href="..\gems\shade-gem.md">Shade Gem</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_axe.png?raw=true" alt="Radium Axe." data-size="line"> <a href="..\..\tools\axes\radium-axe.md">Radium Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_hoe.png?raw=true" alt="Radium Hoe." data-size="line"> <a href="..\..\tools\hoes\radium-hoe.md">Radium Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_pickaxe.png?raw=true" alt="Radium Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\radium-pickaxe.md">Radium Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_claymore.png?raw=true" alt="Radium Claymore." data-size="line"> <a href="..\..\weapons\claymores\radium-claymore.md">Radium Claymore</a>
+
+  * <img src="undefined" alt="Radium Scythe." data-size="line"> <a href="..\..\weapons\scythes\radium-scythe.md">Radium Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_nugget.png?raw=true" alt="Radium Nugget." data-size="line"> <a href="..\nuggets\radium-nugget.md">Radium Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

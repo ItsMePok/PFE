@@ -81,4 +81,34 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickWall.png?raw=true" alt="Honey Brick Wall." data-size="line"> <a href="..\walls\honey-brick-wall.md">Honey Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledHoneyBricks.png?raw=true" alt="Chiseled Honey Bricks." data-size="line"> <a href="chiseled-honey-bricks.md">Chiseled Honey Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedHoneyBricks.png?raw=true" alt="Cracked Honey Bricks." data-size="line"> <a href="cracked-honey-bricks.md">Cracked Honey Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickSlab.png?raw=true" alt="Honey Brick Slab." data-size="line"> <a href="..\slabs\brick-slabs\honey-brick-slab.md">Honey Brick Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyBrickStairs.png?raw=true" alt="Honey Brick Stairs." data-size="line"> <a href="..\stairs\honey-brick-stairs.md">Honey Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyDrain.png?raw=true" alt="Honey Drain." data-size="line"> <a href="..\drains\honey-drain.md">Honey Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="Honey Tiles." data-size="line"> <a href="..\misc\honey-tiles.md">Honey Tiles</a>
+
+  * <img src="undefined" alt="Honey Tiles Slab." data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileStairs.png?raw=true" alt="Honey Tile Stairs." data-size="line"> <a href="..\stairs\honey-tile-stairs.md">Honey Tile Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTrapdoor.png?raw=true" alt="Honey Trapdoor." data-size="line"> <a href="..\trapdoors\honey-trapdoor.md">Honey Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileWall.png?raw=true" alt="Honey Tile Wall." data-size="line"> <a href="..\walls\honey-tile-wall.md">Honey Tile Wall</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

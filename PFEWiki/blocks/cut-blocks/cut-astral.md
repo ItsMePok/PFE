@@ -79,4 +79,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="Astral Bricks." data-size="line"> <a href="..\bricks\astral-bricks.md">Astral Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBulb.png?raw=true" alt="Astral Bulb." data-size="line"> <a href="..\bulbs\astral-bulb.md">Astral Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstralStairs.png?raw=true" alt="Cut Astral Stairs." data-size="line"> <a href="..\stairs\cut-astral-stairs.md">Cut Astral Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstralSlab.png?raw=true" alt="Cut Astral Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-astral-slab.md">Cut Astral Slab</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

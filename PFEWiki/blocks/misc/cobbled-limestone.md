@@ -57,4 +57,22 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestoneSlab.png?raw=true" alt="Cobbled Limestone Slab." data-size="line"> <a href="..\slabs\misc-slabs\cobbled-limestone-slab.md">Cobbled Limestone Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Limestone.png?raw=true" alt="Limestone." data-size="line"> <a href="limestone.md">Limestone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestoneStairs.png?raw=true" alt="Cobbled Limestone Stairs." data-size="line"> <a href="..\stairs\cobbled-limestone-stairs.md">Cobbled Limestone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneDrain.png?raw=true" alt="Limestone Drain." data-size="line"> <a href="..\drains\limestone-drain.md">Limestone Drain</a>
+
+  * <img src="https://minecraft.wiki/images/Calcite_JE4_BE1.png?9cda4" alt="Calcite." data-size="line"> <a href="https://minecraft.wiki/w/Calcite">Calcite</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -56,4 +56,26 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_sparky.png?raw=true" alt="Sparky Spawn Egg." data-size="line"> <a href="">Sparky Spawn Egg</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_head.png?raw=true" alt="Banished Hammer Head." data-size="line"> <a href="..\..\tools\ban-hammer\ban-hammer-head.md">Banished Hammer Head</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x6.png?raw=true" alt="Banished Star x6." data-size="line"> <a href="banished-star-x6.md">Banished Star x6</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nuke_ring.png?raw=true" alt="Nuke Ring." data-size="line"> <a href="..\..\tools\rings\nuke-ring.md">Nuke Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_battleaxe.png?raw=true" alt="Banished Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\banished-battleaxe.md">Banished Battleaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_claymore.png?raw=true" alt="Banished Claymore." data-size="line"> <a href="..\..\weapons\claymores\banished-claymore.md">Banished Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x4.png?raw=true" alt="Banished Star x4." data-size="line"> <a href="banished-star-x4.md">Banished Star x4</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

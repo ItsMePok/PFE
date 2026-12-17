@@ -46,4 +46,28 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_listener.png?raw=true" alt="Listener Spawn Egg." data-size="line"> <a href="">Listener Spawn Egg</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_hider.png?raw=true" alt="Armor Stand Hider." data-size="line"> <a href="..\..\tools\armor-stand-tools\armor-stand-hider.md">Armor Stand Hider</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="Panic Button." data-size="line"> <a href="..\..\tools\misc\panic-button.md">Panic Button</a>
+
+  * <img src="undefined" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/waypoint_menu.png?raw=true" alt="Waypoint Menu." data-size="line"> <a href="..\misc\waypoint-menu.md">Waypoint Menu</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicAllayConduit.png?raw=true" alt="Demonic Allay Conduit." data-size="line"> <a href="..\..\blocks\automation\demonic-allay-conduit.md">Demonic Allay Conduit</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Elevator.png?raw=true" alt="Elevator." data-size="line"> <a href="..\..\blocks\automation\elevator.md">Elevator</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChargedCobaltBlock.png?raw=true" alt="Charged Cobalt Block." data-size="line"> <a href="..\..\blocks\misc\charged-cobalt-block.md">Charged Cobalt Block</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

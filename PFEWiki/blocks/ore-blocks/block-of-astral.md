@@ -51,4 +51,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricksSlab.png?raw=true" alt="Astral Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\astral-brick-slab.md">Astral Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBricks.png?raw=true" alt="Astral Bricks." data-size="line"> <a href="..\bricks\astral-bricks.md">Astral Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBrickStairs.png?raw=true" alt="Astral Brick Stairs." data-size="line"> <a href="..\stairs\astral-brick-stairs.md">Astral Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralTrapdoor.png?raw=true" alt="Astral Trapdoor." data-size="line"> <a href="..\trapdoors\astral-trapdoor.md">Astral Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstral.png?raw=true" alt="Cut Astral." data-size="line"> <a href="..\cut-blocks\cut-astral.md">Cut Astral</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutAstralStairs.png?raw=true" alt="Cut Astral Stairs." data-size="line"> <a href="..\stairs\cut-astral-stairs.md">Cut Astral Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_haxel.png?raw=true" alt="Astral Haxel." data-size="line"> <a href="..\..\tools\haxel\astral-haxel.md">Astral Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_upgrader.png?raw=true" alt="Astral Upgrader." data-size="line"> <a href="..\..\tools\upgraders\astral-upgrader.md">Astral Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_claymore.png?raw=true" alt="Astral Claymore." data-size="line"> <a href="..\..\weapons\claymores\astral-claymore.md">Astral Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_scythe.png?raw=true" alt="Astral Scythe." data-size="line"> <a href="..\..\weapons\scythes\astral-scythe.md">Astral Scythe</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

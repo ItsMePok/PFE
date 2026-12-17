@@ -26,4 +26,14 @@ description: Last updated to match v1.3.06
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_ingot.png?raw=true" alt="Nebula Ingot." data-size="line"> <a href="..\..\items\ingots\nebula-ingot.md">Nebula Ingot</a> <mark style="color:yellow;">(1450)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_nugget.png?raw=true" alt="Nebula Nugget." data-size="line"> <a href="..\..\items\nuggets\nebula-nugget.md">Nebula Nugget</a> <mark style="color:yellow;">(162)</mark>
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_sword.png?raw=true" alt="Nebula Sword." data-size="line"> <a href="..\swords\nebula-sword.md">Nebula Sword</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

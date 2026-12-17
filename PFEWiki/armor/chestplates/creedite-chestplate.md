@@ -25,4 +25,20 @@ description: Last updated to match v1.3.06
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CreediteBlock.png?raw=true" alt="Block of Creedite." data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-creedite.md">Block of Creedite</a> <mark style="color:yellow;">(740)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_shard.png?raw=true" alt="Creedite Shard." data-size="line"> <a href="..\..\items\ingots\creedite-shard.md">Creedite Shard</a> <mark style="color:yellow;">(185)</mark>
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/heroic_robe_chestplate.png?raw=true" alt="Heroic Robe Chestplate." data-size="line"> <a href="heroic-robe-chestplate.md">Heroic Robe Chestplate</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_chestplate.png?raw=true" alt="Shadow Robe Chestplate." data-size="line"> <a href="shadow-robe-chestplate.md">Shadow Robe Chestplate</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_chestplate.png?raw=true" alt="Springy Robe Chestplate." data-size="line"> <a href="springy-robey-chestplate.md">Springy Robe Chestplate</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/swift_robe_chestplate.png?raw=true" alt="Swift Robe Chestplate." data-size="line"> <a href="swift-robe-chestplate.md">Swift Robe Chestplate</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

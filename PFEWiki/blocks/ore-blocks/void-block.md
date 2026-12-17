@@ -51,4 +51,42 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_magnet.png?raw=true" alt="Nebula Magnet." data-size="line"> <a href="..\..\tools\magnets\nebula-magnet.md">Nebula Magnet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoid.png?raw=true" alt="Cut Void." data-size="line"> <a href="..\cut-blocks\cut-void.md">Cut Void</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidStairs.png?raw=true" alt="Cut Void Stairs." data-size="line"> <a href="..\stairs\cut-void-stairs.md">Cut Void Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricksSlab.png?raw=true" alt="Void Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\void-brick-slab.md">Void Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricks.png?raw=true" alt="Void Bricks." data-size="line"> <a href="..\bricks\void-bricks.md">Void Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBrickStairs.png?raw=true" alt="Void Brick Stairs." data-size="line"> <a href="..\stairs\void-brick-stairs.md">Void Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidTrapdoor.png?raw=true" alt="Void Trapdoor." data-size="line"> <a href="..\trapdoors\void-trapdoor.md">Void Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_gem.png?raw=true" alt="Grim Gem." data-size="line"> <a href="..\..\items\gems\grim-gem.md">Grim Gem</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_haxel.png?raw=true" alt="Void Haxel." data-size="line"> <a href="..\..\tools\haxel\void-haxel.md">Void Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_upgrader.png?raw=true" alt="Void Upgrader." data-size="line"> <a href="..\..\tools\upgraders\void-upgrader.md">Void Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_claymore.png?raw=true" alt="Void Claymore." data-size="line"> <a href="..\..\weapons\claymores\void-claymore.md">Void Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_scythe.png?raw=true" alt="Void Scythe." data-size="line"> <a href="..\..\weapons\scythes\void-scythe.md">Void Scythe</a>
+
+  * <img src="undefined" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_helmet.png?raw=true" alt="Shadow Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\shadow-robe-helmet.md">Shadow Robe Helmet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_chestplate.png?raw=true" alt="Shadow Robe Chestplate." data-size="line"> <a href="..\..\armor\chestplates\shadow-robe-chestplate.md">Shadow Robe Chestplate</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

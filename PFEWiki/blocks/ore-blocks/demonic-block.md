@@ -51,4 +51,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonic.png?raw=true" alt="Cut Demonic." data-size="line"> <a href="..\cut-blocks\cut-demonic.md">Cut Demonic</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDemonicStairs.png?raw=true" alt="Cut Demonic Stairs." data-size="line"> <a href="..\stairs\cut-demonic-stairs.md">Cut Demonic Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBricksSlab.png?raw=true" alt="Demonic Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\demonic-brick-slab.md">Demonic Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBricks.png?raw=true" alt="Demonic Bricks." data-size="line"> <a href="..\bricks\demonic-bricks.md">Demonic Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBrickStairs.png?raw=true" alt="Demonic Brick Stairs." data-size="line"> <a href="..\stairs\demonic-brick-stairs.md">Demonic Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicTrapdoor.png?raw=true" alt="Demonic Trapdoor." data-size="line"> <a href="..\trapdoors\demonic-trapdoor.md">Demonic Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_haxel.png?raw=true" alt="Demonic Haxel." data-size="line"> <a href="..\..\tools\haxel\demonic-haxel.md">Demonic Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_upgrader.png?raw=true" alt="Demonic Upgrader." data-size="line"> <a href="..\..\tools\upgraders\demonic-upgrader.md">Demonic Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_claymore.png?raw=true" alt="Demonic Claymore." data-size="line"> <a href="..\..\weapons\claymores\demonic-claymore.md">Demonic Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_sword.png?raw=true" alt="Demonic Sword." data-size="line"> <a href="..\..\weapons\swords\demonic-sword.md">Demonic Sword</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

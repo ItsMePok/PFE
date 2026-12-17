@@ -56,4 +56,16 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BeveledLimestoneSlab.png?raw=true" alt="Beveled Limestone Slab." data-size="line"> <a href="..\slabs\misc-slabs\beveled-limestone-slab.md">Beveled Limestone Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BeveledLimestoneStairs.png?raw=true" alt="Beveled Limestone Stairs." data-size="line"> <a href="..\stairs\beveled-limestone-stairs.md">Beveled Limestone Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -89,4 +89,20 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="undefined" alt="Honey Tiles Slab." data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileStairs.png?raw=true" alt="Honey Tile Stairs." data-size="line"> <a href="..\stairs\honey-tile-stairs.md">Honey Tile Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTrapdoor.png?raw=true" alt="Honey Trapdoor." data-size="line"> <a href="..\trapdoors\honey-trapdoor.md">Honey Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileWall.png?raw=true" alt="Honey Tile Wall." data-size="line"> <a href="..\walls\honey-tile-wall.md">Honey Tile Wall</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

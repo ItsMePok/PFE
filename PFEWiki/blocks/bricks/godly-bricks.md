@@ -81,4 +81,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBrickWall.png?raw=true" alt="Godly Brick Wall." data-size="line"> <a href="..\walls\godly-brick-wall.md">Godly Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedGodlyBricks.png?raw=true" alt="Cracked Godly Bricks." data-size="line"> <a href="cracked-godly-bricks.md">Cracked Godly Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBricksSlab.png?raw=true" alt="Godly Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\godly-brick-slab.md">Godly Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GodlyBrickStairs.png?raw=true" alt="Godly Brick Stairs." data-size="line"> <a href="..\stairs\godly-brick-stairs.md">Godly Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

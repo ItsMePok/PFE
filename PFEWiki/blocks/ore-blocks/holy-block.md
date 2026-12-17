@@ -51,4 +51,34 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHoly.png?raw=true" alt="Cut Holy." data-size="line"> <a href="..\cut-blocks\cut-holy.md">Cut Holy</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolyStairs.png?raw=true" alt="Cut Holy Stairs." data-size="line"> <a href="..\stairs\cut-holy-stairs.md">Cut Holy Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricksSlab.png?raw=true" alt="Holy Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\holy-brick-slab.md">Holy Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="Holy Bricks." data-size="line"> <a href="..\bricks\holy-bricks.md">Holy Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBrickStairs.png?raw=true" alt="Holy Brick Stairs." data-size="line"> <a href="..\stairs\holy-brick-stairs.md">Holy Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyTrapdoor.png?raw=true" alt="Holy Trapdoor." data-size="line"> <a href="..\trapdoors\holy-trapdoor.md">Holy Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_haxel.png?raw=true" alt="Holy Haxel." data-size="line"> <a href="..\..\tools\haxel\holy-haxel.md">Holy Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_upgrader.png?raw=true" alt="Holy Upgrader." data-size="line"> <a href="..\..\tools\upgraders\holy-upgrader.md">Holy Upgrader</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_claymore.png?raw=true" alt="Holy Claymore." data-size="line"> <a href="..\..\weapons\claymores\holy-claymore.md">Holy Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_scythe.png?raw=true" alt="Holy Scythe." data-size="line"> <a href="..\..\weapons\scythes\holy-scythe.md">Holy Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/feather_robe_helmet.png?raw=true" alt="Feather Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\feather-robe-helmet.md">Feather Robe Helmet</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

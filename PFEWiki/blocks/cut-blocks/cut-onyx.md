@@ -79,4 +79,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBulb.png?raw=true" alt="Onyx Bulb." data-size="line"> <a href="..\bulbs\onyx-bulb.md">Onyx Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxStairs.png?raw=true" alt="Cut Onyx Stairs." data-size="line"> <a href="..\stairs\cut-onyx-stairs.md">Cut Onyx Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutOnyxSlab.png?raw=true" alt="Cut Onyx Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-onyx-slab.md">Cut Onyx Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricks.png?raw=true" alt="Onyx Bricks." data-size="line"> <a href="..\bricks\onyx-bricks.md">Onyx Bricks</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -37,4 +37,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://minecraft.wiki/images/Rooted_Dirt_JE1_BE1.png?83182" alt="Rooted Dirt." data-size="line"> <a href="https://minecraft.wiki/w/Rooted_Dirt">Rooted Dirt</a>
+
+  * <img src="https://minecraft.wiki/images/Sugar_Cane_%28item%29_JE3_BE3.png?f85e1" alt="Sugar Cane." data-size="line"> <a href="https://minecraft.wiki/w/Sugar_Cane">Sugar Cane</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SugarcaneCrate.png?raw=true" alt="Sugarcane Crate." data-size="line"> <a href="..\..\blocks\crates\sugarcane-crate.md">Sugarcane Crate</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

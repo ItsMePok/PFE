@@ -81,4 +81,22 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AlloyForge.png?raw=true" alt="Alloy Forge." data-size="line"> <a href="..\crafters\alloy-forge.md">Alloy Forge</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBrickWall.png?raw=true" alt="Molten Brick Wall." data-size="line"> <a href="..\walls\molten-brick-wall.md">Molten Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedMoltenBricks.png?raw=true" alt="Cracked Molten Bricks." data-size="line"> <a href="cracked-molten-bricks.md">Cracked Molten Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricksSlab.png?raw=true" alt="Molten Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\molten-brick-slab.md">Molten Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBrickStairs.png?raw=true" alt="Molten Brick Stairs." data-size="line"> <a href="..\stairs\molten-brick-stairs.md">Molten Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

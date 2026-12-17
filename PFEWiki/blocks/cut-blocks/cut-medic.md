@@ -79,4 +79,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBulb.png?raw=true" alt="Medic Bulb." data-size="line"> <a href="..\bulbs\medic-bulb.md">Medic Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicStairs.png?raw=true" alt="Cut Medic Stairs." data-size="line"> <a href="..\stairs\cut-medic-stairs.md">Cut Medic Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMedicSlab.png?raw=true" alt="Cut Medic Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-medic-slab.md">Cut Medic Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricks.png?raw=true" alt="Medic Bricks." data-size="line"> <a href="..\bricks\medic-bricks.md">Medic Bricks</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

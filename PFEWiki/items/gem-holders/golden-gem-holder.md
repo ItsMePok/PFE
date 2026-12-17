@@ -42,4 +42,28 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/aqua_ring.png?raw=true" alt="Aqua Ring." data-size="line"> <a href="..\..\tools\rings\aqua-ring.md">Aqua Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/arrow_ring.png?raw=true" alt="Arrow Ring." data-size="line"> <a href="..\..\tools\rings\arrow-ring.md">Arrow Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/blaze_ring.png?raw=true" alt="Blaze Ring." data-size="line"> <a href="..\..\tools\rings\blaze-ring.md">Blaze Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/dragon_ring.png?raw=true" alt="Dragon Ring." data-size="line"> <a href="..\..\tools\rings\dragon-ring.md">Dragon Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ice_ring.png?raw=true" alt="Ice Ring." data-size="line"> <a href="..\..\tools\rings\ice-ring.md">Ice Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/med_ring.png?raw=true" alt="Med Ring." data-size="line"> <a href="..\..\tools\rings\med-ring.md">Med Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rain_ring.png?raw=true" alt="Rain Ring." data-size="line"> <a href="..\..\tools\rings\rain-ring.md">Rain Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_ring.png?raw=true" alt="Springy Ring." data-size="line"> <a href="..\..\tools\rings\springy-ring.md">Springy Ring</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

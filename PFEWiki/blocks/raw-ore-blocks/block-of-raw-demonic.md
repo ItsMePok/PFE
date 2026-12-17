@@ -74,4 +74,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicSlab.png?raw=true" alt="Raw Demonic Slab." data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-demonic-slab.md">Raw Demonic Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBlock.png?raw=true" alt="Block of Demonic." data-size="line"> <a href="..\ore-blocks\demonic-block.md">Block of Demonic</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawDemonicStairs.png?raw=true" alt="Raw Demonic Stairs." data-size="line"> <a href="..\stairs\raw-demonic-stairs.md">Raw Demonic Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -79,4 +79,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBulb.png?raw=true" alt="Holy Bulb." data-size="line"> <a href="..\bulbs\holy-bulb.md">Holy Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolyStairs.png?raw=true" alt="Cut Holy Stairs." data-size="line"> <a href="..\stairs\cut-holy-stairs.md">Cut Holy Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutHolySlab.png?raw=true" alt="Cut Holy Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-holy-slab.md">Cut Holy Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBricks.png?raw=true" alt="Holy Bricks." data-size="line"> <a href="..\bricks\holy-bricks.md">Holy Bricks</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

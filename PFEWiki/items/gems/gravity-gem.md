@@ -54,4 +54,16 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/player_magnet.png?raw=true" alt="Player Magnet." data-size="line"> <a href="..\..\tools\magnets\player-magnet.md">Player Magnet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gravity_ring.png?raw=true" alt="Gravity Ring." data-size="line"> <a href="..\..\tools\rings\gravity-ring.md">Gravity Ring</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

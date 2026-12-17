@@ -56,4 +56,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_head.png?raw=true" alt="Banished Hammer Head." data-size="line"> <a href="..\..\tools\ban-hammer\ban-hammer-head.md">Banished Hammer Head</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x8.png?raw=true" alt="Banished Star x8." data-size="line"> <a href="banished-star-x8.md">Banished Star x8</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x6.png?raw=true" alt="Banished Star x6." data-size="line"> <a href="banished-star-x6.md">Banished Star x6</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -51,4 +51,46 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_boots.png?raw=true" alt="Shade Boots." data-size="line"> <a href="..\..\armor\boots\shade-boots.md">Shade Boots</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_chestplate.png?raw=true" alt="Shade Chestplate." data-size="line"> <a href="..\..\armor\chestplates\shade-chestplate.md">Shade Chestplate</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_helmet.png?raw=true" alt="Shade Helmet." data-size="line"> <a href="..\..\armor\helmets\shade-helmet.md">Shade Helmet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_leggings.png?raw=true" alt="Shade Leggings." data-size="line"> <a href="..\..\armor\leggings\shade-leggings.md">Shade Leggings</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShade.png?raw=true" alt="Cut Shade." data-size="line"> <a href="..\cut-blocks\cut-shade.md">Cut Shade</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutShadeStairs.png?raw=true" alt="Cut Shade Stairs." data-size="line"> <a href="..\stairs\cut-shade-stairs.md">Cut Shade Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBricksSlab.png?raw=true" alt="Shade Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\shade-brick-slab.md">Shade Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBricks.png?raw=true" alt="Shade Bricks." data-size="line"> <a href="..\bricks\shade-bricks.md">Shade Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBrickStairs.png?raw=true" alt="Shade Brick Stairs." data-size="line"> <a href="..\stairs\shade-brick-stairs.md">Shade Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeTrapdoor.png?raw=true" alt="Shade Trapdoor." data-size="line"> <a href="..\trapdoors\shade-trapdoor.md">Shade Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_haxel.png?raw=true" alt="Shade Haxel." data-size="line"> <a href="..\..\tools\haxel\shade-haxel.md">Shade Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_upgrader.png?raw=true" alt="Shade Upgrader." data-size="line"> <a href="..\..\tools\upgraders\shade-upgrader.md">Shade Upgrader</a>
+
+  * <img src="undefined" alt="Shade Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\shade-battlaxe.md">Shade Battleaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_claymore.png?raw=true" alt="Shade Claymore." data-size="line"> <a href="..\..\weapons\claymores\shade-claymore.md">Shade Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_scythe.png?raw=true" alt="Shade Scythe." data-size="line"> <a href="..\..\weapons\scythes\shade-scythe.md">Shade Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/heroic_robe_helmet.png?raw=true" alt="Heroic Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\heroic-robe-helmet.md">Heroic Robe Helmet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/heroic_robe_chestplate.png?raw=true" alt="Heroic Robe Chestplate." data-size="line"> <a href="..\..\armor\chestplates\heroic-robe-chestplate.md">Heroic Robe Chestplate</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

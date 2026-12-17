@@ -74,4 +74,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="undefined" alt="Raw Galaxy Slab." data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-galaxy-slab.md">Raw Galaxy Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="Block of Galaxy." data-size="line"> <a href="..\ore-blocks\galaxy-block.md">Block of Galaxy</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawGalaxyStairs.png?raw=true" alt="Raw Galaxy Stairs." data-size="line"> <a href="..\stairs\raw-galaxy-stairs.md">Raw Galaxy Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

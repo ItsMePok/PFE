@@ -21,4 +21,24 @@ description: Last updated to match v1.3.06
 * &#x20;Time to break with preferred tool (baseline): <mark style="color:yellow;">1.15 seconds</mark>
 * Time to break by hand: <mark style="color:yellow;">7.5 seconds</mark>
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Shadowstone.png?raw=true" alt="Shadowstone." data-size="line"> <a href="shadowstone.md">Shadowstone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstoneStairs.png?raw=true" alt="Cobbled Shadowstone Stairs." data-size="line"> <a href="..\stairs\cobbled-shadowstone-stairs.md">Cobbled Shadowstone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstoneSlab.png?raw=true" alt="Cobbled Shadowstone Slab." data-size="line"> <a href="..\slabs\misc-slabs\cobbled-shadowstone-slab.md">Cobbled Shadowstone Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledShadowstoneWall.png?raw=true" alt="Cobbled Shadowstone Wall." data-size="line"> <a href="..\walls\cobbled-shadowstone-wall.md">Cobbled Shadowstone Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadowstoneBricks.png?raw=true" alt="Shadowstone Bricks." data-size="line"> <a href="..\bricks\shadowstone-bricks.md">Shadowstone Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadowstoneDrain.png?raw=true" alt="Shadowstone Drain." data-size="line"> <a href="..\drains\shadowstone-drain.md">Shadowstone Drain</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -74,4 +74,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxSlab.png?raw=true" alt="Raw Onyx Slab." data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-onyx-slab.md">Raw Onyx Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBlock.png?raw=true" alt="Block of Onyx." data-size="line"> <a href="..\ore-blocks\block-of-onyx.md">Block of Onyx</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawOnyxStairs.png?raw=true" alt="Raw Onyx Stairs." data-size="line"> <a href="..\stairs\raw-onyx-stairs.md">Raw Onyx Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

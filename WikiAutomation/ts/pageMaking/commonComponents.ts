@@ -1,4 +1,8 @@
-export { MakeIdentifierSection, MakePFECustomRecipesSection };
+export {
+	MakeIdentifierSection,
+	MakePFECustomRecipesSection,
+	MakeUsedInSection,
+};
 import {
 	GetBlockFile,
 	GetDisplayNameByIdentifier,
@@ -113,5 +117,23 @@ function MakePFECustomRecipesSection(file: string, item: IndexItem) {
 
 	// End Tab:
 	file = `${file}\n</details>\n`;
+	return file;
+}
+
+function MakeUsedInSection(file: string, item: IndexItem) {
+	if (item.components.used_in) {
+		/*
+## Used in making:
+		<DROPDOWN>
+		* IMAGE <Linked Name>
+		<END DROPDOWN>
+		*/
+		file = `${file}\n## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:\n\n<details>\n\n<summary>Items</summary>\n`;
+		for (const RESULT of item.components.used_in) {
+			file = `${file}\n  * <img src="${GetImageLink(RESULT)}" alt="${GetDisplayNameByIdentifier(RESULT)}." data-size="line"> <a href="${GetWikiPagePath(item.identifier, RESULT)}">${GetDisplayNameByIdentifier(RESULT)}</a>\n`;
+		}
+		file = `${file}\n</details>\n`;
+	}
+
 	return file;
 }

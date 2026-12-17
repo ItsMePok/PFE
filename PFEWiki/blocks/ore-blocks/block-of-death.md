@@ -51,4 +51,32 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeath.png?raw=true" alt="Cut Death." data-size="line"> <a href="..\cut-blocks\cut-death.md">Cut Death</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutDeathStairs.png?raw=true" alt="Cut Death Stairs." data-size="line"> <a href="..\stairs\cut-death-stairs.md">Cut Death Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricksSlab.png?raw=true" alt="Death Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\death-brick-slab.md">Death Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBricks.png?raw=true" alt="Death Bricks." data-size="line"> <a href="..\bricks\death-bricks.md">Death Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathBrickStairs.png?raw=true" alt="Death Brick Stairs." data-size="line"> <a href="..\stairs\death-brick-stairs.md">Death Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DeathTrapdoor.png?raw=true" alt="Death Trapdoor." data-size="line"> <a href="..\trapdoors\death-trapdoor.md">Death Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_haxel.png?raw=true" alt="Death Haxel." data-size="line"> <a href="..\..\tools\haxel\death-haxel.md">Death Haxel</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_claymore.png?raw=true" alt="Death Claymore." data-size="line"> <a href="..\..\weapons\claymores\death-claymore.md">Death Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_scythe.png?raw=true" alt="Death Scythe." data-size="line"> <a href="..\..\weapons\scythes\death-scythe.md">Death Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_sword.png?raw=true" alt="Death Sword." data-size="line"> <a href="..\..\weapons\swords\death-sword.md">Death Sword</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

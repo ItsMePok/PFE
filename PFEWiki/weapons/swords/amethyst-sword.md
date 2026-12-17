@@ -25,4 +25,14 @@ description: Last updated to match v1.3.06
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CreediteBlock.png?raw=true" alt="Block of Creedite." data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-creedite.md">Block of Creedite</a> <mark style="color:yellow;">(500)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_shard.png?raw=true" alt="Creedite Shard." data-size="line"> <a href="..\..\items\ingots\creedite-shard.md">Creedite Shard</a> <mark style="color:yellow;">(200)</mark>
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_sword.png?raw=true" alt="Onyx Sword." data-size="line"> <a href="onyx-sword.md">Onyx Sword</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

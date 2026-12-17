@@ -58,4 +58,50 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BeveledLimestone.png?raw=true" alt="Beveled Limestone." data-size="line"> <a href="beveled-limestone.md">Beveled Limestone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BeveledLimestoneSlab.png?raw=true" alt="Beveled Limestone Slab." data-size="line"> <a href="..\slabs\misc-slabs\beveled-limestone-slab.md">Beveled Limestone Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/BeveledLimestoneStairs.png?raw=true" alt="Beveled Limestone Stairs." data-size="line"> <a href="..\stairs\beveled-limestone-stairs.md">Beveled Limestone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChamferedLimestone.png?raw=true" alt="Chamfered Limestone." data-size="line"> <a href="chamfered-limestone.md">Chamfered Limestone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChiseledLimestone.png?raw=true" alt="Chiseled Limestone." data-size="line"> <a href="chiseled-limestone.md">Chiseled Limestone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestoneStairs.png?raw=true" alt="Cobbled Limestone Stairs." data-size="line"> <a href="..\stairs\cobbled-limestone-stairs.md">Cobbled Limestone Stairs</a>
+
+  * <img src="undefined" alt="Cornered Chamfered Limestone." data-size="line"> <a href="cornered-chamfered-limestone.md">Cornered Chamfered Limestone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBricks.png?raw=true" alt="Limestone Bricks." data-size="line"> <a href="..\bricks\limestone-bricks.md">Limestone Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickSlab.png?raw=true" alt="Limestone Brick Slab." data-size="line"> <a href="..\slabs\brick-slabs\limestone-brick-slab.md">Limestone Brick Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickStairs.png?raw=true" alt="Limestone Brick Stairs." data-size="line"> <a href="..\stairs\limestone-brick-stairs.md">Limestone Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickWall.png?raw=true" alt="Limestone Brick Wall." data-size="line"> <a href="..\walls\limestone-brick-wall.md">Limestone Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneSlab.png?raw=true" alt="Limestone Slab." data-size="line"> <a href="..\slabs\misc-slabs\limestone-slab.md">Limestone Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneStairs.png?raw=true" alt="Limestone Stairs." data-size="line"> <a href="..\stairs\limestone-stairs.md">Limestone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneTombstone.png?raw=true" alt="Limestone Tombstone." data-size="line"> <a href="limestone-tombstone.md">Limestone Tombstone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedLimestone.png?raw=true" alt="Polished Limestone." data-size="line"> <a href="polished-limestone.md">Polished Limestone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestone.png?raw=true" alt="Smooth Limestone." data-size="line"> <a href="smooth-limestone.md">Smooth Limestone</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestoneSlab.png?raw=true" alt="Smooth Limestone Slab." data-size="line"> <a href="..\slabs\misc-slabs\smooth-limestone-slab.md">Smooth Limestone Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SmoothLimestoneStairs.png?raw=true" alt="Smooth Limestone Stairs." data-size="line"> <a href="..\stairs\smooth-limestone-stairs.md">Smooth Limestone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/SpellCrafter.png?raw=true" alt="Spell Crafter." data-size="line"> <a href="..\crafters\spell-crafter.md">Spell Crafter</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

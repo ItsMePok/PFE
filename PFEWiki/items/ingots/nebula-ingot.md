@@ -76,4 +76,30 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaBlock.png?raw=true" alt="Block of Nebula." data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-nebula.md">Block of Nebula</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaDrain.png?raw=true" alt="Nebula Drain." data-size="line"> <a href="..\..\blocks\drains\nebula-drain.md">Nebula Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/NebulaTrapdoor.png?raw=true" alt="Nebula Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\nebula-trapdoor.md">Nebula Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_core.png?raw=true" alt="Nebula Core." data-size="line"> <a href="..\cores\nebula-core.md">Nebula Core</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_axe.png?raw=true" alt="Nebula Axe." data-size="line"> <a href="..\..\tools\axes\nebula-logger.md">Nebula Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_hoe.png?raw=true" alt="Nebula Hoe." data-size="line"> <a href="..\..\tools\hoes\nebula-hoe.md">Nebula Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_pickaxe.png?raw=true" alt="Nebula Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\nebula-pickaxe.md">Nebula Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_claymore.png?raw=true" alt="Nebula Claymore." data-size="line"> <a href="..\..\weapons\claymores\nebula-claymore.md">Nebula Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_nugget.png?raw=true" alt="Nebula Nugget." data-size="line"> <a href="..\nuggets\nebula-nugget.md">Nebula Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

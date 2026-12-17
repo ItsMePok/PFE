@@ -1244,10 +1244,26 @@
 		"wiki_page": "https://minecraft.wiki/w/Brick",
 		"name": "Brick"
 	},
-	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
-	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
-	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
-	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
+	"minecraft:calcite": {
+		"icon": "https://minecraft.wiki/images/Calcite_JE4_BE1.png?9cda4",
+		"wiki_page": "https://minecraft.wiki/w/Calcite",
+		"name": "Calcite"
+	},
+	"minecraft:gilded_blackstone": {
+		"icon": "https://minecraft.wiki/images/Gilded_Blackstone_JE2_BE2.png?d9d7d",
+		"wiki_page": "https://minecraft.wiki/w/Gilded_Blackstone",
+		"name": "Gilded Blackstone"
+	},
+	"minecraft:reinforced_deepslate": {
+		"icon": "https://minecraft.wiki/images/Reinforced_Deepslate_JE1_BE1.png?96376",
+		"wiki_page": "https://minecraft.wiki/w/Reinforced_Deepslate",
+		"name": "Reinforced Deepslate"
+	},
+	"minecraft:dirt_with_roots": {
+		"icon": "https://minecraft.wiki/images/Rooted_Dirt_JE1_BE1.png?83182",
+		"wiki_page": "https://minecraft.wiki/w/Rooted_Dirt",
+		"name": "Rooted Dirt"
+	},
 	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
 	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },
 	"minecraft:bqejqeno": { "icon": "", "wiki_page": "", "name": "" },

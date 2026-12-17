@@ -79,4 +79,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBulb.png?raw=true" alt="Molten Bulb." data-size="line"> <a href="..\bulbs\molten-bulb.md">Molten Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenStairs.png?raw=true" alt="Cut Molten Stairs." data-size="line"> <a href="..\stairs\cut-molten-stairs.md">Cut Molten Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutMoltenSlab.png?raw=true" alt="Cut Molten Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-molten-slab.md">Cut Molten Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MoltenBricks.png?raw=true" alt="Molten Bricks." data-size="line"> <a href="..\bricks\molten-bricks.md">Molten Bricks</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

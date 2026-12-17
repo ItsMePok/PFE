@@ -26,4 +26,14 @@ description: Last updated to match v1.3.06
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_ingot.png?raw=true" alt="Onyx Ingot." data-size="line"> <a href="..\..\items\ingots\onyx-ingot.md">Onyx Ingot</a> <mark style="color:yellow;">(875)</mark>
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_nugget.png?raw=true" alt="Onyx Nugget." data-size="line"> <a href="..\..\items\nuggets\onyx-nugget.md">Onyx Nugget</a> <mark style="color:yellow;">(98)</mark>
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_boots.png?raw=true" alt="Shade Boots." data-size="line"> <a href="shade-boots.md">Shade Boots</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -81,4 +81,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBrickWall.png?raw=true" alt="Medic Brick Wall." data-size="line"> <a href="..\walls\medic-brick-wall.md">Medic Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedMedicBricks.png?raw=true" alt="Cracked Medic Bricks." data-size="line"> <a href="cracked-medic-bricks.md">Cracked Medic Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBricksSlab.png?raw=true" alt="Medic Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\medic-brick-slab.md">Medic Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/MedicBrickStairs.png?raw=true" alt="Medic Brick Stairs." data-size="line"> <a href="..\stairs\medic-brick-stairs.md">Medic Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

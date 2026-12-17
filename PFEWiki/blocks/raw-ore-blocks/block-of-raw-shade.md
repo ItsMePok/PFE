@@ -74,4 +74,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeSlab.png?raw=true" alt="Raw Shade Slab." data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-shade-slab.md">Raw Shade Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ShadeBlock.png?raw=true" alt="Block of Shade." data-size="line"> <a href="..\ore-blocks\block-of-shade.md">Block of Shade</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawShadeStairs.png?raw=true" alt="Raw Shade Stairs." data-size="line"> <a href="..\stairs\raw-shade-stairs.md">Raw Shade Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

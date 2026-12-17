@@ -92,4 +92,34 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hostile_mob_magnet.png?raw=true" alt="Hostile Mob Magnet." data-size="line"> <a href="..\..\tools\magnets\hostile-mob-magnet.md">Hostile Mob Magnet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicAllayConduit.png?raw=true" alt="Demonic Allay Conduit." data-size="line"> <a href="..\..\blocks\automation\demonic-allay-conduit.md">Demonic Allay Conduit</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicBlock.png?raw=true" alt="Block of Demonic." data-size="line"> <a href="..\..\blocks\ore-blocks\demonic-block.md">Block of Demonic</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicDrain.png?raw=true" alt="Demonic Drain." data-size="line"> <a href="..\..\blocks\drains\demonic-drain.md">Demonic Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicTrapdoor.png?raw=true" alt="Demonic Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\demonic-trapdoor.md">Demonic Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_axe.png?raw=true" alt="Demonic Axe." data-size="line"> <a href="..\..\tools\axes\demonic-axe.md">Demonic Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_hoe.png?raw=true" alt="Demonic Hoe." data-size="line"> <a href="..\..\tools\hoes\demonic-hoe.md">Demonic Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_pickaxe.png?raw=true" alt="Demonic Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\demonic-pickaxe.md">Demonic Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_claymore.png?raw=true" alt="Demonic Claymore." data-size="line"> <a href="..\..\weapons\claymores\demonic-claymore.md">Demonic Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_scythe.png?raw=true" alt="Demonic Scythe." data-size="line"> <a href="..\..\weapons\scythes\demonic-scythe.md">Demonic Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/demonic_nugget.png?raw=true" alt="Demonic Nugget." data-size="line"> <a href="..\nuggets\demonic-nugget.md">Demonic Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -46,4 +46,48 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/empty_cassette.png?raw=true" alt="Empty Cassette." data-size="line"> <a href="..\cassettes\empty-cassette.md">Empty Cassette</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DyeUnmixer.png?raw=true" alt="Dye Unmixer." data-size="line"> <a href="..\..\blocks\crafters\dye-unmixer.md">Dye Unmixer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_remover.png?raw=true" alt="Armor Stand Remover." data-size="line"> <a href="..\..\tools\armor-stand-tools\armor-stand-remover.md">Armor Stand Remover</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_unhider.png?raw=true" alt="Armor Stand Un-Hider." data-size="line"> <a href="..\..\tools\armor-stand-tools\armor-stand-un-hider.md">Armor Stand Un-Hider</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/jackhammer.png?raw=true" alt="Jackhammer." data-size="line"> <a href="..\..\tools\misc\jackhammer.md">Jackhammer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/night_vision_goggles.png?raw=true" alt="Night Vision Goggles." data-size="line"> <a href="..\..\armor\cosmetics\offhand-cosmetics\night-vision-goggles.md">Night Vision Goggles</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="Panic Button." data-size="line"> <a href="..\..\tools\misc\panic-button.md">Panic Button</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rocket_replenisher.png?raw=true" alt="Rocket Replenisher." data-size="line"> <a href="..\..\tools\misc\rocket-replenisher.md">Rocket Replenisher</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/sundial.png?raw=true" alt="Sundial." data-size="line"> <a href="..\..\tools\misc\sundial.md">Sundial</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/waypoint_menu.png?raw=true" alt="Waypoint Menu." data-size="line"> <a href="..\misc\waypoint-menu.md">Waypoint Menu</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Barometer.png?raw=true" alt="Barometer." data-size="line"> <a href="..\..\blocks\automation\barometer.md">Barometer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DemonicAllayConduit.png?raw=true" alt="Demonic Allay Conduit." data-size="line"> <a href="..\..\blocks\automation\demonic-allay-conduit.md">Demonic Allay Conduit</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/FlashFreezer.png?raw=true" alt="Flash Freezer." data-size="line"> <a href="..\..\blocks\automation\flash-freezer.md">Flash Freezer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChargedCobaltBlock.png?raw=true" alt="Charged Cobalt Block." data-size="line"> <a href="..\..\blocks\misc\charged-cobalt-block.md">Charged Cobalt Block</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gps_module.png?raw=true" alt="GPS Module." data-size="line"> <a href="gps-module.md">GPS Module</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_manipulator.png?raw=true" alt="Item Manipulator." data-size="line"> <a href="item-manipulator.md">Item Manipulator</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/receiver.png?raw=true" alt="Receiver." data-size="line"> <a href="receiver.md">Receiver</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/red_button.png?raw=true" alt="Red Button." data-size="line"> <a href="red-button.md">Red Button</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

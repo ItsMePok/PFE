@@ -92,4 +92,36 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/DyeUnmixer.png?raw=true" alt="Dye Unmixer." data-size="line"> <a href="..\..\blocks\crafters\dye-unmixer.md">Dye Unmixer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyBlock.png?raw=true" alt="Block of Holy." data-size="line"> <a href="..\..\blocks\ore-blocks\holy-block.md">Block of Holy</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyDrain.png?raw=true" alt="Holy Drain." data-size="line"> <a href="..\..\blocks\drains\holy-drain.md">Holy Drain</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HolyTrapdoor.png?raw=true" alt="Holy Trapdoor." data-size="line"> <a href="..\..\blocks\trapdoors\holy-trapdoor.md">Holy Trapdoor</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_axe.png?raw=true" alt="Holy Axe." data-size="line"> <a href="..\..\tools\axes\holy-axe.md">Holy Axe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_hoe.png?raw=true" alt="Holy Hoe." data-size="line"> <a href="..\..\tools\hoes\holy-hoe.md">Holy Hoe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_pickaxe.png?raw=true" alt="Holy Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\holy-pickaxe.md">Holy Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_burstbow.png?raw=true" alt="Holy Burstbow." data-size="line"> <a href="..\..\weapons\burstbows\holy-burstbow.md">Holy Burstbow</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_claymore.png?raw=true" alt="Holy Claymore." data-size="line"> <a href="..\..\weapons\claymores\holy-claymore.md">Holy Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_scythe.png?raw=true" alt="Holy Scythe." data-size="line"> <a href="..\..\weapons\scythes\holy-scythe.md">Holy Scythe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_sword.png?raw=true" alt="Holy Sword." data-size="line"> <a href="..\..\weapons\swords\holy-sword.md">Holy Sword</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_nugget.png?raw=true" alt="Holy Nugget." data-size="line"> <a href="..\nuggets\holy-nugget.md">Holy Nugget</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

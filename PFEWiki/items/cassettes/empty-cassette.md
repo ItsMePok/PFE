@@ -80,4 +80,56 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="undefined" alt="Cassette: Creator." data-size="line"> <a href="music-disc-cassettes\cassette-creator.md">Cassette: Creator</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_creatormusicbox.png?raw=true" alt="Cassette: Creator (Music Box)." data-size="line"> <a href="music-disc-cassettes\cassette-creator-music-box.md">Cassette: Creator (Music Box)</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_lava_chicken.png?raw=true" alt="Cassette: Lava Chicken." data-size="line"> <a href="music-disc-cassettes\cassette-lava-chicken.md">Cassette: Lava Chicken</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_11.png?raw=true" alt="Cassette: 11." data-size="line"> <a href="music-disc-cassettes\cassette-11.md">Cassette: 11</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_13.png?raw=true" alt="Cassette: 13." data-size="line"> <a href="music-disc-cassettes\cassette-13.md">Cassette: 13</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_5.png?raw=true" alt="Cassette: 5." data-size="line"> <a href="music-disc-cassettes\5.md">Cassette: 5</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_blocks.png?raw=true" alt="Cassette: Blocks." data-size="line"> <a href="music-disc-cassettes\cassette-blocks.md">Cassette: Blocks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_cat.png?raw=true" alt="Cassette: Cat." data-size="line"> <a href="music-disc-cassettes\cassette-cat.md">Cassette: Cat</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_chirp.png?raw=true" alt="Cassette: Chirp." data-size="line"> <a href="music-disc-cassettes\cassette-chirp.md">Cassette: Chirp</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_far.png?raw=true" alt="Cassette: Far." data-size="line"> <a href="music-disc-cassettes\cassette-far.md">Cassette: Far</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_mall.png?raw=true" alt="Cassette: Mall." data-size="line"> <a href="music-disc-cassettes\cassette-mall.md">Cassette: Mall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_mellohi.png?raw=true" alt="Cassette: Mellohi." data-size="line"> <a href="music-disc-cassettes\cassette-mellohi.md">Cassette: Mellohi</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_otherside.png?raw=true" alt="Cassette: Otherside." data-size="line"> <a href="music-disc-cassettes\otherside.md">Cassette: Otherside</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_pigstep.png?raw=true" alt="Cassette: Pigstep." data-size="line"> <a href="music-disc-cassettes\pigstep.md">Cassette: Pigstep</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_relic.png?raw=true" alt="Cassette: Relic." data-size="line"> <a href="music-disc-cassettes\relic.md">Cassette: Relic</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_stal.png?raw=true" alt="Cassette: Stal." data-size="line"> <a href="music-disc-cassettes\cassette-stal.md">Cassette: Stal</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_strad.png?raw=true" alt="Cassette: Strad." data-size="line"> <a href="music-disc-cassettes\cassette-strad.md">Cassette: Strad</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_wait.png?raw=true" alt="Cassette: Wait." data-size="line"> <a href="music-disc-cassettes\cassette-wait.md">Cassette: Wait</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_mc_disc_ward.png?raw=true" alt="Cassette: Ward." data-size="line"> <a href="music-disc-cassettes\cassette-ward.md">Cassette: Ward</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_disc_precipice.png?raw=true" alt="Cassette: Precipice." data-size="line"> <a href="music-disc-cassettes\cassette-precipice.md">Cassette: Precipice</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cassette_tears.png?raw=true" alt="Cassette: Tears." data-size="line"> <a href="music-disc-cassettes\cassette-tears.md">Cassette: Tears</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_listener.png?raw=true" alt="Listener Spawn Egg." data-size="line"> <a href="">Listener Spawn Egg</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

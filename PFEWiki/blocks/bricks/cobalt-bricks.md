@@ -83,4 +83,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickWall.png?raw=true" alt="Cobalt Brick Wall." data-size="line"> <a href="..\walls\cobalt-brick-wall.md">Cobalt Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="Cobalt Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\cobalt-brick-slab.md">Cobalt Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="Cobalt Brick Stairs." data-size="line"> <a href="..\stairs\cobalt-brick-stairs.md">Cobalt Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="Cracked Cobalt Bricks." data-size="line"> <a href="cracked-cobalt-bricks.md">Cracked Cobalt Bricks</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

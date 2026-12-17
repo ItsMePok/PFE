@@ -81,4 +81,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBrickWall.png?raw=true" alt="Onyx Brick Wall." data-size="line"> <a href="..\walls\onyx-brick-wall.md">Onyx Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedOnyxBricks.png?raw=true" alt="Cracked Onyx Bricks." data-size="line"> <a href="cracked-onyx-bricks.md">Cracked Onyx Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBricksSlab.png?raw=true" alt="Onyx Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\onyx-brick-slab.md">Onyx Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/OnyxBrickStairs.png?raw=true" alt="Onyx Brick Stairs." data-size="line"> <a href="..\stairs\onyx-brick-stairs.md">Onyx Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -44,4 +44,26 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_hider.png?raw=true" alt="Armor Stand Hider." data-size="line"> <a href="..\..\tools\armor-stand-tools\armor-stand-hider.md">Armor Stand Hider</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_remover.png?raw=true" alt="Armor Stand Remover." data-size="line"> <a href="..\..\tools\armor-stand-tools\armor-stand-remover.md">Armor Stand Remover</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_unhider.png?raw=true" alt="Armor Stand Un-Hider." data-size="line"> <a href="..\..\tools\armor-stand-tools\armor-stand-un-hider.md">Armor Stand Un-Hider</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="Panic Button." data-size="line"> <a href="..\..\tools\misc\panic-button.md">Panic Button</a>
+
+  * <img src="undefined" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/sundial.png?raw=true" alt="Sundial." data-size="line"> <a href="..\..\tools\misc\sundial.md">Sundial</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/ChargedCobaltBlock.png?raw=true" alt="Charged Cobalt Block." data-size="line"> <a href="..\..\blocks\misc\charged-cobalt-block.md">Charged Cobalt Block</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

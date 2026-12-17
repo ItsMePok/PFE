@@ -74,4 +74,20 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralSlab.png?raw=true" alt="Raw Astral Slab." data-size="line"> <a href="..\slabs\raw-ore-slabs\raw-astral-slab.md">Raw Astral Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="Block of Astral." data-size="line"> <a href="..\ore-blocks\block-of-astral.md">Block of Astral</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RawAstralStairs.png?raw=true" alt="Raw Astral Stairs." data-size="line"> <a href="..\stairs\raw-astral-stairs.md">Raw Astral Stairs</a>
+
+  * <img src="undefined" alt="Gravity Gem." data-size="line"> <a href="..\..\items\gems\gravity-gem.md">Gravity Gem</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

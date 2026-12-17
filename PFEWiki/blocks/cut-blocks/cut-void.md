@@ -79,4 +79,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBulb.png?raw=true" alt="Void Bulb." data-size="line"> <a href="..\bulbs\void-bulb.md">Void Bulb</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidSlab.png?raw=true" alt="Cut Void Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-void-slab.md">Cut Void Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutVoidStairs.png?raw=true" alt="Cut Void Stairs." data-size="line"> <a href="..\stairs\cut-void-stairs.md">Cut Void Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricks.png?raw=true" alt="Void Bricks." data-size="line"> <a href="..\bricks\void-bricks.md">Void Bricks</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

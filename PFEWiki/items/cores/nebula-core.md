@@ -50,4 +50,24 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_magnet.png?raw=true" alt="Nebula Magnet." data-size="line"> <a href="..\..\tools\magnets\nebula-magnet.md">Nebula Magnet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/player_magnet.png?raw=true" alt="Player Magnet." data-size="line"> <a href="..\..\tools\magnets\player-magnet.md">Player Magnet</a>
+
+  * <img src="undefined" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_pickaxe.png?raw=true" alt="Nebula Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\nebula-pickaxe.md">Nebula Pickaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_claymore.png?raw=true" alt="Nebula Claymore." data-size="line"> <a href="..\..\weapons\claymores\nebula-claymore.md">Nebula Claymore</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_sword.png?raw=true" alt="Nebula Sword." data-size="line"> <a href="..\..\weapons\swords\nebula-sword.md">Nebula Sword</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

@@ -81,4 +81,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBrickWall.png?raw=true" alt="Void Brick Wall." data-size="line"> <a href="..\walls\void-brick-wall.md">Void Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedVoidBricks.png?raw=true" alt="Cracked Void Bricks." data-size="line"> <a href="cracked-void-bricks.md">Cracked Void Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBricksSlab.png?raw=true" alt="Void Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\void-brick-slab.md">Void Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/VoidBrickStairs.png?raw=true" alt="Void Brick Stairs." data-size="line"> <a href="..\stairs\void-brick-stairs.md">Void Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

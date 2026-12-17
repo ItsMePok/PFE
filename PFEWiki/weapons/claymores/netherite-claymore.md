@@ -26,4 +26,14 @@ description: Last updated to match v1.3.06
   * <img src="https://minecraft.wiki/images/Block_of_Netherite_JE1_BE1.png?a781f" alt="Block of Netherite." data-size="line"> <a href="https://minecraft.wiki/w/Block_of_Netherite">Block of Netherite</a> <mark style="color:yellow;">(1350)</mark>
   * <img src="https://minecraft.wiki/images/Netherite_Scrap_JE2_BE1.png?ef2a4" alt="Netherite Scrap." data-size="line"> <a href="https://minecraft.wiki/w/Netherite_Scrap">Netherite Scrap</a> <mark style="color:yellow;">(338)</mark>
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/creedite_claymore.png?raw=true" alt="Creedite Claymore." data-size="line"> <a href="creedite-claymore.md">Creedite Claymore</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

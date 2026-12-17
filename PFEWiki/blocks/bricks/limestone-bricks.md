@@ -83,4 +83,20 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedLimestoneBricks.png?raw=true" alt="Cracked Limestone Bricks." data-size="line"> <a href="cracked-limestone-bricks.md">Cracked Limestone Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickSlab.png?raw=true" alt="Limestone Brick Slab." data-size="line"> <a href="..\slabs\brick-slabs\limestone-brick-slab.md">Limestone Brick Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickStairs.png?raw=true" alt="Limestone Brick Stairs." data-size="line"> <a href="..\stairs\limestone-brick-stairs.md">Limestone Brick Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBrickWall.png?raw=true" alt="Limestone Brick Wall." data-size="line"> <a href="..\walls\limestone-brick-wall.md">Limestone Brick Wall</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

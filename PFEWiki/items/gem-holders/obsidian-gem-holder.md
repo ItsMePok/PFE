@@ -42,4 +42,18 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/grim_ring.png?raw=true" alt="Grim Ring." data-size="line"> <a href="..\..\tools\rings\grim-ring.md">Grim Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ore_ring.png?raw=true" alt="Ore Ring." data-size="line"> <a href="..\..\tools\rings\ore-ring.md">Ore Ring</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/volt_ring.png?raw=true" alt="Volt Ring." data-size="line"> <a href="..\..\tools\rings\volt-ring.md">Volt Ring</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

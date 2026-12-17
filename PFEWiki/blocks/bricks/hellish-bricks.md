@@ -83,4 +83,20 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBrickWall.png?raw=true" alt="Hellish Brick Wall." data-size="line"> <a href="..\walls\hellish-brick-wall.md">Hellish Brick Wall</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedHellishBricks.png?raw=true" alt="Cracked Hellish Bricks." data-size="line"> <a href="cracked-hellish-bricks.md">Cracked Hellish Bricks</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBricksSlab.png?raw=true" alt="Hellish Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\hellish-brick-slab.md">Hellish Bricks Slab</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HellishBrickStairs.png?raw=true" alt="Hellish Brick Stairs." data-size="line"> <a href="..\stairs\hellish-brick-stairs.md">Hellish Brick Stairs</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

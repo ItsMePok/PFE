@@ -60,4 +60,16 @@ Recipe can be unlocked with:
 {% endtab %}
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstoneStairs.png?raw=true" alt="Polished Shadowstone Stairs." data-size="line"> <a href="..\stairs\polished-shadowstone-stairs.md">Polished Shadowstone Stairs</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/PolishedShadowstoneSlab.png?raw=true" alt="Polished Shadowstone Slab." data-size="line"> <a href="..\slabs\misc-slabs\polished-shadowstone-slab.md">Polished Shadowstone Slab</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool

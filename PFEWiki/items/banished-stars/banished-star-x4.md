@@ -56,4 +56,34 @@ Recipe can be unlocked with:
 
 {% endtabs %}
 
+## <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/upgrade.png?raw=true" alt="" data-size="line"> Used in recipes for:
+
+<details>
+
+<summary>Items</summary>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_listener.png?raw=true" alt="Listener Spawn Egg." data-size="line"> <a href="">Listener Spawn Egg</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/jackhammer.png?raw=true" alt="Jackhammer." data-size="line"> <a href="..\..\tools\misc\jackhammer.md">Jackhammer</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/rocket_replenisher.png?raw=true" alt="Rocket Replenisher." data-size="line"> <a href="..\..\tools\misc\rocket-replenisher.md">Rocket Replenisher</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ban_hammer_grip.png?raw=true" alt="Banished Hammer Grip." data-size="line"> <a href="..\..\tools\ban-hammer\ban-hammer-grip.md">Banished Hammer Grip</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_boots.png?raw=true" alt="Banished Boots." data-size="line"> <a href="..\..\armor\boots\banished-boots.md">Banished Boots</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_chestplate.png?raw=true" alt="Banished Chestplate." data-size="line"> <a href="">Banished Chestplate</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_helmet.png?raw=true" alt="Banished Helmet." data-size="line"> <a href="..\..\armor\helmets\banished-helmet.md">Banished Helmet</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_leggings.png?raw=true" alt="Banished Leggings." data-size="line"> <a href="">Banished Leggings</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x5.png?raw=true" alt="Banished Star x5." data-size="line"> <a href="banished-star-x5.md">Banished Star x5</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_battleaxe.png?raw=true" alt="Banished Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\banished-battleaxe.md">Banished Battleaxe</a>
+
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/banished_star_x3.png?raw=true" alt="Banished Star x3." data-size="line"> <a href="banished-star-x3.md">Banished Star x3</a>
+
+</details>
+
 This page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool
