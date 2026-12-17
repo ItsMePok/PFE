@@ -32,7 +32,7 @@ description: Last updated to match v1.3.06
 ||||
 | :-: | :-: | :-: |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/astral_ingot.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true) |
-| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) | ![](undefined) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galactic_scythe.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) |
 | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/MiscIcons/Blank.png?raw=true) |
 
 Items:
@@ -41,7 +41,7 @@ Items:
 
 * 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-astral.md">Block of Astral</a>
 
-*  <img src="undefined" alt="" data-size="line"> <a href="galaxy-scythe.md">Galactic Scythe</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galactic_scythe.png?raw=true" alt="" data-size="line"> <a href="galaxy-scythe.md">Galactic Scythe</a>
 
 *  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/platinum_upgrade_core.png?raw=true" alt="" data-size="line"> <a href="..\..\items\cores\platinum-upgrade-core.md">Platinum Upgrade Core</a>
 
@@ -51,7 +51,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> <a href="galaxy-scythe.md">Galactic Scythe</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galactic_scythe.png?raw=true" alt="" data-size="line"> <a href="galaxy-scythe.md">Galactic Scythe</a>
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/AstralBlock.png?raw=true" alt="" data-size="line"> <a href="..\..\blocks\ore-blocks\block-of-astral.md">Block of Astral</a>
 

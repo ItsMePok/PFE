@@ -60,7 +60,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/player_magnet.png?raw=true" alt="Player Magnet." data-size="line"> <a href="..\..\tools\magnets\player-magnet.md">Player Magnet</a>
 
-  * <img src="undefined" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/quantum_teleporter.png?raw=true" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_pickaxe.png?raw=true" alt="Nebula Pickaxe." data-size="line"> <a href="..\..\tools\pickaxes\nebula-pickaxe.md">Nebula Pickaxe</a>
 

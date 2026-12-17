@@ -116,7 +116,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_claymore.png?raw=true" alt="Void Claymore." data-size="line"> <a href="..\..\weapons\claymores\void-claymore.md">Void Claymore</a>
 
-  * <img src="undefined" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_sword.png?raw=true" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_nugget.png?raw=true" alt="Void Nugget." data-size="line"> <a href="..\nuggets\void-nugget.md">Void Nugget</a>
 

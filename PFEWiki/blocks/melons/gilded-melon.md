@@ -59,7 +59,7 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CarvedMelon.png?raw=true" alt="" data-size="line"> <a href="carved-melon.md">Carved Melon</a>
 
-* <img src="undefined" alt="" data-size="line"> <a href="carved-gilded-melon.md">Gilded Carved Melon</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GildedCarvedMelon.png?raw=true" alt="" data-size="line"> <a href="carved-gilded-melon.md">Gilded Carved Melon</a>
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CarvedCarvedMelon.png?raw=true" alt="" data-size="line"> <a href="carved-carved-melon.md">Carved Carved Melon</a>
 

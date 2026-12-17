@@ -75,7 +75,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galaxy_claymore.png?raw=true" alt="Galaxy Claymore." data-size="line"> <a href="..\..\weapons\claymores\galaxy-claymore.md">Galaxy Claymore</a>
 
-  * <img src="undefined" alt="Galactic Scythe." data-size="line"> <a href="..\..\weapons\scythes\galaxy-scythe.md">Galactic Scythe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galactic_scythe.png?raw=true" alt="Galactic Scythe." data-size="line"> <a href="..\..\weapons\scythes\galaxy-scythe.md">Galactic Scythe</a>
 
 </details>
 

@@ -81,7 +81,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_scythe.png?raw=true" alt="Void Scythe." data-size="line"> <a href="..\..\weapons\scythes\void-scythe.md">Void Scythe</a>
 
-  * <img src="undefined" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_sword.png?raw=true" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_hat.png?raw=true" alt="Shadow Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\shadow-robe-helmet.md">Shadow Robe Helmet</a>
 

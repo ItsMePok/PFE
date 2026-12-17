@@ -32,7 +32,7 @@ description: Last updated to match v1.3.06
 
 <summary>Items</summary>
 
-  * <img src="undefined" alt="Molten Battleaxe." data-size="line"> <a href="molten-battleaxe.md">Molten Battleaxe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_battleaxe.png?raw=true" alt="Molten Battleaxe." data-size="line"> <a href="molten-battleaxe.md">Molten Battleaxe</a>
 
 </details>
 

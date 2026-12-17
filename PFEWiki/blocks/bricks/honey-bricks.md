@@ -101,7 +101,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTiles.png?raw=true" alt="Honey Tiles." data-size="line"> <a href="..\misc\honey-tiles.md">Honey Tiles</a>
 
-  * <img src="undefined" alt="Honey Tiles Slab." data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTilesSlab.png?raw=true" alt="Honey Tiles Slab." data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileStairs.png?raw=true" alt="Honey Tile Stairs." data-size="line"> <a href="..\stairs\honey-tile-stairs.md">Honey Tile Stairs</a>
 

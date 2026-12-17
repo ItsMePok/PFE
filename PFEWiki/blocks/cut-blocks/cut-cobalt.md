@@ -87,9 +87,9 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/Barometer.png?raw=true" alt="Barometer." data-size="line"> <a href="..\automation\barometer.md">Barometer</a>
 
-  * <img src="undefined" alt="Cobalt Bricks." data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricks.png?raw=true" alt="Cobalt Bricks." data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
 
-  * <img src="undefined" alt="Cobalt Bulb." data-size="line"> <a href="..\bulbs\cobalt-bulb.md">Cobalt Bulb</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBulb.png?raw=true" alt="Cobalt Bulb." data-size="line"> <a href="..\bulbs\cobalt-bulb.md">Cobalt Bulb</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutCobaltSlab.png?raw=true" alt="Cut Cobalt Slab." data-size="line"> <a href="..\slabs\cut-slabs\cut-cobalt-slab.md">Cut Cobalt Slab</a>
 

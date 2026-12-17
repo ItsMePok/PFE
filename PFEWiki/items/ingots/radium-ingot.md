@@ -118,7 +118,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_claymore.png?raw=true" alt="Radium Claymore." data-size="line"> <a href="..\..\weapons\claymores\radium-claymore.md">Radium Claymore</a>
 
-  * <img src="undefined" alt="Radium Scythe." data-size="line"> <a href="..\..\weapons\scythes\radium-scythe.md">Radium Scythe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_scythe.png?raw=true" alt="Radium Scythe." data-size="line"> <a href="..\..\weapons\scythes\radium-scythe.md">Radium Scythe</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_nugget.png?raw=true" alt="Radium Nugget." data-size="line"> <a href="..\nuggets\radium-nugget.md">Radium Nugget</a>
 

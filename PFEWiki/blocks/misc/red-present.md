@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Red Present
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/RedPresent.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:present**</mark> <a href="#identifier" id="identifier"></a>
 

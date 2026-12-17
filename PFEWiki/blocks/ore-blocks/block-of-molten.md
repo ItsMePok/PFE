@@ -71,7 +71,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_haxel.png?raw=true" alt="Molten Haxel." data-size="line"> <a href="..\..\tools\haxel\molten-haxel.md">Molten Haxel</a>
 
-  * <img src="undefined" alt="Molten Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\molten-battleaxe.md">Molten Battleaxe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_battleaxe.png?raw=true" alt="Molten Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\molten-battleaxe.md">Molten Battleaxe</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_claymore.png?raw=true" alt="Molten Claymore." data-size="line"> <a href="..\..\weapons\claymores\molten-claymore.md">Molten Claymore</a>
 

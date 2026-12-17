@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Cracked Cobalt Bricks Slab
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricksSlab.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:cracked\_cobalt\_bricks\_slab**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -40,7 +40,7 @@ Items:
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> <a href="cracked-cobalt-brick-slab.md">Cracked Cobalt Bricks Slab</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricksSlab.png?raw=true" alt="" data-size="line"> <a href="cracked-cobalt-brick-slab.md">Cracked Cobalt Bricks Slab</a>
 
 Recipe can be unlocked with:
 
@@ -48,14 +48,14 @@ Recipe can be unlocked with:
 
 * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_ingot.png?raw=true" alt="" data-size="line"> <a href="..\..\..\items\ingots\cobalt-ingot.md">Cobalt Ingot</a>
 
-* <img src="undefined" alt="" data-size="line"> <a href="..\..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
 
 {% endtab %}
 
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\cracked-cobalt-bricks.md">Cracked Cobalt Bricks</a></td><td><img src="undefined" alt="" data-size="line"> Cracked Cobalt Bricks Slab</td><td>2</td></tr></tbody></table>
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricks.png?raw=true" alt="" data-size="line"> <a href="..\..\bricks\cracked-cobalt-bricks.md">Cracked Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CrackedCobaltBricksSlab.png?raw=true" alt="" data-size="line"> Cracked Cobalt Bricks Slab</td><td>2</td></tr></tbody></table>
 
 {% endtab %}
 {% endtabs %}

@@ -78,11 +78,11 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_battleaxe.png?raw=true" alt="Cobalt Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\cobalt-battlaxe.md">Cobalt Battleaxe</a>
 
-  * <img src="undefined" alt="Molten Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\molten-battleaxe.md">Molten Battleaxe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_battleaxe.png?raw=true" alt="Molten Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\molten-battleaxe.md">Molten Battleaxe</a>
 
-  * <img src="undefined" alt="Radium Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\radium-battlaxe.md">Radium Battleaxe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_battleaxe.png?raw=true" alt="Radium Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\radium-battlaxe.md">Radium Battleaxe</a>
 
-  * <img src="undefined" alt="Shade Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\shade-battlaxe.md">Shade Battleaxe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_battleaxe.png?raw=true" alt="Shade Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\shade-battlaxe.md">Shade Battleaxe</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/onyx_claymore.png?raw=true" alt="Onyx Claymore." data-size="line"> <a href="..\..\weapons\claymores\onyx-claymore.md">Onyx Claymore</a>
 
@@ -90,7 +90,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_scythe.png?raw=true" alt="Cobalt Scythe." data-size="line"> <a href="..\..\weapons\scythes\cobalt-scythe.md">Cobalt Scythe</a>
 
-  * <img src="undefined" alt="Galactic Scythe." data-size="line"> <a href="..\..\weapons\scythes\galaxy-scythe.md">Galactic Scythe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galactic_scythe.png?raw=true" alt="Galactic Scythe." data-size="line"> <a href="..\..\weapons\scythes\galaxy-scythe.md">Galactic Scythe</a>
 
 </details>
 

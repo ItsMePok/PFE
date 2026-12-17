@@ -65,7 +65,7 @@ Recipe can be unlocked with:
 
 <summary>Items</summary>
 
-  * <img src="undefined" alt="Netherite Battleaxe." data-size="line"> <a href="netherite-battlaxe.md">Netherite Battleaxe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/netherite_battleaxe.png?raw=true" alt="Netherite Battleaxe." data-size="line"> <a href="netherite-battlaxe.md">Netherite Battleaxe</a>
 
 </details>
 

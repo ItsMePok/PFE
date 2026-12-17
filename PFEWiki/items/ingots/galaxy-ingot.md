@@ -90,7 +90,7 @@ Recipe can be unlocked with:
 
 <summary>Items</summary>
 
-  * <img src="undefined" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/quantum_teleporter.png?raw=true" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/GalaxyBlock.png?raw=true" alt="Block of Galaxy." data-size="line"> <a href="..\..\blocks\ore-blocks\galaxy-block.md">Block of Galaxy</a>
 

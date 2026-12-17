@@ -57,7 +57,7 @@ Recipe can be unlocked with:
 
 <summary>Items</summary>
 
-  * <img src="undefined" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/quantum_teleporter.png?raw=true" alt="Quantum Teleporter." data-size="line"> <a href="..\..\tools\magnets\quantum-teleporter.md">Quantum Teleporter</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CutRadium.png?raw=true" alt="Cut Radium." data-size="line"> <a href="..\cut-blocks\cut-radium.md">Cut Radium</a>
 
@@ -75,11 +75,11 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_haxel.png?raw=true" alt="Radium Haxel." data-size="line"> <a href="..\..\tools\haxel\radium-haxel.md">Radium Haxel</a>
 
-  * <img src="undefined" alt="Radium Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\radium-battlaxe.md">Radium Battleaxe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_battleaxe.png?raw=true" alt="Radium Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\radium-battlaxe.md">Radium Battleaxe</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_claymore.png?raw=true" alt="Radium Claymore." data-size="line"> <a href="..\..\weapons\claymores\radium-claymore.md">Radium Claymore</a>
 
-  * <img src="undefined" alt="Radium Scythe." data-size="line"> <a href="..\..\weapons\scythes\radium-scythe.md">Radium Scythe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_scythe.png?raw=true" alt="Radium Scythe." data-size="line"> <a href="..\..\weapons\scythes\radium-scythe.md">Radium Scythe</a>
 
 </details>
 

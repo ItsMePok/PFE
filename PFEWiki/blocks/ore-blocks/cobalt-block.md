@@ -67,7 +67,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricksSlab.png?raw=true" alt="Cobalt Bricks Slab." data-size="line"> <a href="..\slabs\brick-slabs\cobalt-brick-slab.md">Cobalt Bricks Slab</a>
 
-  * <img src="undefined" alt="Cobalt Bricks." data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricks.png?raw=true" alt="Cobalt Bricks." data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickStairs.png?raw=true" alt="Cobalt Brick Stairs." data-size="line"> <a href="..\stairs\cobalt-brick-stairs.md">Cobalt Brick Stairs</a>
 

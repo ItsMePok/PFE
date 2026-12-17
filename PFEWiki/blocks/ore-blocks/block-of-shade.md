@@ -81,7 +81,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_upgrader.png?raw=true" alt="Shade Upgrader." data-size="line"> <a href="..\..\tools\upgraders\shade-upgrader.md">Shade Upgrader</a>
 
-  * <img src="undefined" alt="Shade Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\shade-battlaxe.md">Shade Battleaxe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_battleaxe.png?raw=true" alt="Shade Battleaxe." data-size="line"> <a href="..\..\weapons\battleaxes\shade-battlaxe.md">Shade Battleaxe</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_claymore.png?raw=true" alt="Shade Claymore." data-size="line"> <a href="..\..\weapons\claymores\shade-claymore.md">Shade Claymore</a>
 

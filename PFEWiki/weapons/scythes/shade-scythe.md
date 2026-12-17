@@ -67,7 +67,7 @@ Recipe can be unlocked with:
 
 <summary>Items</summary>
 
-  * <img src="undefined" alt="Radium Scythe." data-size="line"> <a href="radium-scythe.md">Radium Scythe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_scythe.png?raw=true" alt="Radium Scythe." data-size="line"> <a href="radium-scythe.md">Radium Scythe</a>
 
 </details>
 

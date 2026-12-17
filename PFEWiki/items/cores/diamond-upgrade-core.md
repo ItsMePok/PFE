@@ -90,7 +90,7 @@ description: Last updated to match v1.3.06
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_scythe.png?raw=true" alt="Medic Scythe." data-size="line"> <a href="..\..\weapons\scythes\medic-scythe.md">Medic Scythe</a>
 
-  * <img src="undefined" alt="Radium Scythe." data-size="line"> <a href="..\..\weapons\scythes\radium-scythe.md">Radium Scythe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/radium_scythe.png?raw=true" alt="Radium Scythe." data-size="line"> <a href="..\..\weapons\scythes\radium-scythe.md">Radium Scythe</a>
 
 </details>
 

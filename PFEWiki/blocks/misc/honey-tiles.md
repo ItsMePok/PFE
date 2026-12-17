@@ -70,12 +70,12 @@ Recipe can be unlocked with:
 
 |||
 | :-: | :-: |
-| ![](undefined) | ![](undefined) |
+| ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTilesSlab.png?raw=true) | ![](https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTilesSlab.png?raw=true) |
 
 
 Items:
 
-* 2x <img src="undefined" alt="" data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
+* 2x <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTilesSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
 
 Outputs:
 
@@ -83,7 +83,7 @@ Outputs:
 
 Recipe can be unlocked with:
 
-* <img src="undefined" alt="" data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
+* <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTilesSlab.png?raw=true" alt="" data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
 
 {% endtab %}
 
@@ -95,7 +95,7 @@ Recipe can be unlocked with:
 
 <summary>Items</summary>
 
-  * <img src="undefined" alt="Honey Tiles Slab." data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTilesSlab.png?raw=true" alt="Honey Tiles Slab." data-size="line"> <a href="..\slabs\misc-slabs\honey-tile-slab.md">Honey Tiles Slab</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/HoneyTileStairs.png?raw=true" alt="Honey Tile Stairs." data-size="line"> <a href="..\stairs\honey-tile-stairs.md">Honey Tile Stairs</a>
 

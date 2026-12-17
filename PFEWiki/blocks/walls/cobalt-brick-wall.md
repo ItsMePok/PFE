@@ -30,7 +30,7 @@ description: Last updated to match v1.3.06
 {% tab title="Stonecutting" %}
 <figure><img src="https://minecraft.wiki/images/Stonecutter_JE2_BE1.gif?bb269" alt=""><figcaption><p>Cut with the<br><a href="https://minecraft.wiki/w/Stonecutter">Stonecutter</a></p></figcaption></figure>
 
-<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="undefined" alt="" data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickWall.png?raw=true" alt="" data-size="line"> Cobalt Brick Wall</td><td>1</td></tr></tbody></table>
+<table><thead><tr><th>Input</th><th>Output</th><th data-type="number">Amount</th></tr></thead><tbody><tr><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBricks.png?raw=true" alt="" data-size="line"> <a href="..\bricks\cobalt-bricks.md">Cobalt Bricks</a></td><td><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobaltBrickWall.png?raw=true" alt="" data-size="line"> Cobalt Brick Wall</td><td>1</td></tr></tbody></table>
 
 {% endtab %}
 {% endtabs %}

@@ -76,7 +76,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CobbledLimestoneStairs.png?raw=true" alt="Cobbled Limestone Stairs." data-size="line"> <a href="..\stairs\cobbled-limestone-stairs.md">Cobbled Limestone Stairs</a>
 
-  * <img src="undefined" alt="Cornered Chamfered Limestone." data-size="line"> <a href="cornered-chamfered-limestone.md">Cornered Chamfered Limestone</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/CorneredChamferedLimestone.png?raw=true" alt="Cornered Chamfered Limestone." data-size="line"> <a href="cornered-chamfered-limestone.md">Cornered Chamfered Limestone</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/blockRenders/LimestoneBricks.png?raw=true" alt="Limestone Bricks." data-size="line"> <a href="..\bricks\limestone-bricks.md">Limestone Bricks</a>
 

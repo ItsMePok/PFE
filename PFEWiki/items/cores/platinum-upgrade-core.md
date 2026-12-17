@@ -40,7 +40,7 @@ description: Last updated to match v1.3.06
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/death_scythe.png?raw=true" alt="Death Scythe." data-size="line"> <a href="..\..\weapons\scythes\death-scythe.md">Death Scythe</a>
 
-  * <img src="undefined" alt="Galactic Scythe." data-size="line"> <a href="..\..\weapons\scythes\galaxy-scythe.md">Galactic Scythe</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/galactic_scythe.png?raw=true" alt="Galactic Scythe." data-size="line"> <a href="..\..\weapons\scythes\galaxy-scythe.md">Galactic Scythe</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_scythe.png?raw=true" alt="Nebula Scythe." data-size="line"> <a href="..\..\weapons\scythes\nebula-scythe.md">Nebula Scythe</a>
 
@@ -50,7 +50,7 @@ description: Last updated to match v1.3.06
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nebula_sword.png?raw=true" alt="Nebula Sword." data-size="line"> <a href="..\..\weapons\swords\nebula-sword.md">Nebula Sword</a>
 
-  * <img src="undefined" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/void_sword.png?raw=true" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
 
 </details>
 
