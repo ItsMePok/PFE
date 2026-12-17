@@ -75,7 +75,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/molten_claymore.png?raw=true" alt="Molten Claymore." data-size="line"> <a href="..\..\weapons\claymores\molten-claymore.md">Molten Claymore</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ember_robe_helmet.png?raw=true" alt="Ember Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\ember-robe-helmet.md">Ember Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ember_robe_hat.png?raw=true" alt="Ember Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\ember-robe-helmet.md">Ember Robe Helmet</a>
 
 </details>
 

@@ -87,7 +87,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shade_scythe.png?raw=true" alt="Shade Scythe." data-size="line"> <a href="..\..\weapons\scythes\shade-scythe.md">Shade Scythe</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/heroic_robe_helmet.png?raw=true" alt="Heroic Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\heroic-robe-helmet.md">Heroic Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/heroic_robe_hat.png?raw=true" alt="Heroic Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\heroic-robe-helmet.md">Heroic Robe Helmet</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/heroic_robe_chestplate.png?raw=true" alt="Heroic Robe Chestplate." data-size="line"> <a href="..\..\armor\chestplates\heroic-robe-chestplate.md">Heroic Robe Chestplate</a>
 

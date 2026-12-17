@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Hasted Robe Helmet
 
-<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_helmet.png?raw=true" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_hat.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:hasted\_robe\_helmet**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -49,7 +49,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_helmet.png?raw=true" alt="" data-size="line"> <a href="hasted-robe-helmet.md">Hasted Robe Helmet</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_hat.png?raw=true" alt="" data-size="line"> <a href="hasted-robe-helmet.md">Hasted Robe Helmet</a>
 
 Recipe can be unlocked with:
 

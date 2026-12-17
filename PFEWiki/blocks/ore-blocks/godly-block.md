@@ -81,7 +81,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/godly_scythe.png?raw=true" alt="Godly Scythe." data-size="line"> <a href="..\..\weapons\scythes\godly-scythe.md">Godly Scythe</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_helmet.png?raw=true" alt="Hasted Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\hasted-robe-helmet.md">Hasted Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_hat.png?raw=true" alt="Hasted Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\hasted-robe-helmet.md">Hasted Robe Helmet</a>
 
 </details>
 

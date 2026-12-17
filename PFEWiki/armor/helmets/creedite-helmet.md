@@ -31,21 +31,21 @@ description: Last updated to match v1.3.06
 
 <summary>Items</summary>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ember_robe_helmet.png?raw=true" alt="Ember Robe Helmet." data-size="line"> <a href="ember-robe-helmet.md">Ember Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/ember_robe_hat.png?raw=true" alt="Ember Robe Helmet." data-size="line"> <a href="ember-robe-helmet.md">Ember Robe Helmet</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/feather_robe_helmet.png?raw=true" alt="Feather Robe Helmet." data-size="line"> <a href="feather-robe-helmet.md">Feather Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/feather_robe_hat.png?raw=true" alt="Feather Robe Helmet." data-size="line"> <a href="feather-robe-helmet.md">Feather Robe Helmet</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_helmet.png?raw=true" alt="Gluttony Robe Helmet." data-size="line"> <a href="gluttony-robe-helmet.md">Gluttony Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_hat.png?raw=true" alt="Gluttony Robe Helmet." data-size="line"> <a href="gluttony-robe-helmet.md">Gluttony Robe Helmet</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_helmet.png?raw=true" alt="Hasted Robe Helmet." data-size="line"> <a href="hasted-robe-helmet.md">Hasted Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/hasted_robe_hat.png?raw=true" alt="Hasted Robe Helmet." data-size="line"> <a href="hasted-robe-helmet.md">Hasted Robe Helmet</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/heroic_robe_helmet.png?raw=true" alt="Heroic Robe Helmet." data-size="line"> <a href="heroic-robe-helmet.md">Heroic Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/heroic_robe_hat.png?raw=true" alt="Heroic Robe Helmet." data-size="line"> <a href="heroic-robe-helmet.md">Heroic Robe Helmet</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_helmet.png?raw=true" alt="Shadow Robe Helmet." data-size="line"> <a href="shadow-robe-helmet.md">Shadow Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_hat.png?raw=true" alt="Shadow Robe Helmet." data-size="line"> <a href="shadow-robe-helmet.md">Shadow Robe Helmet</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_helmet.png?raw=true" alt="Springy Robe Helmet." data-size="line"> <a href="springy-robey-helmet.md">Springy Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/springy_robey_hat.png?raw=true" alt="Springy Robe Helmet." data-size="line"> <a href="springy-robey-helmet.md">Springy Robe Helmet</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/swift_robe_helmet.png?raw=true" alt="Swift Robe Helmet." data-size="line"> <a href="swift-robe-helmet.md">Swift Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/swift_robe_hat.png?raw=true" alt="Swift Robe Helmet." data-size="line"> <a href="swift-robe-helmet.md">Swift Robe Helmet</a>
 
 </details>
 

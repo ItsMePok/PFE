@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Gluttony Robe Helmet
 
-<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_helmet.png?raw=true" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_hat.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:gluttony\_robe\_helmet**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -49,7 +49,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_helmet.png?raw=true" alt="" data-size="line"> <a href="gluttony-robe-helmet.md">Gluttony Robe Helmet</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_hat.png?raw=true" alt="" data-size="line"> <a href="gluttony-robe-helmet.md">Gluttony Robe Helmet</a>
 
 Recipe can be unlocked with:
 

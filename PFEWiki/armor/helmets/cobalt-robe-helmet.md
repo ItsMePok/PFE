@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Cobalt Robe Helmet
 
-<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_robe_helmet.png?raw=true" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/cobalt_robe_hat.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:cobalt\_robe\_helmet**</mark> <a href="#identifier" id="identifier"></a>
 

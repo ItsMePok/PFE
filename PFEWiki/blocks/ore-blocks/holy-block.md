@@ -77,7 +77,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/holy_scythe.png?raw=true" alt="Holy Scythe." data-size="line"> <a href="..\..\weapons\scythes\holy-scythe.md">Holy Scythe</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/feather_robe_helmet.png?raw=true" alt="Feather Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\feather-robe-helmet.md">Feather Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/feather_robe_hat.png?raw=true" alt="Feather Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\feather-robe-helmet.md">Feather Robe Helmet</a>
 
 </details>
 

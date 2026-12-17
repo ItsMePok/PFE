@@ -83,7 +83,7 @@ Recipe can be unlocked with:
 
   * <img src="undefined" alt="Void Sword." data-size="line"> <a href="..\..\weapons\swords\void-sword.md">Void Sword</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_helmet.png?raw=true" alt="Shadow Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\shadow-robe-helmet.md">Shadow Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_hat.png?raw=true" alt="Shadow Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\shadow-robe-helmet.md">Shadow Robe Helmet</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/shadow_robe_chestplate.png?raw=true" alt="Shadow Robe Chestplate." data-size="line"> <a href="..\..\armor\chestplates\shadow-robe-chestplate.md">Shadow Robe Chestplate</a>
 

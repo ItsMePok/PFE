@@ -75,7 +75,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/medic_scythe.png?raw=true" alt="Medic Scythe." data-size="line"> <a href="..\..\weapons\scythes\medic-scythe.md">Medic Scythe</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_helmet.png?raw=true" alt="Gluttony Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\gluttony-robe-helmet.md">Gluttony Robe Helmet</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/gluttony_robe_hat.png?raw=true" alt="Gluttony Robe Helmet." data-size="line"> <a href="..\..\armor\helmets\gluttony-robe-helmet.md">Gluttony Robe Helmet</a>
 
 </details>
 
