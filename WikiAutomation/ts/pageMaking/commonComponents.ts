@@ -1,5 +1,4 @@
 export { MakeIdentifierSection, MakePFECustomRecipesSection };
-import index from "../../index.json" with { type: "json" };
 import {
 	GetBlockFile,
 	GetDisplayNameByIdentifier,

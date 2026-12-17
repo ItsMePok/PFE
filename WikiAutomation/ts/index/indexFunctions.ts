@@ -1,10 +1,11 @@
 import { readFileSync, writeFileSync } from "node:fs";
-import index from "../../index.json" with { type: "json" };
 
 import {
 	FindItemByIdentifier,
+	FindItemPositionInIndex,
 	GetAllFilesInDirectory,
 	GetDisplayNameByIdentifier,
+	GetUniqueCharsFromStringSet,
 } from "../common.ts";
 import {
 	type LootTable,
@@ -13,14 +14,14 @@ import {
 	type BPRecipeFile,
 	type IndexFile,
 } from "../types.ts";
-import { BP_PATH, WIKI_SUMMARY_FILE } from "../consts.ts";
-
+import { BP_PATH, NAMESPACE, WIKI_SUMMARY_FILE } from "../consts.ts";
 export {
 	AddBlocksToIndex,
 	AddItemsToIndex,
 	AddRecipesToIndex,
 	AddWikiPageToIndex,
 	AddBlockLootTableToIndexItem,
+	AddUsedInRecipesToIndex,
 };
 
 function AddBlockLootTableToIndexItem(INDEX: IndexFile) {
@@ -109,7 +110,7 @@ function AddBlockLootTableToIndexItem(INDEX: IndexFile) {
 			}
 		}
 
-		writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
+		//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 	}
 }
 
@@ -139,7 +140,7 @@ function AddWikiPageToIndex(INDEX: IndexFile) {
 			);
 		}
 	}
-	writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
+	//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 }
 
 function AddBlocksToIndex(INDEX: IndexFile) {
@@ -175,7 +176,7 @@ function AddBlocksToIndex(INDEX: IndexFile) {
 			INDEX.index.with(pos, indexItem);
 		}
 
-		writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
+		//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 	}
 }
 
@@ -212,7 +213,7 @@ function AddItemsToIndex(INDEX: IndexFile) {
 			INDEX.index.with(pos, indexItem);
 		}
 
-		writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
+		//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 	}
 }
 
@@ -326,6 +327,95 @@ function AddRecipesToIndex(INDEX: IndexFile) {
 				}
 			}
 		}
-		writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
+		//writeFileSync("WikiAutomation/index.json", JSON.stringify(INDEX));
 	}
+}
+
+function AddUsedInRecipesToIndex(INDEX_FILE: IndexFile) {
+	let index = INDEX_FILE;
+	let files = GetAllFilesInDirectory(`${BP_PATH}/recipes/`);
+
+	//Check each file
+	for (const FILE of files) {
+		const FILE_PATH = FILE.parentPath + FILE.name;
+		const RECIPE: BPRecipeFile = JSON.parse(
+			readFileSync(FILE_PATH, { encoding: "utf8" }),
+		);
+
+		//Find resulting item
+		const RESULTING_ITEM = GetResultingItemFromRecipe(RECIPE);
+		if (RESULTING_ITEM == "") continue;
+		//Get every ingredient 	//Remove non namespace identifiers
+		const INGREDIENTS = GetAllIngredientsFromRecipe(RECIPE, NAMESPACE);
+
+		//Add result item to remaining ingredients
+		for (const INGREDIENT of INGREDIENTS) {
+			//get indexitem for that item
+			let item = FindItemByIdentifier(INGREDIENT, index);
+			if (!item) continue;
+			//Get ingredient position
+			const POS = FindItemPositionInIndex(item);
+			//add resulting item to used_in if not alreay there
+			if (item.components.used_in) {
+				if (!item.components.used_in.includes(RESULTING_ITEM)) {
+					item.components.used_in.push(RESULTING_ITEM);
+				}
+			} else {
+				item.components.used_in = [RESULTING_ITEM];
+			}
+			index.index.with(POS, item);
+		}
+	}
+	// Write
+	//writeFileSync("WikiAutomation/index.json", JSON.stringify(index));
+}
+
+function GetResultingItemFromRecipe(RECIPE: BPRecipeFile) {
+	let result = "";
+
+	result =
+		RECIPE["minecraft:recipe_shapeless"]?.result.item ??
+		RECIPE["minecraft:recipe_shaped"]?.result.item ??
+		"";
+	if (RECIPE["minecraft:recipe_furnace"]) {
+		if (typeof RECIPE["minecraft:recipe_furnace"].output == "object") {
+			result = RECIPE["minecraft:recipe_furnace"].output.item;
+		} else result = RECIPE["minecraft:recipe_furnace"].output;
+	}
+	return result;
+}
+
+function GetAllIngredientsFromRecipe(RECIPE: BPRecipeFile, FILTER?: string) {
+	let ingredients: string[] = [];
+
+	if (RECIPE["minecraft:recipe_shaped"]) {
+		let recipe = RECIPE["minecraft:recipe_shaped"];
+		for (const INGREDIENT of GetUniqueCharsFromStringSet(recipe.pattern)) {
+			if (INGREDIENT == " ") continue;
+			if (!ingredients.includes(recipe.key[INGREDIENT].item)) {
+				ingredients.push(recipe.key[INGREDIENT].item);
+			}
+		}
+	} else if (RECIPE["minecraft:recipe_shapeless"]) {
+		let recipe = RECIPE["minecraft:recipe_shapeless"];
+		for (const INGREDIENT of recipe.ingredients) {
+			if (!ingredients.includes(INGREDIENT.item)) {
+				ingredients.push(INGREDIENT.item);
+			}
+		}
+	} else if (RECIPE["minecraft:recipe_furnace"]) {
+		let recipe = RECIPE["minecraft:recipe_furnace"];
+		ingredients.push(recipe.input);
+	}
+	if (FILTER) {
+		let newList: string[] = [];
+		for (const INGREDIENT of ingredients) {
+			if (!INGREDIENT) continue;
+			if (INGREDIENT.includes(FILTER)) {
+				newList.push(INGREDIENT);
+			}
+		}
+		return newList;
+	}
+	return ingredients;
 }

@@ -10,8 +10,6 @@ import {
 	GetWikiPagePath,
 } from "../common.ts";
 
-import index from "../../index.json" with { type: "json" };
-
 import { type BPRecipeFile, type IndexItem } from "../types.ts";
 import { BP_PATH } from "../consts.ts";
 

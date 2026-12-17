@@ -1,4 +1,3 @@
-import index from "../index.json" with { type: "json" };
 import mc_index from "../minecraft_index.json" with { type: "json" };
 import { NOTE_SOUND } from "./consts.ts";
 
@@ -34,8 +33,8 @@ type MCIndexFile = {
 	[key: string]: { icon: string; wiki_page: string; name: string };
 };
 type IndexFile = {
-	default_info: { RP: string; BP: string };
-	dev: any[];
+	default_info?: { RP: string; BP: string };
+	dev?: any[];
 	index: IndexItem[];
 };
 type IndexItem = {
@@ -50,6 +49,8 @@ type IndexItem = {
 		additional_typing?: {};
 		recipes: string[];
 		in_loot_tables?: { type: "block"; origin: string; path: string }[];
+		custom_recipe_of?: string[]; // Identifier array
+		used_in?: string[]; // Identifier array
 		loot_table?: string;
 	};
 };

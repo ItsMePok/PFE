@@ -85,7 +85,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/automation/elevator_block.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/auto/elevator.block.json"
+				"block_file_path": "%BP_PATH%/blocks/auto/elevator.block.json",
+				"used_in": ["poke_pfe:omnivator"]
 			}
 		},
 		{
@@ -155,7 +156,13 @@
 					"%BP_PATH%/recipes/blocks/astral/astral_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/astral/astral_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/astral_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/astral_bricks.block.json",
+				"used_in": [
+					"poke_pfe:astral_bricks_slab",
+					"poke_pfe:astral_brick_stairs",
+					"poke_pfe:astral_brick_wall",
+					"poke_pfe:cracked_astral_bricks"
+				]
 			}
 		},
 		{
@@ -167,7 +174,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/banished/banished_bricks.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/banished_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/banished_bricks.block.json",
+				"used_in": ["poke_pfe:cracked_banished_bricks"]
 			}
 		},
 		{
@@ -181,7 +189,13 @@
 					"%BP_PATH%/recipes/blocks/cobalt/cobalt_bricks_slab_to_cobalt_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/cobalt/cobalt_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/cobalt_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/cobalt_bricks.block.json",
+				"used_in": [
+					"poke_pfe:cobalt_brick_wall",
+					"poke_pfe:cobalt_bricks_slab",
+					"poke_pfe:cobalt_brick_stairs",
+					"poke_pfe:cracked_cobalt_bricks"
+				]
 			}
 		},
 		{
@@ -195,7 +209,13 @@
 					"%BP_PATH%/recipes/blocks/death/death_bricks_slab_to_death_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/death/death_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/death_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/death_bricks.block.json",
+				"used_in": [
+					"poke_pfe:death_brick_wall",
+					"poke_pfe:cracked_death_bricks",
+					"poke_pfe:death_bricks_slab",
+					"poke_pfe:death_brick_stairs"
+				]
 			}
 		},
 		{
@@ -209,7 +229,13 @@
 					"%BP_PATH%/recipes/blocks/demonic/demonic_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/demonic/demonic_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/demonic_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/demonic_bricks.block.json",
+				"used_in": [
+					"poke_pfe:demonic_brick_wall",
+					"poke_pfe:cracked_demonic_bricks",
+					"poke_pfe:demonic_bricks_slab",
+					"poke_pfe:demonic_brick_stairs"
+				]
 			}
 		},
 		{
@@ -223,7 +249,12 @@
 					"%BP_PATH%/recipes/blocks/galaxy/galaxy_bricks_slab_to_galaxy_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/galaxy/galaxy_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/galaxy_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/galaxy_bricks.block.json",
+				"used_in": [
+					"poke_pfe:galaxy_brick_wall",
+					"poke_pfe:galaxy_bricks_slab",
+					"poke_pfe:galaxy_brick_stairs"
+				]
 			}
 		},
 		{
@@ -237,7 +268,13 @@
 					"%BP_PATH%/recipes/blocks/godly/godly_bricks_slab_to_godly_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/godly/godly_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/godly_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/godly_bricks.block.json",
+				"used_in": [
+					"poke_pfe:godly_brick_wall",
+					"poke_pfe:cracked_godly_bricks",
+					"poke_pfe:godly_bricks_slab",
+					"poke_pfe:godly_brick_stairs"
+				]
 			}
 		},
 		{
@@ -251,7 +288,13 @@
 					"%BP_PATH%/recipes/blocks/hellish/hellish_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/hellish/hellish_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/hellish_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/hellish_bricks.block.json",
+				"used_in": [
+					"poke_pfe:hellish_brick_wall",
+					"poke_pfe:cracked_hellish_bricks",
+					"poke_pfe:hellish_bricks_slab",
+					"poke_pfe:hellish_brick_stairs"
+				]
 			}
 		},
 		{
@@ -265,7 +308,13 @@
 					"%BP_PATH%/recipes/blocks/holy/holy_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/holy/holy_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/holy_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/holy_bricks.block.json",
+				"used_in": [
+					"poke_pfe:holy_brick_wall",
+					"poke_pfe:cracked_holy_bricks",
+					"poke_pfe:holy_bricks_slab",
+					"poke_pfe:holy_brick_stairs"
+				]
 			}
 		},
 		{
@@ -279,7 +328,20 @@
 					"%BP_PATH%/recipes/blocks/honey/honey_bricks_sc.recipe.json",
 					"%BP_PATH%/recipes/blocks/honey/honey_brick_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/honey_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/honey_bricks.block.json",
+				"used_in": [
+					"poke_pfe:honey_brick_wall",
+					"poke_pfe:chiseled_honey_bricks",
+					"poke_pfe:cracked_honey_bricks",
+					"poke_pfe:honey_bricks_slab",
+					"poke_pfe:honey_brick_stairs",
+					"poke_pfe:honey_drain",
+					"poke_pfe:honey_tiles",
+					"poke_pfe:honey_tiles_slab",
+					"poke_pfe:honey_tile_stairs",
+					"poke_pfe:honey_trapdoor",
+					"poke_pfe:honey_tile_wall"
+				]
 			}
 		},
 		{
@@ -293,7 +355,13 @@
 					"%BP_PATH%/recipes/blocks/limestone/limestone_bricks_sc.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/limestone_brick_slab_to_limestone_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/limestone_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/limestone_bricks.block.json",
+				"used_in": [
+					"poke_pfe:cracked_limestone_bricks",
+					"poke_pfe:limestone_brick_slab",
+					"poke_pfe:limestone_brick_stairs",
+					"poke_pfe:limestone_brick_wall"
+				]
 			}
 		},
 		{
@@ -307,7 +375,13 @@
 					"%BP_PATH%/recipes/blocks/medic/medic_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/medic/medic_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/medic_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/medic_bricks.block.json",
+				"used_in": [
+					"poke_pfe:medic_brick_wall",
+					"poke_pfe:cracked_medic_bricks",
+					"poke_pfe:medic_bricks_slab",
+					"poke_pfe:medic_brick_stairs"
+				]
 			}
 		},
 		{
@@ -321,7 +395,14 @@
 					"%BP_PATH%/recipes/blocks/molten/molten_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/molten/molten_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/molten_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/molten_bricks.block.json",
+				"used_in": [
+					"poke_pfe:alloy_forge",
+					"poke_pfe:molten_brick_wall",
+					"poke_pfe:cracked_molten_bricks",
+					"poke_pfe:molten_bricks_slab",
+					"poke_pfe:molten_brick_stairs"
+				]
 			}
 		},
 		{
@@ -335,7 +416,12 @@
 					"%BP_PATH%/recipes/blocks/nebula/nebula_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/nebula/nebula_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/nebula_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/nebula_bricks.block.json",
+				"used_in": [
+					"poke_pfe:nebula_brick_wall",
+					"poke_pfe:nebula_bricks_slab",
+					"poke_pfe:nebula_brick_stairs"
+				]
 			}
 		},
 		{
@@ -349,7 +435,13 @@
 					"%BP_PATH%/recipes/blocks/onyx/onyx_bricks_slab_to_onyx_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/onyx/onyx_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/onyx_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/onyx_bricks.block.json",
+				"used_in": [
+					"poke_pfe:onyx_brick_wall",
+					"poke_pfe:cracked_onyx_bricks",
+					"poke_pfe:onyx_bricks_slab",
+					"poke_pfe:onyx_brick_stairs"
+				]
 			}
 		},
 		{
@@ -363,7 +455,13 @@
 					"%BP_PATH%/recipes/blocks/radium/radium_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/radium/radium_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/radium_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/radium_bricks.block.json",
+				"used_in": [
+					"poke_pfe:radium_brick_wall",
+					"poke_pfe:cracked_radium_bricks",
+					"poke_pfe:radium_bricks_slab",
+					"poke_pfe:radium_brick_stairs"
+				]
 			}
 		},
 		{
@@ -377,7 +475,13 @@
 					"%BP_PATH%/recipes/blocks/shade/shade_bricks_slab_to_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/shade/shade_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/shade_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/shade_bricks.block.json",
+				"used_in": [
+					"poke_pfe:shade_brick_wall",
+					"poke_pfe:cracked_shade_bricks",
+					"poke_pfe:shade_bricks_slab",
+					"poke_pfe:shade_brick_stairs"
+				]
 			}
 		},
 		{
@@ -389,7 +493,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/shadowstone/shadowstone_bricks.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/shadowstone_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/shadowstone_bricks.block.json",
+				"used_in": ["poke_pfe:cracked_shadowstone_bricks"]
 			}
 		},
 		{
@@ -403,7 +508,13 @@
 					"%BP_PATH%/recipes/blocks/void/void_bricks_slab_to_void_bricks.recipe.json",
 					"%BP_PATH%/recipes/blocks/void/void_bricks_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/bricks/void_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bricks/void_bricks.block.json",
+				"used_in": [
+					"poke_pfe:void_brick_wall",
+					"poke_pfe:cracked_void_bricks",
+					"poke_pfe:void_bricks_slab",
+					"poke_pfe:void_brick_stairs"
+				]
 			}
 		},
 		{
@@ -483,7 +594,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/hellish/bulb.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/bulbs/hellish_bulb.block.json"
+				"block_file_path": "%BP_PATH%/blocks/bulbs/hellish_bulb.block.json",
+				"used_in": ["poke_pfe:spawn_the_logger"]
 			}
 		},
 		{
@@ -588,7 +700,12 @@
 					"%BP_PATH%/recipes/blocks/cobalt/chiseled_cobalt_slab_back_to_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/cobalt/chiseled_cobalt_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/chiseled_blocks/chiseled_cobalt.block.json"
+				"block_file_path": "%BP_PATH%/blocks/chiseled_blocks/chiseled_cobalt.block.json",
+				"used_in": [
+					"poke_pfe:charged_cobalt_block",
+					"poke_pfe:chiseled_cobalt_slab",
+					"poke_pfe:chiseled_cobalt_stairs"
+				]
 			}
 		},
 		{
@@ -624,7 +741,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/cobalt/cracked_cobalt_bricks.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cracked_bricks/cracked_cobalt_bricks.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cracked_bricks/cracked_cobalt_bricks.block.json",
+				"used_in": ["poke_pfe:cracked_cobalt_bricks_slab"]
 			}
 		},
 		{
@@ -883,7 +1001,24 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/crates/empty_crate.block.json",
-				"item_file_path": "%BP_PATH%/items/block_items/empty_crate.item.json"
+				"item_file_path": "%BP_PATH%/items/block_items/empty_crate.item.json",
+				"used_in": [
+					"poke_pfe:apple_crate",
+					"poke_pfe:beetroot_crate",
+					"poke_pfe:brown_mushroom_crate",
+					"poke_pfe:carrot_crate",
+					"poke_pfe:chorus_fruit_crate",
+					"poke_pfe:flint_crate",
+					"poke_pfe:glow_berry_crate",
+					"poke_pfe:melon_crate",
+					"poke_pfe:nether_wart_crate",
+					"poke_pfe:potato_crate",
+					"poke_pfe:pumpkin_crate",
+					"poke_pfe:red_mushroom_crate",
+					"poke_pfe:rotten_flesh_crate",
+					"poke_pfe:sugarcane_crate",
+					"poke_pfe:sweet_berry_crate"
+				]
 			}
 		},
 		{
@@ -1017,7 +1152,13 @@
 					"%BP_PATH%/recipes/blocks/astral/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/astral/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_astral.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_astral.block.json",
+				"used_in": [
+					"poke_pfe:astral_bricks",
+					"poke_pfe:astral_bulb",
+					"poke_pfe:cut_astral_stairs",
+					"poke_pfe:cut_astral_slab"
+				]
 			}
 		},
 		{
@@ -1031,7 +1172,14 @@
 					"%BP_PATH%/recipes/blocks/cobalt/cut_cobalt_slab_to_cut_cobalt.recipe.json",
 					"%BP_PATH%/recipes/blocks/cobalt/cut_cobalt_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_cobalt.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_cobalt.block.json",
+				"used_in": [
+					"poke_pfe:barometer",
+					"poke_pfe:cobalt_bricks",
+					"poke_pfe:cobalt_bulb",
+					"poke_pfe:cut_cobalt_slab",
+					"poke_pfe:cut_cobalt_stairs"
+				]
 			}
 		},
 		{
@@ -1045,7 +1193,13 @@
 					"%BP_PATH%/recipes/blocks/death/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/death/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_death.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_death.block.json",
+				"used_in": [
+					"poke_pfe:death_bulb",
+					"poke_pfe:cut_death_stairs",
+					"poke_pfe:cut_death_slab",
+					"poke_pfe:death_bricks"
+				]
 			}
 		},
 		{
@@ -1059,7 +1213,13 @@
 					"%BP_PATH%/recipes/blocks/demonic/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/demonic/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_demonic.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_demonic.block.json",
+				"used_in": [
+					"poke_pfe:demonic_bulb",
+					"poke_pfe:cut_demonic_stairs",
+					"poke_pfe:cut_demonic_slab",
+					"poke_pfe:demonic_bricks"
+				]
 			}
 		},
 		{
@@ -1073,7 +1233,13 @@
 					"%BP_PATH%/recipes/blocks/galaxy/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/galaxy/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_galaxy.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_galaxy.block.json",
+				"used_in": [
+					"poke_pfe:galaxy_bulb",
+					"poke_pfe:cut_galaxy_stairs",
+					"poke_pfe:cut_galaxy_slab",
+					"poke_pfe:galaxy_bricks"
+				]
 			}
 		},
 		{
@@ -1087,7 +1253,13 @@
 					"%BP_PATH%/recipes/blocks/godly/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/godly/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_godly.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_godly.block.json",
+				"used_in": [
+					"poke_pfe:godly_bulb",
+					"poke_pfe:cut_godly_stairs",
+					"poke_pfe:cut_godly_slab",
+					"poke_pfe:godly_bricks"
+				]
 			}
 		},
 		{
@@ -1101,7 +1273,13 @@
 					"%BP_PATH%/recipes/blocks/hellish/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/hellish/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_hellish.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_hellish.block.json",
+				"used_in": [
+					"poke_pfe:hellish_bulb",
+					"poke_pfe:cut_hellish_stairs",
+					"poke_pfe:cut_hellish_slab",
+					"poke_pfe:hellish_bricks"
+				]
 			}
 		},
 		{
@@ -1115,7 +1293,13 @@
 					"%BP_PATH%/recipes/blocks/holy/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/holy/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_holy.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_holy.block.json",
+				"used_in": [
+					"poke_pfe:holy_bulb",
+					"poke_pfe:cut_holy_stairs",
+					"poke_pfe:cut_holy_slab",
+					"poke_pfe:holy_bricks"
+				]
 			}
 		},
 		{
@@ -1129,7 +1313,13 @@
 					"%BP_PATH%/recipes/blocks/medic/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/medic/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_medic.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_medic.block.json",
+				"used_in": [
+					"poke_pfe:medic_bulb",
+					"poke_pfe:cut_medic_stairs",
+					"poke_pfe:cut_medic_slab",
+					"poke_pfe:medic_bricks"
+				]
 			}
 		},
 		{
@@ -1143,7 +1333,13 @@
 					"%BP_PATH%/recipes/blocks/molten/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/molten/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_molten.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_molten.block.json",
+				"used_in": [
+					"poke_pfe:molten_bulb",
+					"poke_pfe:cut_molten_stairs",
+					"poke_pfe:cut_molten_slab",
+					"poke_pfe:molten_bricks"
+				]
 			}
 		},
 		{
@@ -1157,7 +1353,13 @@
 					"%BP_PATH%/recipes/blocks/nebula/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/nebula/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_nebula.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_nebula.block.json",
+				"used_in": [
+					"poke_pfe:nebula_bulb",
+					"poke_pfe:cut_nebula_stairs",
+					"poke_pfe:cut_nebula_slab",
+					"poke_pfe:nebula_bricks"
+				]
 			}
 		},
 		{
@@ -1171,7 +1373,13 @@
 					"%BP_PATH%/recipes/blocks/onyx/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/onyx/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_onyx.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_onyx.block.json",
+				"used_in": [
+					"poke_pfe:onyx_bulb",
+					"poke_pfe:cut_onyx_stairs",
+					"poke_pfe:cut_onyx_slab",
+					"poke_pfe:onyx_bricks"
+				]
 			}
 		},
 		{
@@ -1185,7 +1393,13 @@
 					"%BP_PATH%/recipes/blocks/radium/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/radium/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_radium.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_radium.block.json",
+				"used_in": [
+					"poke_pfe:radium_bulb",
+					"poke_pfe:cut_radium_stairs",
+					"poke_pfe:cut_radium_slab",
+					"poke_pfe:radium_bricks"
+				]
 			}
 		},
 		{
@@ -1199,7 +1413,13 @@
 					"%BP_PATH%/recipes/blocks/shade/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/shade/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_shade.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_shade.block.json",
+				"used_in": [
+					"poke_pfe:shade_bulb",
+					"poke_pfe:cut_shade_stairs",
+					"poke_pfe:cut_shade_slab",
+					"poke_pfe:shade_bricks"
+				]
 			}
 		},
 		{
@@ -1213,7 +1433,13 @@
 					"%BP_PATH%/recipes/blocks/void/cut_slab_to_cut.recipe.json",
 					"%BP_PATH%/recipes/blocks/void/cut_stonecut.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_void.block.json"
+				"block_file_path": "%BP_PATH%/blocks/cut_blocks/cut_void.block.json",
+				"used_in": [
+					"poke_pfe:void_bulb",
+					"poke_pfe:cut_void_slab",
+					"poke_pfe:cut_void_stairs",
+					"poke_pfe:void_bricks"
+				]
 			}
 		},
 		{
@@ -1423,7 +1649,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/cobalt/cobalt_glass.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/glass/cobalt_glass.block.json"
+				"block_file_path": "%BP_PATH%/blocks/glass/cobalt_glass.block.json",
+				"used_in": ["poke_pfe:shadow_gem"]
 			}
 		},
 		{
@@ -1452,7 +1679,13 @@
 					"%BP_PATH%/recipes/blocks/honey/honey_tiles_sc.recipe.json",
 					"%BP_PATH%/recipes/blocks/honey/honey_tiles_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/honey/honey_tiles.block.json"
+				"block_file_path": "%BP_PATH%/blocks/honey/honey_tiles.block.json",
+				"used_in": [
+					"poke_pfe:honey_tiles_slab",
+					"poke_pfe:honey_tile_stairs",
+					"poke_pfe:honey_trapdoor",
+					"poke_pfe:honey_tile_wall"
+				]
 			}
 		},
 		{
@@ -1476,7 +1709,11 @@
 					"%BP_PATH%/recipes/blocks/limestone/beveled_limestone_sc.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/beveled_limestone_slab_back_to_block.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/limestone/beveled_limestone.block.json"
+				"block_file_path": "%BP_PATH%/blocks/limestone/beveled_limestone.block.json",
+				"used_in": [
+					"poke_pfe:beveled_limestone_slab",
+					"poke_pfe:beveled_limestone_stairs"
+				]
 			}
 		},
 		{
@@ -1520,6 +1757,13 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/limestone.loot.json"
 					}
+				],
+				"used_in": [
+					"poke_pfe:cobbled_limestone_slab",
+					"poke_pfe:limestone",
+					"poke_pfe:cobbled_limestone_stairs",
+					"poke_pfe:limestone_drain",
+					"minecraft:calcite"
 				]
 			}
 		},
@@ -1546,7 +1790,28 @@
 					"%BP_PATH%/recipes/blocks/limestone/limestone_slab_to_limestone.recipe.json"
 				],
 				"block_file_path": "%BP_PATH%/blocks/limestone/limestone.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/limestone.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/limestone.loot.json",
+				"used_in": [
+					"poke_pfe:beveled_limestone",
+					"poke_pfe:beveled_limestone_slab",
+					"poke_pfe:beveled_limestone_stairs",
+					"poke_pfe:chamfered_limestone",
+					"poke_pfe:chiseled_limestone",
+					"poke_pfe:cobbled_limestone_stairs",
+					"poke_pfe:cornered_chamfered_limestone",
+					"poke_pfe:limestone_bricks",
+					"poke_pfe:limestone_brick_slab",
+					"poke_pfe:limestone_brick_stairs",
+					"poke_pfe:limestone_brick_wall",
+					"poke_pfe:limestone_slab",
+					"poke_pfe:limestone_stairs",
+					"poke_pfe:limestone_tombstone",
+					"poke_pfe:polished_limestone",
+					"poke_pfe:smooth_limestone",
+					"poke_pfe:smooth_limestone_slab",
+					"poke_pfe:smooth_limestone_stairs",
+					"poke_pfe:spell_crafter"
+				]
 			}
 		},
 		{
@@ -1571,7 +1836,12 @@
 					"%BP_PATH%/recipes/blocks/limestone/polished_limestone.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/polished_limestone_sc.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/limestone/polished_limestone.block.json"
+				"block_file_path": "%BP_PATH%/blocks/limestone/polished_limestone.block.json",
+				"used_in": [
+					"poke_pfe:limestone_bricks",
+					"poke_pfe:limestone_bulb",
+					"poke_pfe:alloy_forge"
+				]
 			}
 		},
 		{
@@ -1585,7 +1855,13 @@
 					"%BP_PATH%/recipes/blocks/limestone/smooth_limestone_slab_back_to_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/smooth_limestone_smelt_from_limestone.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/limestone/smooth_limestone.block.json"
+				"block_file_path": "%BP_PATH%/blocks/limestone/smooth_limestone.block.json",
+				"used_in": [
+					"poke_pfe:limestone_tombstone",
+					"poke_pfe:smooth_limestone_slab",
+					"poke_pfe:smooth_limestone_stairs",
+					"poke_pfe:empty_mug"
+				]
 			}
 		},
 		{
@@ -1660,7 +1936,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/misc/empty_mug.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/mug/empty_mug.block.json"
+				"block_file_path": "%BP_PATH%/blocks/mug/empty_mug.block.json",
+				"used_in": ["poke_pfe:coffee_mug"]
 			}
 		},
 		{
@@ -1673,7 +1950,19 @@
 					"%BP_PATH%/recipes/blocks/astral/astral_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/astral/raw_astral_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/astral_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/astral_block.block.json",
+				"used_in": [
+					"poke_pfe:astral_bricks_slab",
+					"poke_pfe:astral_bricks",
+					"poke_pfe:astral_brick_stairs",
+					"poke_pfe:astral_trapdoor",
+					"poke_pfe:cut_astral",
+					"poke_pfe:cut_astral_stairs",
+					"poke_pfe:astral_haxel",
+					"poke_pfe:astral_upgrader",
+					"poke_pfe:astral_claymore",
+					"poke_pfe:astral_scythe"
+				]
 			}
 		},
 		{
@@ -1686,7 +1975,24 @@
 					"%BP_PATH%/recipes/blocks/cobalt/cobalt_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/cobalt/raw_coblat_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/cobalt_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/cobalt_block.block.json",
+				"used_in": [
+					"poke_pfe:spawn_the_logger",
+					"poke_pfe:chiseled_cobalt_slab",
+					"poke_pfe:chiseled_cobalt_stairs",
+					"poke_pfe:chiseled_cobalt",
+					"poke_pfe:cobalt_bricks_slab",
+					"poke_pfe:cobalt_bricks",
+					"poke_pfe:cobalt_brick_stairs",
+					"poke_pfe:cobalt_trapdoor",
+					"poke_pfe:cut_cobalt",
+					"poke_pfe:cut_cobalt_stairs",
+					"poke_pfe:cobalt_haxel",
+					"poke_pfe:cobalt_upgrader",
+					"poke_pfe:cobalt_battleaxe",
+					"poke_pfe:cobalt_claymore",
+					"poke_pfe:cobalt_scythe"
+				]
 			}
 		},
 		{
@@ -1710,7 +2016,19 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/death/death_block_craft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/death_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/death_block.block.json",
+				"used_in": [
+					"poke_pfe:cut_death",
+					"poke_pfe:cut_death_stairs",
+					"poke_pfe:death_bricks_slab",
+					"poke_pfe:death_bricks",
+					"poke_pfe:death_brick_stairs",
+					"poke_pfe:death_trapdoor",
+					"poke_pfe:death_haxel",
+					"poke_pfe:death_claymore",
+					"poke_pfe:death_scythe",
+					"poke_pfe:death_sword"
+				]
 			}
 		},
 		{
@@ -1723,7 +2041,19 @@
 					"%BP_PATH%/recipes/blocks/demonic/demonic_block_uncraft.recipe.json",
 					"%BP_PATH%/recipes/blocks/demonic/raw_demonic_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/demonic_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/demonic_block.block.json",
+				"used_in": [
+					"poke_pfe:cut_demonic",
+					"poke_pfe:cut_demonic_stairs",
+					"poke_pfe:demonic_bricks_slab",
+					"poke_pfe:demonic_bricks",
+					"poke_pfe:demonic_brick_stairs",
+					"poke_pfe:demonic_trapdoor",
+					"poke_pfe:demonic_haxel",
+					"poke_pfe:demonic_upgrader",
+					"poke_pfe:demonic_claymore",
+					"poke_pfe:demonic_sword"
+				]
 			}
 		},
 		{
@@ -1735,7 +2065,19 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/molten/ember_block_craft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/ember_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/ember_block.block.json",
+				"used_in": [
+					"poke_pfe:cut_molten",
+					"poke_pfe:cut_molten_stairs",
+					"poke_pfe:molten_bricks_slab",
+					"poke_pfe:molten_bricks",
+					"poke_pfe:molten_brick_stairs",
+					"poke_pfe:molten_trapdoor",
+					"poke_pfe:molten_haxel",
+					"poke_pfe:molten_battleaxe",
+					"poke_pfe:molten_claymore",
+					"poke_pfe:ember_robe_helmet"
+				]
 			}
 		},
 		{
@@ -1748,7 +2090,19 @@
 					"%BP_PATH%/recipes/blocks/galaxy/galaxy_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/galaxy/raw_galaxy_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/galaxy_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/galaxy_block.block.json",
+				"used_in": [
+					"poke_pfe:cut_galaxy",
+					"poke_pfe:cut_galaxy_stairs",
+					"poke_pfe:galaxy_bricks_slab",
+					"poke_pfe:galaxy_bricks",
+					"poke_pfe:galaxy_brick_stairs",
+					"poke_pfe:galaxy_trapdoor",
+					"poke_pfe:galaxy_haxel",
+					"poke_pfe:galaxy_upgrader",
+					"poke_pfe:galaxy_claymore",
+					"poke_pfe:galaxy_scythe"
+				]
 			}
 		},
 		{
@@ -1761,7 +2115,22 @@
 					"%BP_PATH%/recipes/blocks/godly/godly_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/godly/raw_godly_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/godly_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/godly_block.block.json",
+				"used_in": [
+					"poke_pfe:spawn_furnace_golem",
+					"poke_pfe:player_magnet",
+					"poke_pfe:cut_godly",
+					"poke_pfe:cut_godly_stairs",
+					"poke_pfe:godly_bricks_slab",
+					"poke_pfe:godly_bricks",
+					"poke_pfe:godly_brick_stairs",
+					"poke_pfe:godly_trapdoor",
+					"poke_pfe:godly_haxel",
+					"poke_pfe:godly_upgrader",
+					"poke_pfe:godly_claymore",
+					"poke_pfe:godly_scythe",
+					"poke_pfe:hasted_robe_helmet"
+				]
 			}
 		},
 		{
@@ -1774,7 +2143,19 @@
 					"%BP_PATH%/recipes/blocks/hellish/hellite_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/hellish/raw_hellish_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/hellish_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/hellish_block.block.json",
+				"used_in": [
+					"poke_pfe:cut_hellish",
+					"poke_pfe:cut_hellish_stairs",
+					"poke_pfe:hellish_bricks_slab",
+					"poke_pfe:hellish_bricks",
+					"poke_pfe:hellish_brick_stairs",
+					"poke_pfe:hellish_trapdoor",
+					"poke_pfe:hellish_haxel",
+					"poke_pfe:hellish_upgrader",
+					"poke_pfe:hellish_claymore",
+					"poke_pfe:hellish_scythe"
+				]
 			}
 		},
 		{
@@ -1787,7 +2168,20 @@
 					"%BP_PATH%/recipes/blocks/holy/holy_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/holy/raw_holy_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/holy_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/holy_block.block.json",
+				"used_in": [
+					"poke_pfe:cut_holy",
+					"poke_pfe:cut_holy_stairs",
+					"poke_pfe:holy_bricks_slab",
+					"poke_pfe:holy_bricks",
+					"poke_pfe:holy_brick_stairs",
+					"poke_pfe:holy_trapdoor",
+					"poke_pfe:holy_haxel",
+					"poke_pfe:holy_upgrader",
+					"poke_pfe:holy_claymore",
+					"poke_pfe:holy_scythe",
+					"poke_pfe:feather_robe_helmet"
+				]
 			}
 		},
 		{
@@ -1799,7 +2193,19 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/medic/medic_block_craft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/medic_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/medic_block.block.json",
+				"used_in": [
+					"poke_pfe:cut_medic",
+					"poke_pfe:cut_medic_stairs",
+					"poke_pfe:medic_bricks_slab",
+					"poke_pfe:medic_bricks",
+					"poke_pfe:medic_brick_stairs",
+					"poke_pfe:medic_trapdoor",
+					"poke_pfe:medic_haxel",
+					"poke_pfe:medic_claymore",
+					"poke_pfe:medic_scythe",
+					"poke_pfe:gluttony_robe_helmet"
+				]
 			}
 		},
 		{
@@ -1812,7 +2218,23 @@
 					"%BP_PATH%/recipes/blocks/nebula/nebula_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/nebula/raw_nebula_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/nebula_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/nebula_block.block.json",
+				"used_in": [
+					"poke_pfe:spawn_listener",
+					"poke_pfe:nebula_magnet",
+					"poke_pfe:cut_nebula",
+					"poke_pfe:cut_nebula_stairs",
+					"poke_pfe:nebula_bricks_slab",
+					"poke_pfe:nebula_bricks",
+					"poke_pfe:nebula_brick_stairs",
+					"poke_pfe:nebula_trapdoor",
+					"poke_pfe:nebula_core",
+					"poke_pfe:nebula_axe",
+					"poke_pfe:nebula_haxel",
+					"poke_pfe:nebula_upgrader",
+					"poke_pfe:nebula_claymore",
+					"poke_pfe:nebula_scythe"
+				]
 			}
 		},
 		{
@@ -1825,7 +2247,19 @@
 					"%BP_PATH%/recipes/blocks/onyx/onyx_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/onyx/raw_onyx_block_smelt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/onyx_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/onyx_block.block.json",
+				"used_in": [
+					"poke_pfe:cut_onyx",
+					"poke_pfe:cut_onyx_stairs",
+					"poke_pfe:onyx_bricks_slab",
+					"poke_pfe:onyx_bricks",
+					"poke_pfe:onyx_brick_stairs",
+					"poke_pfe:onyx_trapdoor",
+					"poke_pfe:onyx_haxel",
+					"poke_pfe:onyx_upgrader",
+					"poke_pfe:onyx_claymore",
+					"poke_pfe:onyx_scythe"
+				]
 			}
 		},
 		{
@@ -1837,7 +2271,21 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/radium/radium_block_craft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/radium_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/radium_block.block.json",
+				"used_in": [
+					"poke_pfe:quantum_teleporter",
+					"poke_pfe:cut_radium",
+					"poke_pfe:cut_radium_stairs",
+					"poke_pfe:radium_bricks_slab",
+					"poke_pfe:radium_bricks",
+					"poke_pfe:radium_brick_stairs",
+					"poke_pfe:radium_trapdoor",
+					"poke_pfe:nuke_ring",
+					"poke_pfe:radium_haxel",
+					"poke_pfe:radium_battleaxe",
+					"poke_pfe:radium_claymore",
+					"poke_pfe:radium_scythe"
+				]
 			}
 		},
 		{
@@ -1850,7 +2298,26 @@
 					"%BP_PATH%/recipes/blocks/shade/raw_shade_block_smelt.recipe.json",
 					"%BP_PATH%/recipes/blocks/shade/shade_block_craft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/shade_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/shade_block.block.json",
+				"used_in": [
+					"poke_pfe:shade_boots",
+					"poke_pfe:shade_chestplate",
+					"poke_pfe:shade_helmet",
+					"poke_pfe:shade_leggings",
+					"poke_pfe:cut_shade",
+					"poke_pfe:cut_shade_stairs",
+					"poke_pfe:shade_bricks_slab",
+					"poke_pfe:shade_bricks",
+					"poke_pfe:shade_brick_stairs",
+					"poke_pfe:shade_trapdoor",
+					"poke_pfe:shade_haxel",
+					"poke_pfe:shade_upgrader",
+					"poke_pfe:shade_battleaxe",
+					"poke_pfe:shade_claymore",
+					"poke_pfe:shade_scythe",
+					"poke_pfe:heroic_robe_helmet",
+					"poke_pfe:heroic_robe_chestplate"
+				]
 			}
 		},
 		{
@@ -1863,7 +2330,24 @@
 					"%BP_PATH%/recipes/blocks/void/raw_void_block_smelt.recipe.json",
 					"%BP_PATH%/recipes/blocks/void/void_block_craft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/ore_blocks/void_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore_blocks/void_block.block.json",
+				"used_in": [
+					"poke_pfe:nebula_magnet",
+					"poke_pfe:cut_void",
+					"poke_pfe:cut_void_stairs",
+					"poke_pfe:void_bricks_slab",
+					"poke_pfe:void_bricks",
+					"poke_pfe:void_brick_stairs",
+					"poke_pfe:void_trapdoor",
+					"poke_pfe:grim_gem",
+					"poke_pfe:void_haxel",
+					"poke_pfe:void_upgrader",
+					"poke_pfe:void_claymore",
+					"poke_pfe:void_scythe",
+					"poke_pfe:void_sword",
+					"poke_pfe:shadow_robe_helmet",
+					"poke_pfe:shadow_robe_chestplate"
+				]
 			}
 		},
 		{
@@ -1885,7 +2369,8 @@
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/other/charred_poppy.block.json",
 				"item_file_path": "%BP_PATH%/items/block_items/charred_poppy.item.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/charred_poppy.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/charred_poppy.loot.json",
+				"used_in": ["poke_pfe:spawn_scrapper"]
 			}
 		},
 		{
@@ -1897,7 +2382,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/cobalt/charged_cobalt.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/other/cobalt_golem_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/other/cobalt_golem_block.block.json",
+				"used_in": ["poke_pfe:spawn_the_logger"]
 			}
 		},
 		{
@@ -1960,7 +2446,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/misc/scrappy_block_craft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/other/scrappy_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/other/scrappy_block.block.json",
+				"used_in": ["minecraft:netherite_scrap", "poke_pfe:netherite_haxel"]
 			}
 		},
 		{
@@ -2004,7 +2491,13 @@
 					"%BP_PATH%/recipes/blocks/astral/raw_astral_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/astral/raw_astral_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_astral_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_astral_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_astral_slab",
+					"poke_pfe:astral_block",
+					"poke_pfe:raw_astral_stairs",
+					"poke_pfe:gravity_gem"
+				]
 			}
 		},
 		{
@@ -2017,7 +2510,12 @@
 					"%BP_PATH%/recipes/blocks/cobalt/raw_cobalt_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/cobalt/raw_coblat_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_cobalt_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_cobalt_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_cobalt_slab",
+					"poke_pfe:raw_cobalt_stairs",
+					"poke_pfe:cobalt_block"
+				]
 			}
 		},
 		{
@@ -2030,7 +2528,12 @@
 					"%BP_PATH%/recipes/blocks/demonic/raw_demonic_block_slab_btb.recipe.json",
 					"%BP_PATH%/recipes/blocks/demonic/raw_demonic_block_uncraft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_demonic_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_demonic_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_demonic_slab",
+					"poke_pfe:demonic_block",
+					"poke_pfe:raw_demonic_stairs"
+				]
 			}
 		},
 		{
@@ -2043,7 +2546,12 @@
 					"%BP_PATH%/recipes/blocks/galaxy/raw_galaxy_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/galaxy/raw_galaxy_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_galaxy_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_galaxy_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_galaxy_slab",
+					"poke_pfe:galaxy_block",
+					"poke_pfe:raw_galaxy_stairs"
+				]
 			}
 		},
 		{
@@ -2056,7 +2564,12 @@
 					"%BP_PATH%/recipes/blocks/godly/raw_godly_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/godly/raw_godly_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_godly_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_godly_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_godly_slab",
+					"poke_pfe:godly_block",
+					"poke_pfe:raw_godly_stairs"
+				]
 			}
 		},
 		{
@@ -2069,7 +2582,12 @@
 					"%BP_PATH%/recipes/blocks/hellish/raw_hellish_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/hellish/raw_hellish_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_hellish_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_hellish_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_hellish_slab",
+					"poke_pfe:hellish_block",
+					"poke_pfe:raw_hellish_stairs"
+				]
 			}
 		},
 		{
@@ -2082,7 +2600,12 @@
 					"%BP_PATH%/recipes/blocks/holy/raw_holy_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/holy/raw_holy_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_holy_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_holy_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_holy_slab",
+					"poke_pfe:holy_block",
+					"poke_pfe:raw_holy_stairs"
+				]
 			}
 		},
 		{
@@ -2095,7 +2618,12 @@
 					"%BP_PATH%/recipes/blocks/nebula/raw_nebula_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/nebula/raw_nebula_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_nebula_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_nebula_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_nebula_slab",
+					"poke_pfe:nebula_block",
+					"poke_pfe:raw_nebula_stairs"
+				]
 			}
 		},
 		{
@@ -2108,7 +2636,12 @@
 					"%BP_PATH%/recipes/blocks/onyx/raw_onyx_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/onyx/raw_onyx_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_onyx_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_onyx_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_onyx_slab",
+					"poke_pfe:onyx_block",
+					"poke_pfe:raw_onyx_stairs"
+				]
 			}
 		},
 		{
@@ -2121,7 +2654,12 @@
 					"%BP_PATH%/recipes/blocks/shade/raw_shade_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/shade/raw_shade_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_shade_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_shade_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_shade_slab",
+					"poke_pfe:shade_block",
+					"poke_pfe:raw_shade_stairs"
+				]
 			}
 		},
 		{
@@ -2134,7 +2672,12 @@
 					"%BP_PATH%/recipes/blocks/void/raw_void_block_craft.recipe.json",
 					"%BP_PATH%/recipes/blocks/void/raw_void_block_slab_btb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_void_block.block.json"
+				"block_file_path": "%BP_PATH%/blocks/raw_ore_blocks/raw_void_block.block.json",
+				"used_in": [
+					"poke_pfe:raw_void_slab",
+					"poke_pfe:void_block",
+					"poke_pfe:raw_void_stairs"
+				]
 			}
 		},
 		{
@@ -2152,6 +2695,14 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/shadowstone.loot.json"
 					}
+				],
+				"used_in": [
+					"poke_pfe:shadowstone",
+					"poke_pfe:cobbled_shadowstone_stairs",
+					"poke_pfe:cobbled_shadowstone_slab",
+					"poke_pfe:cobbled_shadowstone_wall",
+					"poke_pfe:shadowstone_bricks",
+					"poke_pfe:shadowstone_drain"
 				]
 			}
 		},
@@ -2165,7 +2716,11 @@
 					"%BP_PATH%/recipes/blocks/shadowstone/pss_c_ss.recipe.json",
 					"%BP_PATH%/recipes/blocks/shadowstone/pss_sc_ss.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/shadowstone/polished_shadowstone.block.json"
+				"block_file_path": "%BP_PATH%/blocks/shadowstone/polished_shadowstone.block.json",
+				"used_in": [
+					"poke_pfe:polished_shadowstone_stairs",
+					"poke_pfe:polished_shadowstone_slab"
+				]
 			}
 		},
 		{
@@ -2178,7 +2733,16 @@
 					"%BP_PATH%/recipes/blocks/shadowstone/cobbled_shadowstone.recipe.json"
 				],
 				"block_file_path": "%BP_PATH%/blocks/shadowstone/shadowstone.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/shadowstone.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/shadowstone.loot.json",
+				"used_in": [
+					"poke_pfe:cobbled_shadowstone_stairs",
+					"poke_pfe:polished_shadowstone_stairs",
+					"poke_pfe:polished_shadowstone",
+					"poke_pfe:polished_shadowstone_slab",
+					"poke_pfe:shadowstone_stairs",
+					"poke_pfe:shadowstone_slab",
+					"poke_pfe:shadowstone_wall"
+				]
 			}
 		},
 		{
@@ -2192,7 +2756,8 @@
 					"%BP_PATH%/recipes/blocks/astral/astral_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/astral/astral_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/astral_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/astral_brick_slab.block.json",
+				"used_in": ["poke_pfe:astral_bricks"]
 			}
 		},
 		{
@@ -2206,7 +2771,8 @@
 					"%BP_PATH%/recipes/blocks/limestone/beveled_limestone_slab_sc.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/beveled_limestone_slab_sc2.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/beveled_limestone_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/beveled_limestone_slab.block.json",
+				"used_in": ["poke_pfe:beveled_limestone"]
 			}
 		},
 		{
@@ -2220,7 +2786,8 @@
 					"%BP_PATH%/recipes/blocks/cobalt/chiseled_cobalt_slab_stonecut.recipe.json",
 					"%BP_PATH%/recipes/blocks/cobalt/chiseled_cobalt_slab_stonecut2.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/chiseled_cobalt_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/chiseled_cobalt_slab.block.json",
+				"used_in": ["poke_pfe:chiseled_cobalt"]
 			}
 		},
 		{
@@ -2234,7 +2801,8 @@
 					"%BP_PATH%/recipes/blocks/cobalt/cobalt_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/cobalt/cobalt_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cobalt_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cobalt_brick_slab.block.json",
+				"used_in": ["poke_pfe:cobalt_bricks"]
 			}
 		},
 		{
@@ -2247,7 +2815,8 @@
 					"%BP_PATH%/recipes/blocks/limestone/cobbled_limestone_slab.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/cobbled_limestone_slab_sc.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cobbled_limestone_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cobbled_limestone_slab.block.json",
+				"used_in": ["poke_pfe:cobbled_limestone"]
 			}
 		},
 		{
@@ -2283,7 +2852,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/astral/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_astral_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_astral_slab.block.json",
+				"used_in": ["poke_pfe:cut_astral"]
 			}
 		},
 		{
@@ -2295,7 +2865,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/cobalt/cut_cobalt_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_cobalt_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_cobalt_slab.block.json",
+				"used_in": ["poke_pfe:cut_cobalt"]
 			}
 		},
 		{
@@ -2305,7 +2876,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/death/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_death_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_death_slab.block.json",
+				"used_in": ["poke_pfe:cut_death"]
 			}
 		},
 		{
@@ -2315,7 +2887,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/demonic/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_demonic_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_demonic_slab.block.json",
+				"used_in": ["poke_pfe:cut_demonic"]
 			}
 		},
 		{
@@ -2325,7 +2898,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/galaxy/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_galaxy_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_galaxy_slab.block.json",
+				"used_in": ["poke_pfe:cut_galaxy"]
 			}
 		},
 		{
@@ -2335,7 +2909,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/godly/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_godly_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_godly_slab.block.json",
+				"used_in": ["poke_pfe:cut_godly"]
 			}
 		},
 		{
@@ -2345,7 +2920,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/hellish/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_hellish_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_hellish_slab.block.json",
+				"used_in": ["poke_pfe:cut_hellish"]
 			}
 		},
 		{
@@ -2355,7 +2931,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/holy/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_holy_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_holy_slab.block.json",
+				"used_in": ["poke_pfe:cut_holy"]
 			}
 		},
 		{
@@ -2365,7 +2942,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/medic/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_medic_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_medic_slab.block.json",
+				"used_in": ["poke_pfe:cut_medic"]
 			}
 		},
 		{
@@ -2375,7 +2953,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/molten/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_molten_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_molten_slab.block.json",
+				"used_in": ["poke_pfe:cut_molten"]
 			}
 		},
 		{
@@ -2385,7 +2964,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/nebula/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_nebula_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_nebula_slab.block.json",
+				"used_in": ["poke_pfe:cut_nebula"]
 			}
 		},
 		{
@@ -2395,7 +2975,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/onyx/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_onyx_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_onyx_slab.block.json",
+				"used_in": ["poke_pfe:cut_onyx"]
 			}
 		},
 		{
@@ -2405,7 +2986,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/radium/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_radium_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_radium_slab.block.json",
+				"used_in": ["poke_pfe:cut_radium"]
 			}
 		},
 		{
@@ -2415,7 +2997,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/shade/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_shade_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_shade_slab.block.json",
+				"used_in": ["poke_pfe:cut_shade"]
 			}
 		},
 		{
@@ -2425,7 +3008,8 @@
 			"components": {
 				"type": "block",
 				"recipes": ["%BP_PATH%/recipes/blocks/void/cut_slab.recipe.json"],
-				"block_file_path": "%BP_PATH%/blocks/slabs/cut_void_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/cut_void_slab.block.json",
+				"used_in": ["poke_pfe:cut_void"]
 			}
 		},
 		{
@@ -2439,7 +3023,8 @@
 					"%BP_PATH%/recipes/blocks/death/death_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/death/death_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/death_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/death_brick_slab.block.json",
+				"used_in": ["poke_pfe:death_bricks"]
 			}
 		},
 		{
@@ -2453,7 +3038,8 @@
 					"%BP_PATH%/recipes/blocks/demonic/demonic_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/demonic/demonic_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/demonic_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/demonic_brick_slab.block.json",
+				"used_in": ["poke_pfe:demonic_bricks"]
 			}
 		},
 		{
@@ -2467,7 +3053,8 @@
 					"%BP_PATH%/recipes/blocks/galaxy/galaxy_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/galaxy/galaxy_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/galaxy_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/galaxy_brick_slab.block.json",
+				"used_in": ["poke_pfe:galaxy_bricks"]
 			}
 		},
 		{
@@ -2481,7 +3068,8 @@
 					"%BP_PATH%/recipes/blocks/godly/godly_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/godly/godly_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/godly_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/godly_brick_slab.block.json",
+				"used_in": ["poke_pfe:godly_bricks"]
 			}
 		},
 		{
@@ -2495,7 +3083,8 @@
 					"%BP_PATH%/recipes/blocks/hellish/hellish_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/hellish/hellish_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/hellish_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/hellish_brick_slab.block.json",
+				"used_in": ["poke_pfe:hellish_bricks"]
 			}
 		},
 		{
@@ -2509,7 +3098,8 @@
 					"%BP_PATH%/recipes/blocks/holy/holy_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/holy/holy_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/holy_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/holy_brick_slab.block.json",
+				"used_in": ["poke_pfe:holy_bricks"]
 			}
 		},
 		{
@@ -2523,7 +3113,8 @@
 					"%BP_PATH%/recipes/blocks/honey/honey_brick_slab.recipe.json",
 					"%BP_PATH%/recipes/blocks/honey/honey_brick_slab_fb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/honey_bricks_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/honey_bricks_slab.block.json",
+				"used_in": ["poke_pfe:honey_bricks"]
 			}
 		},
 		{
@@ -2538,7 +3129,8 @@
 					"%BP_PATH%/recipes/blocks/honey/honey_tiles_slab_sc.recipe.json",
 					"%BP_PATH%/recipes/blocks/honey/honey_tiles_slab_scft.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/honey_tiles_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/honey_tiles_slab.block.json",
+				"used_in": ["poke_pfe:honey_tiles"]
 			}
 		},
 		{
@@ -2552,7 +3144,8 @@
 					"%BP_PATH%/recipes/blocks/limestone/limestone_brick_slab_lower_sc.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/limestone_brick_slab_scfb.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/limestone_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/limestone_brick_slab.block.json",
+				"used_in": ["poke_pfe:limestone_bricks"]
 			}
 		},
 		{
@@ -2565,7 +3158,8 @@
 					"%BP_PATH%/recipes/blocks/limestone/limestone_slab.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/limestone_slab_sc.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/limestone_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/limestone_slab.block.json",
+				"used_in": ["poke_pfe:limestone"]
 			}
 		},
 		{
@@ -2579,7 +3173,8 @@
 					"%BP_PATH%/recipes/blocks/medic/medic_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/medic/medic_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/medic_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/medic_brick_slab.block.json",
+				"used_in": ["poke_pfe:medic_bricks"]
 			}
 		},
 		{
@@ -2593,7 +3188,8 @@
 					"%BP_PATH%/recipes/blocks/molten/molten_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/molten/molten_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/molten_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/molten_brick_slab.block.json",
+				"used_in": ["poke_pfe:molten_bricks"]
 			}
 		},
 		{
@@ -2607,7 +3203,8 @@
 					"%BP_PATH%/recipes/blocks/nebula/nebula_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/nebula/nebula_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/nebula_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/nebula_brick_slab.block.json",
+				"used_in": ["poke_pfe:nebula_bricks"]
 			}
 		},
 		{
@@ -2621,7 +3218,8 @@
 					"%BP_PATH%/recipes/blocks/onyx/onyx_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/onyx/onyx_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/onyx_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/onyx_brick_slab.block.json",
+				"used_in": ["poke_pfe:onyx_bricks"]
 			}
 		},
 		{
@@ -2649,7 +3247,8 @@
 					"%BP_PATH%/recipes/blocks/radium/radium_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/radium/radium_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/radium_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/radium_brick_slab.block.json",
+				"used_in": ["poke_pfe:radium_bricks"]
 			}
 		},
 		{
@@ -2661,7 +3260,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/astral/raw_astral_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_astral_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_astral_slab.block.json",
+				"used_in": ["poke_pfe:raw_astral_block"]
 			}
 		},
 		{
@@ -2673,7 +3273,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/cobalt/raw_cobalt_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_cobalt_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_cobalt_slab.block.json",
+				"used_in": ["poke_pfe:raw_cobalt_block"]
 			}
 		},
 		{
@@ -2685,7 +3286,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/demonic/raw_demonic_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_demonic_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_demonic_slab.block.json",
+				"used_in": ["poke_pfe:raw_demonic_block"]
 			}
 		},
 		{
@@ -2697,7 +3299,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/galaxy/raw_galaxy_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_galaxy_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_galaxy_slab.block.json",
+				"used_in": ["poke_pfe:raw_galaxy_block"]
 			}
 		},
 		{
@@ -2709,7 +3312,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/godly/raw_godly_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_godly_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_godly_slab.block.json",
+				"used_in": ["poke_pfe:raw_godly_block"]
 			}
 		},
 		{
@@ -2721,7 +3325,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/hellish/raw_hellish_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_hellish_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_hellish_slab.block.json",
+				"used_in": ["poke_pfe:raw_hellish_block"]
 			}
 		},
 		{
@@ -2733,7 +3338,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/holy/raw_holy_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_holy_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_holy_slab.block.json",
+				"used_in": ["poke_pfe:raw_holy_block"]
 			}
 		},
 		{
@@ -2745,7 +3351,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/nebula/raw_nebula_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_nebula_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_nebula_slab.block.json",
+				"used_in": ["poke_pfe:raw_nebula_block"]
 			}
 		},
 		{
@@ -2757,7 +3364,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/onyx/raw_onyx_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_onyx_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_onyx_slab.block.json",
+				"used_in": ["poke_pfe:raw_onyx_block"]
 			}
 		},
 		{
@@ -2769,7 +3377,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/shade/raw_shade_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_shade_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_shade_slab.block.json",
+				"used_in": ["poke_pfe:raw_shade_block"]
 			}
 		},
 		{
@@ -2781,7 +3390,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/void/raw_void_block_slab.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/raw_void_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/raw_void_slab.block.json",
+				"used_in": ["poke_pfe:raw_void_block"]
 			}
 		},
 		{
@@ -2795,7 +3405,8 @@
 					"%BP_PATH%/recipes/blocks/shade/shade_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/shade/shade_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/shade_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/shade_brick_slab.block.json",
+				"used_in": ["poke_pfe:shade_bricks"]
 			}
 		},
 		{
@@ -2822,7 +3433,8 @@
 					"%BP_PATH%/recipes/blocks/limestone/smooth_limestone_slab_sc.recipe.json",
 					"%BP_PATH%/recipes/blocks/limestone/smooth_limestone_slab_sc2.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/smooth_limestone_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/smooth_limestone_slab.block.json",
+				"used_in": ["poke_pfe:smooth_limestone"]
 			}
 		},
 		{
@@ -2836,7 +3448,8 @@
 					"%BP_PATH%/recipes/blocks/void/void_bricks_slab_stonecut_from_block.recipe.json",
 					"%BP_PATH%/recipes/blocks/void/void_bricks_slab_stonecut_from_brick.recipe.json"
 				],
-				"block_file_path": "%BP_PATH%/blocks/slabs/void_brick_slab.block.json"
+				"block_file_path": "%BP_PATH%/blocks/slabs/void_brick_slab.block.json",
+				"used_in": ["poke_pfe:void_bricks"]
 			}
 		},
 		{
@@ -4316,13 +4929,13 @@
 		{
 			"run": false,
 			"identifier": "poke_pfe:windswept_bear_sticker",
+			"wiki_page": "PFEWiki/mobs/stickers/windswept-bear-sticker.md",
 			"components": {
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/a-comp/jigarbov-stickers/windswept_bear_sticker.block.json",
 				"item_file_path": "%BP_PATH%/items/a-comp/jigarbov-stickers/windswept_bear_sticker.item.json"
-			},
-			"wiki_page": "PFEWiki/mobs/stickers/windswept-bear-sticker.md"
+			}
 		},
 		{
 			"run": false,
@@ -4353,7 +4966,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/end/end_galaxy_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/end/end_galaxy_ore.block.json",
+				"used_in": ["poke_pfe:galaxy_ingot"]
 			}
 		},
 		{
@@ -4364,7 +4978,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/end/end_holy_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/holy_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/holy_ore.loot.json",
+				"used_in": ["poke_pfe:holy_ingot"]
 			}
 		},
 		{
@@ -4374,7 +4989,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/end/nebula_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/end/nebula_ore.block.json",
+				"used_in": ["poke_pfe:nebula_ingot"]
 			}
 		},
 		{
@@ -4385,7 +5001,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/nether/nether_hellish_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/hellish_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/hellish_ore.loot.json",
+				"used_in": ["poke_pfe:hellish_ingot"]
 			}
 		},
 		{
@@ -4395,7 +5012,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/nether/nether_shade_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/nether/nether_shade_ore.block.json",
+				"used_in": ["poke_pfe:shade_ingot"]
 			}
 		},
 		{
@@ -4406,7 +5024,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_cobalt_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/cobalt_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/cobalt_ore.loot.json",
+				"used_in": ["poke_pfe:cobalt_ingot"]
 			}
 		},
 		{
@@ -4416,7 +5035,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_godly_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_godly_ore.block.json",
+				"used_in": ["poke_pfe:godly_ingot"]
 			}
 		},
 		{
@@ -4427,7 +5047,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_holy_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/holy_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/holy_ore.loot.json",
+				"used_in": ["poke_pfe:holy_ingot"]
 			}
 		},
 		{
@@ -4437,7 +5058,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_shade_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_shade_ore.block.json",
+				"used_in": ["poke_pfe:shade_ingot"]
 			}
 		},
 		{
@@ -4447,7 +5069,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/overworld/demonic_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/overworld/demonic_ore.block.json",
+				"used_in": ["poke_pfe:demonic_ingot"]
 			}
 		},
 		{
@@ -4457,7 +5080,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/overworld/godly_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/overworld/godly_ore.block.json",
+				"used_in": ["poke_pfe:godly_ingot"]
 			}
 		},
 		{
@@ -4468,7 +5092,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/holy_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/holy_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/holy_ore.loot.json",
+				"used_in": ["poke_pfe:holy_ingot"]
 			}
 		},
 		{
@@ -4539,7 +5164,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/end/astral_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/astral_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/astral_ore.loot.json",
+				"used_in": ["poke_pfe:astral_ingot"]
 			}
 		},
 		{
@@ -4550,7 +5176,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/end/end_godly_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/end_godly_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/end_godly_ore.loot.json",
+				"used_in": ["poke_pfe:godly_ingot"]
 			}
 		},
 		{
@@ -4561,7 +5188,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/end/end_void_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/void_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/void_ore.loot.json",
+				"used_in": ["poke_pfe:void_ingot"]
 			}
 		},
 		{
@@ -4571,7 +5199,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/nether/nether_demonic_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/nether/nether_demonic_ore.block.json",
+				"used_in": ["poke_pfe:demonic_ingot"]
 			}
 		},
 		{
@@ -4582,7 +5211,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/nether/nether_onyx_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/onyx_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/onyx_ore.loot.json",
+				"used_in": ["poke_pfe:onyx_ingot"]
 			}
 		},
 		{
@@ -4593,7 +5223,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/cobalt_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/cobalt_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/cobalt_ore.loot.json",
+				"used_in": ["poke_pfe:cobalt_ingot"]
 			}
 		},
 		{
@@ -4603,7 +5234,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_demonic_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_demonic_ore.block.json",
+				"used_in": ["poke_pfe:demonic_ingot"]
 			}
 		},
 		{
@@ -4614,7 +5246,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_hellish_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/hellish_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/hellish_ore.loot.json",
+				"used_in": ["poke_pfe:hellish_ingot"]
 			}
 		},
 		{
@@ -4625,7 +5258,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_onyx_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/onyx_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/onyx_ore.loot.json",
+				"used_in": ["poke_pfe:onyx_ingot"]
 			}
 		},
 		{
@@ -4636,7 +5270,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/deepslate_void_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/void_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/void_ore.loot.json",
+				"used_in": ["poke_pfe:void_ingot"]
 			}
 		},
 		{
@@ -4647,7 +5282,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/galaxy_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/galaxy_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/galaxy_ore.loot.json",
+				"used_in": ["poke_pfe:galaxy_ingot"]
 			}
 		},
 		{
@@ -4658,7 +5294,8 @@
 				"type": "block",
 				"recipes": [],
 				"block_file_path": "%BP_PATH%/blocks/ore/overworld/hellish_ore.block.json",
-				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/hellish_ore.loot.json"
+				"loot_table": "%BP_PATH%/loot_tables/poke/pfe/hellish_ore.loot.json",
+				"used_in": ["poke_pfe:hellish_ingot"]
 			}
 		},
 		{
@@ -4668,7 +5305,8 @@
 			"components": {
 				"type": "block",
 				"recipes": [],
-				"block_file_path": "%BP_PATH%/blocks/ore/overworld/shade_ore.block.json"
+				"block_file_path": "%BP_PATH%/blocks/ore/overworld/shade_ore.block.json",
+				"used_in": ["poke_pfe:shade_ingot"]
 			}
 		},
 		{
@@ -4734,22 +5372,22 @@
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_galactic_march",
+			"wiki_page": "PFEWiki/items/cassettes/pfe-music-cassettes/galactic-march.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/cassette_galactic_march.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/pfe-music-cassettes/galactic-march.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_they_listen",
+			"wiki_page": "PFEWiki/items/cassettes/pfe-music-cassettes/they-listen.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/cassette_listener.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/pfe-music-cassettes/they-listen.md"
+			}
 		},
 		{
 			"run": false,
@@ -4758,7 +5396,31 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/cassette/empty_cassette.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/cassettes/empty_cassette.item.json"
+				"item_file_path": "%BP_PATH%/items/cassettes/empty_cassette.item.json",
+				"used_in": [
+					"poke_pfe:cassette_disc_creator",
+					"poke_pfe:cassette_creatormusicbox",
+					"poke_pfe:cassette_lava_chicken",
+					"poke_pfe:cassette_mc_disc_11",
+					"poke_pfe:cassette_mc_disc_13",
+					"poke_pfe:cassette_mc_disc_5",
+					"poke_pfe:cassette_mc_disc_blocks",
+					"poke_pfe:cassette_mc_disc_cat",
+					"poke_pfe:cassette_mc_disc_chirp",
+					"poke_pfe:cassette_mc_disc_far",
+					"poke_pfe:cassette_mc_disc_mall",
+					"poke_pfe:cassette_mc_disc_mellohi",
+					"poke_pfe:cassette_mc_disc_otherside",
+					"poke_pfe:cassette_mc_disc_pigstep",
+					"poke_pfe:cassette_mc_disc_relic",
+					"poke_pfe:cassette_mc_disc_stal",
+					"poke_pfe:cassette_mc_disc_strad",
+					"poke_pfe:cassette_mc_disc_wait",
+					"poke_pfe:cassette_mc_disc_ward",
+					"poke_pfe:cassette_disc_precipice",
+					"poke_pfe:cassette_tears",
+					"poke_pfe:spawn_listener"
+				]
 			}
 		},
 		{
@@ -4778,7 +5440,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/food/baguette.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/food/baguette.item.json"
+				"item_file_path": "%BP_PATH%/items/food/baguette.item.json",
+				"used_in": ["poke_pfe:toast"]
 			}
 		},
 		{
@@ -4908,7 +5571,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/food/milk_bottle.item.json"
+				"item_file_path": "%BP_PATH%/items/food/milk_bottle.item.json",
+				"used_in": ["poke_pfe:cheese", "poke_pfe:armor_stand_unhider"]
 			}
 		},
 		{
@@ -4938,7 +5602,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/food/raw_duck.item.json"
+				"item_file_path": "%BP_PATH%/items/food/raw_duck.item.json",
+				"used_in": ["poke_pfe:cooked_duck"]
 			}
 		},
 		{
@@ -4948,7 +5613,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/food/raw_piranha.item.json"
+				"item_file_path": "%BP_PATH%/items/food/raw_piranha.item.json",
+				"used_in": ["poke_pfe:cooked_piranha"]
 			}
 		},
 		{
@@ -4958,7 +5624,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/food/raw_sporefish.item.json"
+				"item_file_path": "%BP_PATH%/items/food/raw_sporefish.item.json",
+				"used_in": ["poke_pfe:cooked_sporefish", "poke_pfe:aqua_gem"]
 			}
 		},
 		{
@@ -5068,18 +5735,19 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/misc/floppy_disk.item.json"
+				"item_file_path": "%BP_PATH%/items/misc/floppy_disk.item.json",
+				"used_in": ["poke_pfe:nebula_core"]
 			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:pfe-gift_box",
+			"wiki_page": "PFEWiki/items/misc/gift-box.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/misc/gift_box.item.json"
-			},
-			"wiki_page": "PFEWiki/items/misc/gift-box.md"
+			}
 		},
 		{
 			"run": false,
@@ -5098,7 +5766,12 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/misc/necromancer_staff.item.json"
+				"item_file_path": "%BP_PATH%/items/misc/necromancer_staff.item.json",
+				"used_in": [
+					"poke_pfe:spawn_scrapper",
+					"poke_pfe:purifier",
+					"poke_pfe:zombifier"
+				]
 			}
 		},
 		{
@@ -5328,7 +6001,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/rings/kapow_ring.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/rings/kapow_ring.item.json"
+				"item_file_path": "%BP_PATH%/items/rings/kapow_ring.item.json",
+				"used_in": ["poke_pfe:nuke_ring"]
 			}
 		},
 		{
@@ -5408,7 +6082,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/rings/springy_ring.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/rings/springy_ring.item.json"
+				"item_file_path": "%BP_PATH%/items/rings/springy_ring.item.json",
+				"used_in": ["poke_pfe:gravity_gem"]
 			}
 		},
 		{
@@ -5438,7 +6113,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/rings/warp_ring.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/rings/warp_ring.item.json"
+				"item_file_path": "%BP_PATH%/items/rings/warp_ring.item.json",
+				"used_in": ["poke_pfe:shade_gem"]
 			}
 		},
 		{
@@ -6174,7 +6850,13 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/armor/creedite/creedite_chestplate.item.json"
+				"item_file_path": "%BP_PATH%/items/armor/creedite/creedite_chestplate.item.json",
+				"used_in": [
+					"poke_pfe:heroic_robe_chestplate",
+					"poke_pfe:shadow_robe_chestplate",
+					"poke_pfe:springy_robey_chestplate",
+					"poke_pfe:swift_robe_chestplate"
+				]
 			}
 		},
 		{
@@ -6184,7 +6866,17 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/armor/creedite/creedite_helmet.item.json"
+				"item_file_path": "%BP_PATH%/items/armor/creedite/creedite_helmet.item.json",
+				"used_in": [
+					"poke_pfe:ember_robe_helmet",
+					"poke_pfe:feather_robe_helmet",
+					"poke_pfe:gluttony_robe_helmet",
+					"poke_pfe:hasted_robe_helmet",
+					"poke_pfe:heroic_robe_helmet",
+					"poke_pfe:shadow_robe_helmet",
+					"poke_pfe:springy_robey_helmet",
+					"poke_pfe:swift_robe_helmet"
+				]
 			}
 		},
 		{
@@ -6564,7 +7256,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/armor/onyx/onyx_boots.item.json"
+				"item_file_path": "%BP_PATH%/items/armor/onyx/onyx_boots.item.json",
+				"used_in": ["poke_pfe:shade_boots"]
 			}
 		},
 		{
@@ -6574,7 +7267,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/armor/onyx/onyx_chestplate.item.json"
+				"item_file_path": "%BP_PATH%/items/armor/onyx/onyx_chestplate.item.json",
+				"used_in": ["poke_pfe:shade_chestplate"]
 			}
 		},
 		{
@@ -6584,7 +7278,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/armor/onyx/onyx_helmet.item.json"
+				"item_file_path": "%BP_PATH%/items/armor/onyx/onyx_helmet.item.json",
+				"used_in": ["poke_pfe:shade_helmet"]
 			}
 		},
 		{
@@ -6594,7 +7289,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/armor/onyx/onyx_leggings.item.json"
+				"item_file_path": "%BP_PATH%/items/armor/onyx/onyx_leggings.item.json",
+				"used_in": ["poke_pfe:shade_leggings"]
 			}
 		},
 		{
@@ -6810,960 +7506,960 @@
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_axolotl",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/axolotl.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.14/cassette_axolotl.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/axolotl.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_dragonfish",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/dragon-fish.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.14/cassette_dragonfish.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/dragon-fish.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_shuniji",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/shuniji.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.14/cassette_shuniji.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/shuniji.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_chrysopoeia",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/chrysopoeia.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.16/cassette_chrysopoeia.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/chrysopoeia.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_rubedo",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/rubedo.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.16/cassette_rubedo.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/rubedo.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_sobelow",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/so-below.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.16/cassette_sobelow.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/so-below.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_ancestry",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/ancestry.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_ancestry.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/ancestry.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_anordinaryday",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/an-ordinary-day.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_anordinaryday.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/an-ordinary-day.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_comfortingmemories",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/comforting-memories.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_comfortingmemories.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/comforting-memories.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_floatingdream",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/floating-dream.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_floatingdream.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/floating-dream.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_infiniteamethyst",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/infinite-amethyst.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_infiniteamethyst.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/infinite-amethyst.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_lefttobloom",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/left-to-bloom.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_lefttobloom.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/left-to-bloom.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_onemoreday",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/one-more-day.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_onemoreday.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/one-more-day.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_standtall",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/stand-tall.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_standtall.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/stand-tall.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_wending",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/wending.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.18/cassette_wending.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/wending.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_aerie",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/aerie.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.19/cassette_aerie.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/aerie.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_firebugs",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/firebugs.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.19/cassette_firebugs.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/firebugs.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_labyrinthine",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/labyrinthine.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.19/cassette_labyrinthine.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/labyrinthine.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_afamiliarroom",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/a-familiar-room.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.20/cassette_afamiliarroom.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/a-familiar-room.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_bromeliad",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/bromeliad.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.20/cassette_bromeliad.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/bromeliad.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_crescentdunes",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/crescent-dunes.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.20/cassette_crescentdunes.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/crescent-dunes.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_echointhewind",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/echo-in-the-wind.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.20/cassette_echointhewind.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/echo-in-the-wind.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_deeper",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/deeper.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_deeper.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/deeper.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_eldunknown",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/eld-unknown.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_eldunknown.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/eld-unknown.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_endless",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/endless.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_endless.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/endless.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_featherfall",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/featherfall.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_featherfall.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/featherfall.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_komorebi",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/komorebi.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_komorebi.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/komorebi.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_pokopoko",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/pokopoko.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_pokopoko.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/pokopoko.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_puzzlebox",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/puzzlebox.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_puzzlebox.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/puzzlebox.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_watcher",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/watcher.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_watcher.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/watcher.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_yakusoku",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/yakusoku.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21/cassette_yakusoku.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/yakusoku.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_below_and_above",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-below-and-above.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21.90/cassette_below_and_above.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-below-and-above.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_broken_clocks",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-broken-clocks.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21.90/cassette_broken_clocks.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-broken-clocks.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_fireflies",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-fireflies.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21.90/cassette_fireflies.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-fireflies.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_lilypad",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-lilypad.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21.90/cassette_lilypad.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-lilypad.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_os_piano",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-os-piano.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/1.21.90/cassette_os_piano.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-os-piano.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_ebb",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-ebb.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/26.30/cassette_ebb.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-ebb.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_home",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-home.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/26.30/cassette_home.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-home.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_memories",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-memories.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/26.30/cassette_memories.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-memories.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_nightly",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-nightly.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/26.30/cassette_nightly.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-nightly.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_shores",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-shores.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/26.30/cassette_shores.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/cassette-shores.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_clark",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/clark.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_clark.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/clark.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_danny",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/danny.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_danny.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/danny.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_dryhands",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/dry-hands.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_dryhands.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/dry-hands.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_haggstrom",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/haggstrom.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_haggstrom.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/haggstrom.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_key",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/key.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_key.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/key.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_livingmice",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/living-mice.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_livingmice.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/living-mice.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_miceonvenus",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/mice-on-venus.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_miceonvenus.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/mice-on-venus.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_minecraft",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/minecraft.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_minecraft.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/minecraft.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_oxygene",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/oxygene.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_oxygene.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/oxygene.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_subwooferlullaby",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/subwoofer-lullaby.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_subwooferlullaby.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/subwoofer-lullaby.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_sweden",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/sweden.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_sweden.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/sweden.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_wethands",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/wet-hands.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/alpha/cassette_wethands.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/wet-hands.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_alpha",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/alpha.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_alpha.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/alpha.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_ariamath",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/aria-math.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_ariamath.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/aria-math.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_balladofthecats",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/ballad-of-the-cats.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_balladofthecats.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/ballad-of-the-cats.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_beginning2",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/beginning-2.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_beginning2.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/beginning-2.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_biomefest",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/biome-fest.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_biomefest.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/biome-fest.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_blindspots",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/blind-spots.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_blindspots.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/blind-spots.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_boss",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/boss.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_boss.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/boss.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_concretehalls",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/concrete-halls.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_concretehalls.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/concrete-halls.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_deadvoxel",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/dead-voxel.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_deadvoxel.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/dead-voxel.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_dreiton",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/dreiton.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_dreiton.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/dreiton.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_floatingtrees",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/floating-trees.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_floatingtrees.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/floating-trees.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_hauntmuskie",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/haunt-muskie.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_hauntmuskie.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/haunt-muskie.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_moogcity2",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/moog-city-2.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_moogcity2.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/moog-city-2.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mutation",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/mutation.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_mutation.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/mutation.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_taswell",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/taswell.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_taswell.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/taswell.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_theend",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/the-end.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_theend.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/the-end.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_warmth",
+			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/warmth.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/beta/cassette_warmth.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/minecraft-music-cassettes/warmth.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_bounce",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-bounce.md",
 			"components": {
 				"type": "item",
 				"recipes": [],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_bounce.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-bounce.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_creatormusicbox",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-creator-music-box.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_creatormusicbox.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_creatormusicbox.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-creator-music-box.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_disc_creator",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-creator.md",
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/cassette/cassette_creator.recipe.json"],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_disc_creator.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-creator.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_disc_precipice",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-precipice.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_precipice.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_disc_precipice.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-precipice.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_lava_chicken",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-lava-chicken.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_lava_chicken.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_lava_chicken.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-lava-chicken.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_11",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-11.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_11.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_11.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-11.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_13",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-13.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_13.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_13.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-13.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_5",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/5.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_5.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_5.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/5.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_blocks",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-blocks.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_blocks.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_blocks.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-blocks.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_cat",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-cat.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_cat.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_cat.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-cat.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_chirp",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-chirp.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_chirp.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_chirp.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-chirp.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_far",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-far.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_far.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_far.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-far.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_mall",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-mall.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_mall.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_mall.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-mall.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_mellohi",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-mellohi.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_mellohi.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_mellohi.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-mellohi.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_otherside",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/otherside.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_otherside.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_otherside.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/otherside.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_pigstep",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/pigstep.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_pigstep.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_pigstep.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/pigstep.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_relic",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/relic.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_relic.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_relic.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/relic.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_stal",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-stal.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_stal.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_stal.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-stal.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_strad",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-strad.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_strad.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_strad.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-strad.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_wait",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-wait.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_wait.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_wait.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-wait.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_mc_disc_ward",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-ward.md",
 			"components": {
 				"type": "item",
 				"recipes": [
 					"%BP_PATH%/recipes/cassette/cassette_mc_disc_ward.recipe.json"
 				],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_mc_disc_ward.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-ward.md"
+			}
 		},
 		{
 			"run": false,
 			"identifier": "poke_pfe:cassette_tears",
+			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-tears.md",
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/cassette/cassette_tears.recipe.json"],
 				"item_file_path": "%BP_PATH%/items/cassettes/disc/cassette_tears.item.json"
-			},
-			"wiki_page": "PFEWiki/items/cassettes/music-disc-cassettes/cassette-tears.md"
+			}
 		},
 		{
 			"run": false,
@@ -7930,7 +8626,16 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x1_netherack.recipe.json",
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x2_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star.item.json",
+				"used_in": [
+					"poke_pfe:spawn_shopkeeper",
+					"poke_pfe:banished_bricks",
+					"poke_pfe:banished_drain",
+					"poke_pfe:banished_star_x2",
+					"minecraft:cobblestone",
+					"minecraft:end_stone",
+					"minecraft:blackstone"
+				]
 			}
 		},
 		{
@@ -7955,7 +8660,12 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x2.recipe.json",
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x3_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x2.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x2.item.json",
+				"used_in": [
+					"poke_pfe:dye_unmixer",
+					"poke_pfe:banished_star_x3",
+					"poke_pfe:banished_star"
+				]
 			}
 		},
 		{
@@ -7968,7 +8678,13 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x3.recipe.json",
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x4_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x3.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x3.item.json",
+				"used_in": [
+					"poke_pfe:ban_hammer_grip",
+					"poke_pfe:banished_star_x4",
+					"poke_pfe:banished_battleaxe",
+					"poke_pfe:banished_star_x2"
+				]
 			}
 		},
 		{
@@ -7981,7 +8697,20 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x4.recipe.json",
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x5_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x4.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x4.item.json",
+				"used_in": [
+					"poke_pfe:spawn_listener",
+					"poke_pfe:jackhammer",
+					"poke_pfe:rocket_replenisher",
+					"poke_pfe:ban_hammer_grip",
+					"poke_pfe:banished_boots",
+					"poke_pfe:banished_chestplate",
+					"poke_pfe:banished_helmet",
+					"poke_pfe:banished_leggings",
+					"poke_pfe:banished_star_x5",
+					"poke_pfe:banished_battleaxe",
+					"poke_pfe:banished_star_x3"
+				]
 			}
 		},
 		{
@@ -7994,7 +8723,16 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x5.recipe.json",
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x6_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x5.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x5.item.json",
+				"used_in": [
+					"poke_pfe:spawn_sparky",
+					"poke_pfe:ban_hammer_head",
+					"poke_pfe:banished_star_x6",
+					"poke_pfe:nuke_ring",
+					"poke_pfe:banished_battleaxe",
+					"poke_pfe:banished_claymore",
+					"poke_pfe:banished_star_x4"
+				]
 			}
 		},
 		{
@@ -8007,7 +8745,13 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x6.recipe.json",
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x7_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x6.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x6.item.json",
+				"used_in": [
+					"poke_pfe:ban_hammer_head",
+					"poke_pfe:banished_star_x7",
+					"poke_pfe:banished_claymore",
+					"poke_pfe:banished_star_x5"
+				]
 			}
 		},
 		{
@@ -8020,7 +8764,12 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x7.recipe.json",
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x8_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x7.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x7.item.json",
+				"used_in": [
+					"poke_pfe:ban_hammer_head",
+					"poke_pfe:banished_star_x8",
+					"poke_pfe:banished_star_x6"
+				]
 			}
 		},
 		{
@@ -8033,7 +8782,8 @@
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x8.recipe.json",
 					"%BP_PATH%/recipes/ingredients/banished/uncraft/banished_star_x9_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x8.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x8.item.json",
+				"used_in": ["poke_pfe:banished_star_x9", "poke_pfe:banished_star_x7"]
 			}
 		},
 		{
@@ -8045,7 +8795,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/banished/banished_star_x9.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x9.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/banished_star/banished_star_x9.item.json",
+				"used_in": ["poke_pfe:banished_star_x10", "poke_pfe:banished_star_x8"]
 			}
 		},
 		{
@@ -8067,7 +8818,46 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/ingredients/core/diamond_upgrade_core.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/core/diamond_upgrade_core.item.json",
+				"used_in": [
+					"poke_pfe:purifier",
+					"poke_pfe:gravity_gem",
+					"poke_pfe:nuke_ring",
+					"poke_pfe:demonic_haxel",
+					"poke_pfe:godly_haxel",
+					"poke_pfe:hellish_haxel",
+					"poke_pfe:holy_haxel",
+					"poke_pfe:medic_haxel",
+					"poke_pfe:molten_haxel",
+					"poke_pfe:radium_haxel",
+					"poke_pfe:amethyst_upgrader",
+					"poke_pfe:coal_upgrader",
+					"poke_pfe:cobalt_upgrader",
+					"poke_pfe:copper_upgrader",
+					"poke_pfe:demonic_upgrader",
+					"poke_pfe:diamond_upgrader",
+					"poke_pfe:emerald_upgrader",
+					"poke_pfe:end_upgrader",
+					"poke_pfe:godly_upgrader",
+					"poke_pfe:golden_upgrader",
+					"poke_pfe:hellish_upgrader",
+					"poke_pfe:holy_upgrader",
+					"poke_pfe:iron_upgrader",
+					"poke_pfe:lapis_upgrader",
+					"poke_pfe:netherite_upgrader",
+					"poke_pfe:nether_upgrader",
+					"poke_pfe:obsidian_depressor",
+					"poke_pfe:onyx_upgrader",
+					"poke_pfe:redstone_upgrader",
+					"poke_pfe:shade_upgrader",
+					"poke_pfe:demonic_scythe",
+					"poke_pfe:ember_scythe",
+					"poke_pfe:godly_scythe",
+					"poke_pfe:hellish_scythe",
+					"poke_pfe:holy_scythe",
+					"poke_pfe:medic_scythe",
+					"poke_pfe:radium_scythe"
+				]
 			}
 		},
 		{
@@ -8089,7 +8879,12 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/core/magnet_core.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/core/magnet_core.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/core/magnet_core.item.json",
+				"used_in": [
+					"poke_pfe:item_magnet",
+					"poke_pfe:jackhammer",
+					"poke_pfe:xp_magnet"
+				]
 			}
 		},
 		{
@@ -8101,7 +8896,15 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/core/nebula_core.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/core/nebula_core.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/core/nebula_core.item.json",
+				"used_in": [
+					"poke_pfe:nebula_magnet",
+					"poke_pfe:player_magnet",
+					"poke_pfe:quantum_teleporter",
+					"poke_pfe:nebula_pickaxe",
+					"poke_pfe:nebula_claymore",
+					"poke_pfe:nebula_sword"
+				]
 			}
 		},
 		{
@@ -8121,7 +8924,26 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/ingredients/core/platinum_upgrade_core.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/core/platinum_upgrade_core.item.json",
+				"used_in": [
+					"poke_pfe:astral_haxel",
+					"poke_pfe:death_haxel",
+					"poke_pfe:galaxy_haxel",
+					"poke_pfe:nebula_haxel",
+					"poke_pfe:void_haxel",
+					"poke_pfe:astral_upgrader",
+					"poke_pfe:galaxy_upgrader",
+					"poke_pfe:nebula_upgrader",
+					"poke_pfe:void_upgrader",
+					"poke_pfe:astral_scythe",
+					"poke_pfe:death_scythe",
+					"poke_pfe:galaxy_scythe",
+					"poke_pfe:nebula_scythe",
+					"poke_pfe:void_scythe",
+					"poke_pfe:death_sword",
+					"poke_pfe:nebula_sword",
+					"poke_pfe:void_sword"
+				]
 			}
 		},
 		{
@@ -8141,7 +8963,38 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/ingredients/core/upgrade_core.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/core/upgrade_core.item.json",
+				"used_in": [
+					"poke_pfe:shade_boots",
+					"poke_pfe:shade_chestplate",
+					"poke_pfe:shade_leggings",
+					"poke_pfe:omnivator",
+					"poke_pfe:upgrader",
+					"poke_pfe:capacity_core",
+					"poke_pfe:cobalt_haxel",
+					"poke_pfe:shade_haxel",
+					"poke_pfe:astral_boltbow",
+					"poke_pfe:cobalt_boltbow",
+					"poke_pfe:godly_boltbow",
+					"poke_pfe:hellish_boltbow",
+					"poke_pfe:honey_boltbow",
+					"poke_pfe:void_boltbow",
+					"poke_pfe:wood_boltbow",
+					"poke_pfe:onyx_scythe",
+					"poke_pfe:shade_scythe",
+					"poke_pfe:ember_robe_helmet",
+					"poke_pfe:feather_robe_helmet",
+					"poke_pfe:gluttony_robe_helmet",
+					"poke_pfe:hasted_robe_helmet",
+					"poke_pfe:heroic_robe_helmet",
+					"poke_pfe:shadow_robe_helmet",
+					"poke_pfe:springy_robey_helmet",
+					"poke_pfe:swift_robe_helmet",
+					"poke_pfe:heroic_robe_chestplate",
+					"poke_pfe:shadow_robe_chestplate",
+					"poke_pfe:springy_robey_chestplate",
+					"poke_pfe:swift_robe_chestplate"
+				]
 			}
 		},
 		{
@@ -8153,7 +9006,17 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/electric/antenna.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/electric/antenna.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/electric/antenna.item.json",
+				"used_in": [
+					"poke_pfe:spawn_listener",
+					"poke_pfe:armor_stand_hider",
+					"poke_pfe:panic_button",
+					"poke_pfe:quantum_teleporter",
+					"poke_pfe:waypoint_menu",
+					"poke_pfe:demonic_allay_conduit",
+					"poke_pfe:elevator",
+					"poke_pfe:charged_cobalt_block"
+				]
 			}
 		},
 		{
@@ -8165,7 +9028,27 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/electric/electric_component.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/electric/electric_component.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/electric/electric_component.item.json",
+				"used_in": [
+					"poke_pfe:empty_cassette",
+					"poke_pfe:dye_unmixer",
+					"poke_pfe:armor_stand_remover",
+					"poke_pfe:armor_stand_unhider",
+					"poke_pfe:jackhammer",
+					"poke_pfe:night_vision_goggles",
+					"poke_pfe:panic_button",
+					"poke_pfe:rocket_replenisher",
+					"poke_pfe:sundial",
+					"poke_pfe:waypoint_menu",
+					"poke_pfe:barometer",
+					"poke_pfe:demonic_allay_conduit",
+					"poke_pfe:flash_freezer",
+					"poke_pfe:charged_cobalt_block",
+					"poke_pfe:gps_module",
+					"poke_pfe:item_manipulator",
+					"poke_pfe:receiver",
+					"poke_pfe:red_button"
+				]
 			}
 		},
 		{
@@ -8177,7 +9060,14 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/electric/gps_module.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/electric/gps_module.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/electric/gps_module.item.json",
+				"used_in": [
+					"poke_pfe:waypoint_menu",
+					"poke_pfe:dirter",
+					"poke_pfe:duster",
+					"poke_pfe:receiver",
+					"poke_pfe:gravity_gem"
+				]
 			}
 		},
 		{
@@ -8189,7 +9079,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/electric/item_manipulator.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/electric/item_manipulator.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/electric/item_manipulator.item.json",
+				"used_in": ["poke_pfe:rocket_replenisher"]
 			}
 		},
 		{
@@ -8201,7 +9092,21 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/electric/plastic.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/electric/plastic.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/electric/plastic.item.json",
+				"used_in": [
+					"poke_pfe:empty_cassette",
+					"poke_pfe:dye_unmixer",
+					"poke_pfe:armor_stand_hider",
+					"poke_pfe:armor_stand_remover",
+					"poke_pfe:armor_stand_unhider",
+					"poke_pfe:jackhammer",
+					"poke_pfe:panic_button",
+					"poke_pfe:snow_shovel",
+					"poke_pfe:waypoint_menu",
+					"poke_pfe:miner_helmet",
+					"poke_pfe:red_button",
+					"poke_pfe:wire"
+				]
 			}
 		},
 		{
@@ -8223,7 +9128,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/electric/receiver.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/electric/receiver.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/electric/receiver.item.json",
+				"used_in": ["poke_pfe:rocket_replenisher"]
 			}
 		},
 		{
@@ -8235,7 +9141,16 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/electric/red_button.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/electric/red_button.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/electric/red_button.item.json",
+				"used_in": [
+					"poke_pfe:armor_stand_hider",
+					"poke_pfe:armor_stand_remover",
+					"poke_pfe:armor_stand_unhider",
+					"poke_pfe:panic_button",
+					"poke_pfe:quantum_teleporter",
+					"poke_pfe:sundial",
+					"poke_pfe:charged_cobalt_block"
+				]
 			}
 		},
 		{
@@ -8245,7 +9160,16 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/ingredients/electric/wire.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/electric/wire.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/electric/wire.item.json",
+				"used_in": [
+					"poke_pfe:night_vision_goggles",
+					"poke_pfe:panic_button",
+					"poke_pfe:sundial",
+					"poke_pfe:miner_helmet",
+					"poke_pfe:barometer",
+					"poke_pfe:charged_cobalt_block",
+					"poke_pfe:item_manipulator"
+				]
 			}
 		},
 		{
@@ -8255,7 +9179,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/aqua_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/aqua_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/aqua_gem.item.json",
+				"used_in": ["poke_pfe:aqua_ring"]
 			}
 		},
 		{
@@ -8265,7 +9190,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/arrow_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/arrow_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/arrow_gem.item.json",
+				"used_in": ["poke_pfe:arrow_ring"]
 			}
 		},
 		{
@@ -8275,7 +9201,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/blaze_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/blaze_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/blaze_gem.item.json",
+				"used_in": ["poke_pfe:blaze_ring"]
 			}
 		},
 		{
@@ -8285,7 +9212,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/darkness_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/darkness_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/darkness_gem.item.json",
+				"used_in": ["poke_pfe:darkness_ring"]
 			}
 		},
 		{
@@ -8295,7 +9223,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/dragon_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/dragon_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/dragon_gem.item.json",
+				"used_in": ["poke_pfe:dragon_ring"]
 			}
 		},
 		{
@@ -8305,7 +9234,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/gravity_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/gravity_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/gravity_gem.item.json",
+				"used_in": ["poke_pfe:player_magnet", "poke_pfe:gravity_ring"]
 			}
 		},
 		{
@@ -8315,7 +9245,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/grim_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/grim_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/grim_gem.item.json",
+				"used_in": ["poke_pfe:grim_ring"]
 			}
 		},
 		{
@@ -8325,7 +9256,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/ice_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/ice_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/ice_gem.item.json",
+				"used_in": ["poke_pfe:ice_ring"]
 			}
 		},
 		{
@@ -8335,7 +9267,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/kapow_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/kapow_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/kapow_gem.item.json",
+				"used_in": ["poke_pfe:kapow_ring"]
 			}
 		},
 		{
@@ -8345,7 +9278,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/med_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/med_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/med_gem.item.json",
+				"used_in": ["poke_pfe:purifier", "poke_pfe:med_ring"]
 			}
 		},
 		{
@@ -8355,7 +9289,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/ore_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/ore_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/ore_gem.item.json",
+				"used_in": ["poke_pfe:ore_ring"]
 			}
 		},
 		{
@@ -8365,7 +9300,12 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/rain_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/rain_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/rain_gem.item.json",
+				"used_in": [
+					"poke_pfe:barometer",
+					"poke_pfe:zeus_gem",
+					"poke_pfe:rain_ring"
+				]
 			}
 		},
 		{
@@ -8375,7 +9315,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/resist_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/resist_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/resist_gem.item.json",
+				"used_in": ["poke_pfe:resist_ring"]
 			}
 		},
 		{
@@ -8395,7 +9336,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/shadow_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/shadow_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/shadow_gem.item.json",
+				"used_in": ["poke_pfe:shadow_ring"]
 			}
 		},
 		{
@@ -8405,7 +9347,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/springy_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/springy_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/springy_gem.item.json",
+				"used_in": ["poke_pfe:springy_ring"]
 			}
 		},
 		{
@@ -8415,7 +9358,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/strength_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/strength_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/strength_gem.item.json",
+				"used_in": ["poke_pfe:strength_ring"]
 			}
 		},
 		{
@@ -8425,7 +9369,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/volt_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/volt_gem.item.json",
+				"used_in": ["poke_pfe:volt_ring"]
 			}
 		},
 		{
@@ -8435,7 +9380,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/warp_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/warp_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/warp_gem.item.json",
+				"used_in": ["poke_pfe:warp_ring"]
 			}
 		},
 		{
@@ -8445,7 +9391,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/rings/gems/zeus_gem.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/gems/zeus_gem.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/gems/zeus_gem.item.json",
+				"used_in": ["poke_pfe:zeus_ring"]
 			}
 		},
 		{
@@ -8455,7 +9402,12 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/ban_hammer_shaft.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/sticks/banished_stick.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/sticks/banished_stick.item.json",
+				"used_in": [
+					"poke_pfe:ban_hammer",
+					"poke_pfe:banished_battleaxe",
+					"poke_pfe:banished_claymore"
+				]
 			}
 		},
 		{
@@ -8475,7 +9427,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/ban_hammer_head.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/ingredients/hammer/ban_hammer_head.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/hammer/ban_hammer_head.item.json",
+				"used_in": ["poke_pfe:ban_hammer"]
 			}
 		},
 		{
@@ -8487,7 +9440,13 @@
 				"recipes": [
 					"%BP_PATH%/recipes/rings/gem_holders/diamond_gem_holder.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/holder/diamond_gem_holder.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/holder/diamond_gem_holder.item.json",
+				"used_in": [
+					"poke_pfe:gravity_ring",
+					"poke_pfe:shadow_ring",
+					"poke_pfe:strength_ring",
+					"poke_pfe:zeus_ring"
+				]
 			}
 		},
 		{
@@ -8499,7 +9458,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/rings/gem_holders/echo_ring_holder.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/holder/echo_holder.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/holder/echo_holder.item.json",
+				"used_in": ["poke_pfe:darkness_ring", "poke_pfe:resist_ring"]
 			}
 		},
 		{
@@ -8511,7 +9471,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/rings/gem_holders/ender_holder.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/holder/ender_holder.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/holder/ender_holder.item.json",
+				"used_in": ["poke_pfe:warp_ring"]
 			}
 		},
 		{
@@ -8523,7 +9484,17 @@
 				"recipes": [
 					"%BP_PATH%/recipes/rings/gem_holders/gem_holder.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/holder/golden_gem_holder.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/holder/golden_gem_holder.item.json",
+				"used_in": [
+					"poke_pfe:aqua_ring",
+					"poke_pfe:arrow_ring",
+					"poke_pfe:blaze_ring",
+					"poke_pfe:dragon_ring",
+					"poke_pfe:ice_ring",
+					"poke_pfe:med_ring",
+					"poke_pfe:rain_ring",
+					"poke_pfe:springy_ring"
+				]
 			}
 		},
 		{
@@ -8535,7 +9506,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/rings/gem_holders/kapow_holder.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/holder/kapow_holder.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/holder/kapow_holder.item.json",
+				"used_in": ["poke_pfe:kapow_ring"]
 			}
 		},
 		{
@@ -8547,7 +9519,12 @@
 				"recipes": [
 					"%BP_PATH%/recipes/rings/gem_holders/obsidian_gem_holder.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/holder/obsidian_gem_holder.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/holder/obsidian_gem_holder.item.json",
+				"used_in": [
+					"poke_pfe:grim_ring",
+					"poke_pfe:ore_ring",
+					"poke_pfe:volt_ring"
+				]
 			}
 		},
 		{
@@ -8562,7 +9539,21 @@
 					"%BP_PATH%/recipes/blocks/astral/raw_astral_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/astral_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/astral_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/astral_ingot.item.json",
+				"used_in": [
+					"poke_pfe:radium_ingot",
+					"poke_pfe:spawn_sparky",
+					"poke_pfe:astral_block",
+					"poke_pfe:astral_drain",
+					"poke_pfe:astral_trapdoor",
+					"poke_pfe:astral_axe",
+					"poke_pfe:astral_hoe",
+					"poke_pfe:astral_pickaxe",
+					"poke_pfe:astral_crossbow",
+					"poke_pfe:astral_claymore",
+					"poke_pfe:astral_scythe",
+					"poke_pfe:astral_nugget"
+				]
 			}
 		},
 		{
@@ -8578,7 +9569,41 @@
 					"%BP_PATH%/recipes/blocks/cobalt/raw_coblat_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/cobalt_nugger_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/cobalt_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/cobalt_ingot.item.json",
+				"used_in": [
+					"poke_pfe:medic_ingot",
+					"poke_pfe:spawn_knightling",
+					"poke_pfe:spawn_scrapper",
+					"poke_pfe:calendar",
+					"poke_pfe:item_magnet",
+					"poke_pfe:pocket_knife",
+					"poke_pfe:cobalt_boots",
+					"poke_pfe:cobalt_chestplate",
+					"poke_pfe:cobalt_helmet",
+					"poke_pfe:cobalt_leggings",
+					"poke_pfe:miner_helmet",
+					"poke_pfe:block_breaker",
+					"poke_pfe:dirter",
+					"poke_pfe:duster",
+					"poke_pfe:fisher",
+					"poke_pfe:cobalt_block",
+					"poke_pfe:cobalt_drain",
+					"poke_pfe:cobalt_glass",
+					"poke_pfe:cobalt_trapdoor",
+					"poke_pfe:upgrader",
+					"poke_pfe:capacity_core",
+					"poke_pfe:magnet_core",
+					"poke_pfe:electric_component",
+					"poke_pfe:gps_module",
+					"poke_pfe:item_manipulator",
+					"poke_pfe:cobalt_axe",
+					"poke_pfe:cobalt_hoe",
+					"poke_pfe:cobalt_pickaxe",
+					"poke_pfe:cobalt_battleaxe",
+					"poke_pfe:cobalt_crossbow",
+					"poke_pfe:cobalt_claymore",
+					"poke_pfe:cobalt_nugget"
+				]
 			}
 		},
 		{
@@ -8588,7 +9613,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/ingredients/other/creedite_shard.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/other/creedite_shard.json",
+				"used_in": ["poke_pfe:creedite_block"]
 			}
 		},
 		{
@@ -8602,7 +9628,19 @@
 					"%BP_PATH%/recipes/blocks/death/death_block_un-craft.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/death_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/death_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/death_ingot.item.json",
+				"used_in": [
+					"poke_pfe:jackhammer",
+					"poke_pfe:death_block",
+					"poke_pfe:death_drain",
+					"poke_pfe:death_trapdoor",
+					"poke_pfe:death_axe",
+					"poke_pfe:death_hoe",
+					"poke_pfe:death_pickaxe",
+					"poke_pfe:death_claymore",
+					"poke_pfe:death_sword",
+					"poke_pfe:death_nugget"
+				]
 			}
 		},
 		{
@@ -8619,7 +9657,20 @@
 					"%BP_PATH%/recipes/blocks/demonic/raw_demonic_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/demonic_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/demonic_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/demonic_ingot.item.json",
+				"used_in": [
+					"poke_pfe:hostile_mob_magnet",
+					"poke_pfe:demonic_allay_conduit",
+					"poke_pfe:demonic_block",
+					"poke_pfe:demonic_drain",
+					"poke_pfe:demonic_trapdoor",
+					"poke_pfe:demonic_axe",
+					"poke_pfe:demonic_hoe",
+					"poke_pfe:demonic_pickaxe",
+					"poke_pfe:demonic_claymore",
+					"poke_pfe:demonic_scythe",
+					"poke_pfe:demonic_nugget"
+				]
 			}
 		},
 		{
@@ -8635,7 +9686,19 @@
 					"%BP_PATH%/recipes/blocks/galaxy/raw_galaxy_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/galaxy_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/galaxy_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/galaxy_ingot.item.json",
+				"used_in": [
+					"poke_pfe:quantum_teleporter",
+					"poke_pfe:galaxy_block",
+					"poke_pfe:galaxy_drain",
+					"poke_pfe:galaxy_trapdoor",
+					"poke_pfe:galaxy_axe",
+					"poke_pfe:galaxy_hoe",
+					"poke_pfe:galaxy_pickaxe",
+					"poke_pfe:galaxy_burstbow",
+					"poke_pfe:galaxy_claymore",
+					"poke_pfe:galaxy_nugget"
+				]
 			}
 		},
 		{
@@ -8652,7 +9715,22 @@
 					"%BP_PATH%/recipes/blocks/godly/raw_godly_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/godly_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/godly_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/godly_ingot.item.json",
+				"used_in": [
+					"poke_pfe:medic_ingot",
+					"poke_pfe:purifier",
+					"poke_pfe:godly_block",
+					"poke_pfe:godly_drain",
+					"poke_pfe:godly_trapdoor",
+					"minecraft:gilded_blackstone",
+					"poke_pfe:godly_axe",
+					"poke_pfe:godly_hoe",
+					"poke_pfe:godly_pickaxe",
+					"poke_pfe:godly_crossbow",
+					"poke_pfe:godly_claymore",
+					"poke_pfe:godly_scythe",
+					"poke_pfe:godly_nugget"
+				]
 			}
 		},
 		{
@@ -8670,7 +9748,23 @@
 					"%BP_PATH%/recipes/blocks/hellish/raw_hellish_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/hellish_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/hellish_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/hellish_ingot.item.json",
+				"used_in": [
+					"poke_pfe:hostile_mob_magnet",
+					"poke_pfe:hellish_drain",
+					"poke_pfe:hellish_trapdoor",
+					"poke_pfe:hellish_block",
+					"minecraft:sponge",
+					"poke_pfe:blaze_gem",
+					"poke_pfe:hellish_axe",
+					"poke_pfe:hellish_hoe",
+					"poke_pfe:hellish_pickaxe",
+					"poke_pfe:hellish_crossbow",
+					"poke_pfe:hellish_claymore",
+					"poke_pfe:hellish_scythe",
+					"poke_pfe:hellish_sword",
+					"poke_pfe:hellish_nugget"
+				]
 			}
 		},
 		{
@@ -8687,7 +9781,21 @@
 					"%BP_PATH%/recipes/blocks/holy/raw_holy_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/holy_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/holy_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/holy_ingot.item.json",
+				"used_in": [
+					"poke_pfe:dye_unmixer",
+					"poke_pfe:holy_block",
+					"poke_pfe:holy_drain",
+					"poke_pfe:holy_trapdoor",
+					"poke_pfe:holy_axe",
+					"poke_pfe:holy_hoe",
+					"poke_pfe:holy_pickaxe",
+					"poke_pfe:holy_burstbow",
+					"poke_pfe:holy_claymore",
+					"poke_pfe:holy_scythe",
+					"poke_pfe:holy_sword",
+					"poke_pfe:holy_nugget"
+				]
 			}
 		},
 		{
@@ -8701,7 +9809,19 @@
 					"%BP_PATH%/recipes/blocks/medic/medic_block_un-craft copy.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/medic_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/medic_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/medic_ingot.item.json",
+				"used_in": [
+					"poke_pfe:purifier",
+					"poke_pfe:medic_block",
+					"poke_pfe:medic_drain",
+					"poke_pfe:medic_trapdoor",
+					"poke_pfe:medic_axe",
+					"poke_pfe:medic_hoe",
+					"poke_pfe:medic_pickaxe",
+					"poke_pfe:medic_claymore",
+					"poke_pfe:medic_scythe",
+					"poke_pfe:medic_nugget"
+				]
 			}
 		},
 		{
@@ -8713,7 +9833,22 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/molten/ember_block_un-craft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/other/molten_slimeball.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/other/molten_slimeball.item.json",
+				"used_in": [
+					"poke_pfe:death_ingot",
+					"poke_pfe:medic_ingot",
+					"poke_pfe:radium_ingot",
+					"poke_pfe:lava_sponge",
+					"poke_pfe:molten_block",
+					"poke_pfe:molten_drain",
+					"poke_pfe:molten_trapdoor",
+					"poke_pfe:resist_gem",
+					"poke_pfe:molten_axe",
+					"poke_pfe:molten_hoe",
+					"poke_pfe:molten_pickaxe",
+					"poke_pfe:molten_claymore",
+					"poke_pfe:ember_scythe"
+				]
 			}
 		},
 		{
@@ -8728,7 +9863,18 @@
 					"%BP_PATH%/recipes/blocks/nebula/raw_nebula_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/nebula_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/nebula_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/nebula_ingot.item.json",
+				"used_in": [
+					"poke_pfe:nebula_block",
+					"poke_pfe:nebula_drain",
+					"poke_pfe:nebula_trapdoor",
+					"poke_pfe:nebula_core",
+					"poke_pfe:nebula_axe",
+					"poke_pfe:nebula_hoe",
+					"poke_pfe:nebula_pickaxe",
+					"poke_pfe:nebula_claymore",
+					"poke_pfe:nebula_nugget"
+				]
 			}
 		},
 		{
@@ -8744,7 +9890,27 @@
 					"%BP_PATH%/recipes/blocks/onyx/raw_onyx_smelt.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/onyx_nugger_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/onyx_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/onyx_ingot.item.json",
+				"used_in": [
+					"poke_pfe:dye_unmixer",
+					"poke_pfe:death_ingot",
+					"poke_pfe:spawn_scrapper",
+					"poke_pfe:flash_freezer",
+					"poke_pfe:spell_crafter",
+					"poke_pfe:onyx_block",
+					"poke_pfe:onyx_drain",
+					"poke_pfe:onyx_trapdoor",
+					"poke_pfe:capacity_core",
+					"poke_pfe:dragon_gem",
+					"poke_pfe:kapow_gem",
+					"poke_pfe:onyx_axe",
+					"poke_pfe:onyx_hoe",
+					"poke_pfe:onyx_pickaxe",
+					"poke_pfe:onyx_claymore",
+					"poke_pfe:onyx_scythe",
+					"poke_pfe:onyx_sword",
+					"poke_pfe:onyx_nugget"
+				]
 			}
 		},
 		{
@@ -8758,7 +9924,20 @@
 					"%BP_PATH%/recipes/blocks/radium/radium_block_uncraft.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/radium_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/radium_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/radium_ingot.item.json",
+				"used_in": [
+					"poke_pfe:rocket_replenisher",
+					"poke_pfe:radium_block",
+					"poke_pfe:radium_drain",
+					"poke_pfe:radium_trapdoor",
+					"poke_pfe:shade_gem",
+					"poke_pfe:radium_axe",
+					"poke_pfe:radium_hoe",
+					"poke_pfe:radium_pickaxe",
+					"poke_pfe:radium_claymore",
+					"poke_pfe:radium_scythe",
+					"poke_pfe:radium_nugget"
+				]
 			}
 		},
 		{
@@ -8775,7 +9954,28 @@
 					"%BP_PATH%/recipes/blocks/shade/shade_ore_nether.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/shade_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/shade_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/shade_ingot.item.json",
+				"used_in": [
+					"poke_pfe:radium_ingot",
+					"poke_pfe:armor_stand_hider",
+					"poke_pfe:config",
+					"poke_pfe:night_vision_goggles",
+					"poke_pfe:xp_magnet",
+					"poke_pfe:shade_block",
+					"poke_pfe:shade_drain",
+					"poke_pfe:shade_trapdoor",
+					"poke_pfe:shade_gem",
+					"poke_pfe:shadow_gem",
+					"poke_pfe:warp_gem",
+					"poke_pfe:ender_holder",
+					"poke_pfe:shade_axe",
+					"poke_pfe:shade_hoe",
+					"poke_pfe:shade_pickaxe",
+					"poke_pfe:shade_claymore",
+					"poke_pfe:shade_scythe",
+					"poke_pfe:shade_sword",
+					"poke_pfe:shade_nugget"
+				]
 			}
 		},
 		{
@@ -8791,7 +9991,24 @@
 					"%BP_PATH%/recipes/blocks/void/void_ore_end.recipe.json",
 					"%BP_PATH%/recipes/ingredients/nuggets/nugget_ingot/void_nugget_ingot.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/ingots/void_ingot.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/ingots/void_ingot.item.json",
+				"used_in": [
+					"poke_pfe:death_ingot",
+					"poke_pfe:item_voider",
+					"poke_pfe:elevator",
+					"minecraft:reinforced_deepslate",
+					"poke_pfe:void_block",
+					"poke_pfe:void_drain",
+					"poke_pfe:void_trapdoor",
+					"poke_pfe:grim_gem",
+					"poke_pfe:void_axe",
+					"poke_pfe:void_hoe",
+					"poke_pfe:void_pickaxe",
+					"poke_pfe:void_crossbow",
+					"poke_pfe:void_claymore",
+					"poke_pfe:void_sword",
+					"poke_pfe:void_nugget"
+				]
 			}
 		},
 		{
@@ -8803,7 +10020,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/asrtal_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/astral_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/astral_nugget.item.json",
+				"used_in": ["poke_pfe:astral_ingot"]
 			}
 		},
 		{
@@ -8815,7 +10033,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/cobalt_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/cobalt_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/cobalt_nugget.item.json",
+				"used_in": ["poke_pfe:cobalt_ingot"]
 			}
 		},
 		{
@@ -8827,7 +10046,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/death_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/death_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/death_nugget.item.json",
+				"used_in": ["poke_pfe:death_ingot"]
 			}
 		},
 		{
@@ -8839,7 +10059,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/demonic_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/demonic_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/demonic_nugget.item.json",
+				"used_in": ["poke_pfe:demonic_ingot"]
 			}
 		},
 		{
@@ -8851,7 +10072,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/galaxy_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/galaxy_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/galaxy_nugget.item.json",
+				"used_in": ["poke_pfe:galaxy_arrow", "poke_pfe:galaxy_ingot"]
 			}
 		},
 		{
@@ -8870,7 +10092,8 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/end_godly_ore.loot.json"
 					}
-				]
+				],
+				"used_in": ["poke_pfe:godly_ingot"]
 			}
 		},
 		{
@@ -8882,7 +10105,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/hellish_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/hellish_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/hellish_nugget.item.json",
+				"used_in": ["poke_pfe:hellish_arrow", "poke_pfe:hellish_ingot"]
 			}
 		},
 		{
@@ -8894,7 +10118,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/holy_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/holy_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/holy_nugget.item.json",
+				"used_in": ["poke_pfe:holy_arrow", "poke_pfe:holy_ingot"]
 			}
 		},
 		{
@@ -8906,7 +10131,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/medic_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/medic_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/medic_nugget.item.json",
+				"used_in": ["poke_pfe:medic_ingot"]
 			}
 		},
 		{
@@ -8918,7 +10144,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/nebula_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/nebula_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/nebula_nugget.item.json",
+				"used_in": ["poke_pfe:nebula_ingot"]
 			}
 		},
 		{
@@ -8930,7 +10157,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/onyx_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/onyx_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/onyx_nugget.item.json",
+				"used_in": ["poke_pfe:onyx_ingot"]
 			}
 		},
 		{
@@ -8942,7 +10170,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/radium_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/radium_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/radium_nugget.item.json",
+				"used_in": ["poke_pfe:radium_ingot"]
 			}
 		},
 		{
@@ -8954,7 +10183,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/shade_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/shade_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/shade_nugget.item.json",
+				"used_in": ["poke_pfe:shade_ingot"]
 			}
 		},
 		{
@@ -8966,7 +10196,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/nuggets/nuggets/void_nugget.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/void_nugget.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/nuggets/void_nugget.item.json",
+				"used_in": ["poke_pfe:void_arrow", "poke_pfe:void_ingot"]
 			}
 		},
 		{
@@ -8978,7 +10209,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/bundles_and_crates/feathers/bundled_feathers.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/other/bundled_feathers.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/other/bundled_feathers.item.json",
+				"used_in": ["minecraft:feather"]
 			}
 		},
 		{
@@ -8990,7 +10222,12 @@
 				"recipes": [
 					"%BP_PATH%/recipes/bundles_and_crates/sugarcane/bundled_sugarcane.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/other/bundled_sugarcane.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/other/bundled_sugarcane.item.json",
+				"used_in": [
+					"minecraft:dirt_with_roots",
+					"minecraft:reeds",
+					"poke_pfe:sugarcane_crate"
+				]
 			}
 		},
 		{
@@ -9009,7 +10246,8 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/astral_ore.loot.json"
 					}
-				]
+				],
+				"used_in": ["poke_pfe:raw_astral_block", "poke_pfe:astral_ingot"]
 			}
 		},
 		{
@@ -9033,7 +10271,8 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/cobalt_ore.loot.json"
 					}
-				]
+				],
+				"used_in": ["poke_pfe:raw_cobalt_block", "poke_pfe:cobalt_ingot"]
 			}
 		},
 		{
@@ -9045,7 +10284,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/demonic/raw_demonic_block_craft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/raw_ore/raw_demonic.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/raw_ore/raw_demonic.item.json",
+				"used_in": ["poke_pfe:raw_demonic_block", "poke_pfe:demonic_ingot"]
 			}
 		},
 		{
@@ -9064,7 +10304,8 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/galaxy_ore.loot.json"
 					}
-				]
+				],
+				"used_in": ["poke_pfe:raw_galaxy_block", "poke_pfe:galaxy_ingot"]
 			}
 		},
 		{
@@ -9076,7 +10317,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/godly/raw_godly_block_un-craft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/raw_ore/raw_godly.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/raw_ore/raw_godly.item.json",
+				"used_in": ["poke_pfe:raw_godly_block", "poke_pfe:godly_ingot"]
 			}
 		},
 		{
@@ -9105,7 +10347,8 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/hellish_ore.loot.json"
 					}
-				]
+				],
+				"used_in": ["poke_pfe:raw_hellish_block", "poke_pfe:hellish_ingot"]
 			}
 		},
 		{
@@ -9134,7 +10377,8 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/holy_ore.loot.json"
 					}
-				]
+				],
+				"used_in": ["poke_pfe:raw_holy_block", "poke_pfe:holy_ingot"]
 			}
 		},
 		{
@@ -9146,7 +10390,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/nebula/raw_nebula_block_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/raw_ore/raw_nebula.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/raw_ore/raw_nebula.item.json",
+				"used_in": ["poke_pfe:raw_nebula_block", "poke_pfe:nebula_ingot"]
 			}
 		},
 		{
@@ -9170,7 +10415,8 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/onyx_ore.loot.json"
 					}
-				]
+				],
+				"used_in": ["poke_pfe:raw_onyx_block", "poke_pfe:onyx_ingot"]
 			}
 		},
 		{
@@ -9182,7 +10428,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/blocks/shade/raw_shade_block_uncraft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/raw_ore/raw_shade.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/raw_ore/raw_shade.item.json",
+				"used_in": ["poke_pfe:raw_shade_block", "poke_pfe:shade_ingot"]
 			}
 		},
 		{
@@ -9206,7 +10453,8 @@
 						"type": "block",
 						"path": "%BP_PATH%/loot_tables/poke/pfe/void_ore.loot.json"
 					}
-				]
+				],
+				"used_in": ["poke_pfe:raw_void_block", "poke_pfe:void_ingot"]
 			}
 		},
 		{
@@ -9218,7 +10466,23 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/sticks/demonic_stick.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/sticks/demonic_stick.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/sticks/demonic_stick.item.json",
+				"used_in": [
+					"poke_pfe:molten_axe",
+					"poke_pfe:void_axe",
+					"poke_pfe:hellish_haxel",
+					"poke_pfe:molten_pickaxe",
+					"poke_pfe:void_pickaxe",
+					"poke_pfe:death_claymore",
+					"poke_pfe:demonic_claymore",
+					"poke_pfe:hellish_claymore",
+					"poke_pfe:molten_claymore",
+					"poke_pfe:void_claymore",
+					"poke_pfe:demonic_scythe",
+					"poke_pfe:ember_scythe",
+					"poke_pfe:death_sword",
+					"poke_pfe:void_sword"
+				]
 			}
 		},
 		{
@@ -9230,7 +10494,19 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/sticks/godly_stick.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/sticks/godly_stick.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/sticks/godly_stick.item.json",
+				"used_in": [
+					"poke_pfe:galaxy_axe",
+					"poke_pfe:medic_axe",
+					"poke_pfe:holy_haxel",
+					"poke_pfe:galaxy_pickaxe",
+					"poke_pfe:medic_pickaxe",
+					"poke_pfe:astral_claymore",
+					"poke_pfe:galaxy_claymore",
+					"poke_pfe:godly_claymore",
+					"poke_pfe:holy_claymore",
+					"poke_pfe:medic_claymore"
+				]
 			}
 		},
 		{
@@ -9242,7 +10518,18 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/sticks/nebula_stick.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/sticks/nebula_stick.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/sticks/nebula_stick.item.json",
+				"used_in": [
+					"poke_pfe:astral_axe",
+					"poke_pfe:death_axe",
+					"poke_pfe:nebula_axe",
+					"poke_pfe:nebula_haxel",
+					"poke_pfe:astral_pickaxe",
+					"poke_pfe:death_pickaxe",
+					"poke_pfe:nebula_pickaxe",
+					"poke_pfe:nebula_claymore",
+					"poke_pfe:nebula_sword"
+				]
 			}
 		},
 		{
@@ -9254,7 +10541,29 @@
 				"recipes": [
 					"%BP_PATH%/recipes/ingredients/sticks/onyx_shaft.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/ingredients/sticks/onyx_stick.item.json"
+				"item_file_path": "%BP_PATH%/items/ingredients/sticks/onyx_stick.item.json",
+				"used_in": [
+					"poke_pfe:demonic_axe",
+					"poke_pfe:godly_axe",
+					"poke_pfe:hellish_axe",
+					"poke_pfe:holy_axe",
+					"poke_pfe:radium_axe",
+					"poke_pfe:cobalt_haxel",
+					"poke_pfe:onyx_haxel",
+					"poke_pfe:demonic_pickaxe",
+					"poke_pfe:godly_pickaxe",
+					"poke_pfe:hellish_pickaxe",
+					"poke_pfe:holy_pickaxe",
+					"poke_pfe:radium_pickaxe",
+					"poke_pfe:cobalt_battleaxe",
+					"poke_pfe:molten_battleaxe",
+					"poke_pfe:radium_battleaxe",
+					"poke_pfe:shade_battleaxe",
+					"poke_pfe:onyx_claymore",
+					"poke_pfe:radium_claymore",
+					"poke_pfe:cobalt_scythe",
+					"poke_pfe:galaxy_scythe"
+				]
 			}
 		},
 		{
@@ -9424,7 +10733,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/panic_button.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/electric/panic_button.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/electric/panic_button.item.json",
+				"used_in": ["poke_pfe:nuke_ring"]
 			}
 		},
 		{
@@ -9474,7 +10784,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/cobalt_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/cobalt_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/cobalt_haxel.item.json",
+				"used_in": ["poke_pfe:shade_haxel"]
 			}
 		},
 		{
@@ -9504,7 +10815,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/death_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/death_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/death_haxel.item.json",
+				"used_in": ["poke_pfe:nebula_haxel"]
 			}
 		},
 		{
@@ -9514,7 +10826,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/demonic_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/demonic_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/demonic_haxel.item.json",
+				"used_in": ["poke_pfe:molten_haxel"]
 			}
 		},
 		{
@@ -9524,7 +10837,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/diamond_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/diamond_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/diamond_haxel.item.json",
+				"used_in": ["poke_pfe:netherite_haxel"]
 			}
 		},
 		{
@@ -9534,7 +10848,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/emerald_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/emerald_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/emerald_haxel.item.json",
+				"used_in": ["poke_pfe:diamond_haxel"]
 			}
 		},
 		{
@@ -9544,7 +10859,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/galaxy_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/galaxy_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/galaxy_haxel.item.json",
+				"used_in": ["poke_pfe:astral_haxel"]
 			}
 		},
 		{
@@ -9554,7 +10870,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/godly_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/godly_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/godly_haxel.item.json",
+				"used_in": ["poke_pfe:medic_haxel"]
 			}
 		},
 		{
@@ -9564,7 +10881,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/gold_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/gold_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/gold_haxel.item.json",
+				"used_in": ["poke_pfe:emerald_haxel"]
 			}
 		},
 		{
@@ -9574,7 +10892,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/hellish_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/hellish_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/hellish_haxel.item.json",
+				"used_in": ["poke_pfe:demonic_haxel"]
 			}
 		},
 		{
@@ -9584,7 +10903,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/holy_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/holy_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/holy_haxel.item.json",
+				"used_in": ["poke_pfe:godly_haxel"]
 			}
 		},
 		{
@@ -9594,7 +10914,12 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/iron_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/iron_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/iron_haxel.item.json",
+				"used_in": [
+					"poke_pfe:block_breaker",
+					"poke_pfe:cobalt_haxel",
+					"poke_pfe:golden_haxel"
+				]
 			}
 		},
 		{
@@ -9604,7 +10929,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/medic_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/medic_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/medic_haxel.item.json",
+				"used_in": ["poke_pfe:galaxy_haxel"]
 			}
 		},
 		{
@@ -9614,7 +10940,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/molten_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/molten_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/molten_haxel.item.json",
+				"used_in": ["poke_pfe:void_haxel"]
 			}
 		},
 		{
@@ -9636,7 +10963,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/tools/haxel/netherite_haxel.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/netherite_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/netherite_haxel.item.json",
+				"used_in": ["poke_pfe:creedite_haxel"]
 			}
 		},
 		{
@@ -9646,7 +10974,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/onyx_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/onyx_haxel.item.json",
+				"used_in": ["poke_pfe:hellish_haxel", "poke_pfe:holy_haxel"]
 			}
 		},
 		{
@@ -9676,7 +11005,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/shade_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/shade_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/shade_haxel.item.json",
+				"used_in": ["poke_pfe:radium_haxel"]
 			}
 		},
 		{
@@ -9696,7 +11026,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/haxel/void_haxel.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/void_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/void_haxel.item.json",
+				"used_in": ["poke_pfe:death_haxel"]
 			}
 		},
 		{
@@ -9709,7 +11040,8 @@
 					"%BP_PATH%/recipes/tools/haxel/wooden_haxel.recipe.json",
 					"%BP_PATH%/recipes/tools/haxel/wooden_haxel_bamboo.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/tools/haxel/wooden_haxel.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/haxel/wooden_haxel.item.json",
+				"used_in": ["poke_pfe:stone_haxel"]
 			}
 		},
 		{
@@ -9829,7 +11161,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/hoe/nebula_hoe.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/hoes/nebula_hoe.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/hoes/nebula_hoe.item.json",
+				"used_in": ["poke_pfe:nebula_scythe"]
 			}
 		},
 		{
@@ -9889,7 +11222,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/item_magnet.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/tools/magnets/item_magnet.item.json"
+				"item_file_path": "%BP_PATH%/items/tools/magnets/item_magnet.item.json",
+				"used_in": ["poke_pfe:hostile_mob_magnet"]
 			}
 		},
 		{
@@ -10407,7 +11741,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/weapons/battleaxe/demonic_battleaxe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/battleaxe/demonic_battleaxe.item.json",
+				"used_in": ["poke_pfe:molten_battleaxe"]
 			}
 		},
 		{
@@ -10419,7 +11754,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/battleaxe/diamond_battleaxe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/battleaxe/diamond_battleaxe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/battleaxe/diamond_battleaxe.item.json",
+				"used_in": ["poke_pfe:netherite_battleaxe"]
 			}
 		},
 		{
@@ -10527,7 +11863,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/weapons/battleaxe/nebula_battleaxe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/battleaxe/nebula_battleaxe.item.json",
+				"used_in": ["poke_pfe:nebula_sword"]
 			}
 		},
 		{
@@ -10641,7 +11978,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/bow/astral_crossbow.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/bow/astral_crossbow.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/bow/astral_crossbow.item.json",
+				"used_in": ["poke_pfe:astral_boltbow"]
 			}
 		},
 		{
@@ -10663,7 +12001,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/bow/cobalt_crossbow.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/bow/cobalt_crossbow.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/bow/cobalt_crossbow.item.json",
+				"used_in": ["poke_pfe:cobalt_boltbow"]
 			}
 		},
 		{
@@ -10693,7 +12032,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/bow/godly_crossbow.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/weapons/bow/godly_crossbow.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/bow/godly_crossbow.item.json",
+				"used_in": ["poke_pfe:godly_boltbow"]
 			}
 		},
 		{
@@ -10717,7 +12057,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/bow/hellish_crossbow.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/bow/hellish_crossbow.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/bow/hellish_crossbow.item.json",
+				"used_in": ["poke_pfe:hellish_boltbow"]
 			}
 		},
 		{
@@ -10747,7 +12088,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/bow/honey_crossbow.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/weapons/bow/honey_crossbow.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/bow/honey_crossbow.item.json",
+				"used_in": ["poke_pfe:honey_boltbow"]
 			}
 		},
 		{
@@ -10767,7 +12109,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/bow/void_crossbow.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/weapons/bow/void_crossbow.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/bow/void_crossbow.item.json",
+				"used_in": ["poke_pfe:void_boltbow"]
 			}
 		},
 		{
@@ -10789,7 +12132,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/astral_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/astral_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/astral_claymore.item.json",
+				"used_in": ["poke_pfe:nebula_claymore"]
 			}
 		},
 		{
@@ -10813,7 +12157,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/cobalt_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/cobalt_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/cobalt_claymore.item.json",
+				"used_in": ["poke_pfe:shade_claymore"]
 			}
 		},
 		{
@@ -10837,7 +12182,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/amethyst_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/creedite_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/creedite_claymore.item.json",
+				"used_in": ["poke_pfe:onyx_claymore"]
 			}
 		},
 		{
@@ -10861,7 +12207,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/demonic_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/demonic_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/demonic_claymore.item.json",
+				"used_in": ["poke_pfe:molten_claymore", "poke_pfe:void_claymore"]
 			}
 		},
 		{
@@ -10909,7 +12256,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/godly_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/godly_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/godly_claymore.item.json",
+				"used_in": ["poke_pfe:galaxy_claymore", "poke_pfe:medic_claymore"]
 			}
 		},
 		{
@@ -10933,7 +12281,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/hellish_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/hellish_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/hellish_claymore.item.json",
+				"used_in": ["poke_pfe:demonic_claymore"]
 			}
 		},
 		{
@@ -10945,7 +12294,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/holy_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/holy_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/holy_claymore.item.json",
+				"used_in": ["poke_pfe:godly_claymore"]
 			}
 		},
 		{
@@ -10969,7 +12319,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/medic_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/medic_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/medic_claymore.item.json",
+				"used_in": ["poke_pfe:astral_claymore"]
 			}
 		},
 		{
@@ -10993,7 +12344,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/nebula_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/nebula_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/nebula_claymore.item.json",
+				"used_in": ["poke_pfe:nebula_sword"]
 			}
 		},
 		{
@@ -11003,7 +12355,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/netherite_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/netherite_claymore.item.json",
+				"used_in": ["poke_pfe:creedite_claymore"]
 			}
 		},
 		{
@@ -11015,7 +12368,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/onyx_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/onyx_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/onyx_claymore.item.json",
+				"used_in": ["poke_pfe:hellish_claymore", "poke_pfe:holy_claymore"]
 			}
 		},
 		{
@@ -11051,7 +12405,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/shade_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/shade_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/shade_claymore.item.json",
+				"used_in": ["poke_pfe:radium_claymore"]
 			}
 		},
 		{
@@ -11075,7 +12430,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/claymore/void_claymore.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/claymore/void_claymore.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/claymore/void_claymore.item.json",
+				"used_in": ["poke_pfe:death_claymore"]
 			}
 		},
 		{
@@ -11111,7 +12467,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/cobalt_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/cobalt_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/cobalt_scythe.item.json",
+				"used_in": ["poke_pfe:shade_scythe"]
 			}
 		},
 		{
@@ -11123,7 +12480,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/amethyst_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/creedite_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/creedite_scythe.item.json",
+				"used_in": ["poke_pfe:onyx_scythe"]
 			}
 		},
 		{
@@ -11147,7 +12505,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/demonic_slasher.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/demonic_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/demonic_scythe.item.json",
+				"used_in": ["poke_pfe:void_scythe"]
 			}
 		},
 		{
@@ -11159,7 +12518,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/diamond_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/diamond_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/diamond_scythe.item.json",
+				"used_in": ["poke_pfe:netherite_scythe"]
 			}
 		},
 		{
@@ -11171,7 +12531,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/ember_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/ember_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/ember_scythe.item.json",
+				"used_in": ["poke_pfe:death_scythe"]
 			}
 		},
 		{
@@ -11195,7 +12556,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/galactic_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/galactic_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/galactic_scythe.item.json",
+				"used_in": ["poke_pfe:astral_scythe"]
 			}
 		},
 		{
@@ -11207,7 +12569,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/godly_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/godly_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/godly_scythe.item.json",
+				"used_in": ["poke_pfe:medic_scythe"]
 			}
 		},
 		{
@@ -11229,7 +12592,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/hellish_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/hellish_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/hellish_scythe.item.json",
+				"used_in": ["poke_pfe:demonic_scythe"]
 			}
 		},
 		{
@@ -11239,7 +12603,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/scythe/holy_scythe.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/holy_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/holy_scythe.item.json",
+				"used_in": ["poke_pfe:godly_scythe"]
 			}
 		},
 		{
@@ -11285,7 +12650,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/netherite_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/netherite_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/netherite_scythe.item.json",
+				"used_in": ["poke_pfe:creedite_scythe"]
 			}
 		},
 		{
@@ -11295,7 +12661,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/scythe/onyx_scythe.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/onyx_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/onyx_scythe.item.json",
+				"used_in": ["poke_pfe:hellish_scythe", "poke_pfe:holy_scythe"]
 			}
 		},
 		{
@@ -11319,7 +12686,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/scythe/shade_scythe.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/scythe/shade_scythe.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/scythe/shade_scythe.item.json",
+				"used_in": ["poke_pfe:radium_scythe"]
 			}
 		},
 		{
@@ -11361,7 +12729,8 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/swords/cobalt_sword.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/swords/cobalt_sword.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/swords/cobalt_sword.item.json",
+				"used_in": ["poke_pfe:shade_sword"]
 			}
 		},
 		{
@@ -11371,7 +12740,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/weapons/swords/creedite_sword.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/swords/creedite_sword.item.json",
+				"used_in": ["poke_pfe:onyx_sword"]
 			}
 		},
 		{
@@ -11381,7 +12751,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/swords/death_sword.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/weapons/swords/death_sword.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/swords/death_sword.item.json",
+				"used_in": ["poke_pfe:nebula_sword"]
 			}
 		},
 		{
@@ -11425,7 +12796,12 @@
 				"recipes": [
 					"%BP_PATH%/recipes/weapons/swords/hellish_sword.recipe.json"
 				],
-				"item_file_path": "%BP_PATH%/items/weapons/swords/hellish_sword.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/swords/hellish_sword.item.json",
+				"used_in": [
+					"poke_pfe:hellish_ingot",
+					"poke_pfe:demonic_allay_conduit",
+					"poke_pfe:demonic_sword"
+				]
 			}
 		},
 		{
@@ -11467,7 +12843,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/weapons/swords/onyx_sword.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/weapons/swords/onyx_sword.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/swords/onyx_sword.item.json",
+				"used_in": ["poke_pfe:hellish_sword", "poke_pfe:holy_sword"]
 			}
 		},
 		{
@@ -11477,7 +12854,8 @@
 			"components": {
 				"type": "item",
 				"recipes": ["%BP_PATH%/recipes/tools/pocket_knife.recipe.json"],
-				"item_file_path": "%BP_PATH%/items/weapons/swords/pocket_knife.item.json"
+				"item_file_path": "%BP_PATH%/items/weapons/swords/pocket_knife.item.json",
+				"used_in": ["poke_pfe:armor_stand_remover"]
 			}
 		},
 		{
@@ -11547,7 +12925,8 @@
 			"components": {
 				"type": "item",
 				"recipes": [],
-				"item_file_path": "%BP_PATH%/items/armor/cosmetic/n/goggles.item.json"
+				"item_file_path": "%BP_PATH%/items/armor/cosmetic/n/goggles.item.json",
+				"used_in": ["poke_pfe:night_vision_goggles"]
 			}
 		},
 		{

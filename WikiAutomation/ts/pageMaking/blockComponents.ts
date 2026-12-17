@@ -5,7 +5,6 @@ export {
 	MakeWaterLogging,
 	MakeSnowLogging,
 };
-import index from "../../index.json" with { type: "json" };
 import { GetBlockFile } from "../common.ts";
 import { NOTE_SOUND } from "../consts.ts";
 import { type IndexItem } from "../types.ts";

@@ -5,6 +5,7 @@ import {
 	type BPItemJSON,
 	type IndexItem,
 	type MCIndexFile,
+	type IndexFile,
 } from "./types.ts";
 import {
 	BP_PATH,
@@ -13,8 +14,8 @@ import {
 	NAMESPACE,
 	TEXTURE_INDEX,
 } from "./consts.ts";
-import index from "../index.json" with { type: "json" };
 import path from "node:path";
+import { indexFile } from "./main.ts";
 
 export {
 	GetAllFilesInDirectory,
@@ -30,6 +31,8 @@ export {
 	GetWikiPagePath,
 	GetLootTableFile,
 	IsMinecraftIdentifier,
+	GetUniqueCharsFromStringSet,
+	FindItemPositionInIndex,
 };
 
 function GetLootTableFile(path: string) {
@@ -121,14 +124,29 @@ function GetImageLink(identifier?: string) {
 	return path;
 }
 
-function FindItemByIdentifier(identifier: string) {
-	for (const data of index.index) {
+function FindItemByIdentifier(identifier: string, indexOverride?: IndexFile) {
+	if (indexOverride) {
+		for (const data of indexOverride.index) {
+			if (data.identifier == identifier) {
+				return data as IndexItem;
+			}
+			continue;
+		}
+		return undefined;
+	}
+	for (const data of indexFile.index) {
 		if (data.identifier == identifier) {
 			return data as IndexItem;
 		}
 		continue;
 	}
 	return undefined;
+}
+
+function FindItemPositionInIndex(item: IndexItem) {
+	return indexFile.index.findIndex(
+		(data) => data.identifier == item.identifier,
+	);
 }
 
 function GetWikiPage(identifier: string) {
@@ -204,4 +222,16 @@ function GetMaxLengthOfStringSet(set: string[]) {
 		if (string?.length == 2) max = 2;
 	}
 	return max;
+}
+
+function GetUniqueCharsFromStringSet(set: string[]) {
+	let chars: string[] = [];
+	for (const stringSet of set) {
+		for (let i = stringSet.length - 1; i > 0; i--) {
+			const char = stringSet.at(i);
+			if (!char) continue;
+			if (!chars.includes(char)) chars.push(char);
+		}
+	}
+	return chars;
 }

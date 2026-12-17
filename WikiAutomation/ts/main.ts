@@ -1,7 +1,5 @@
-import index from "../index.json" with { type: "json" };
-
-import { writeFileSync } from "fs";
-
+import { readFileSync, writeFileSync } from "fs";
+export { indexFile };
 import { VERSION } from "./consts.ts";
 import { type IndexItem, type IndexFile } from "./types.ts";
 import { GetDisplayNameByIdentifier, GetImageLink } from "./common.ts";
@@ -30,16 +28,28 @@ import {
 	AddBlocksToIndex,
 	AddItemsToIndex,
 	AddRecipesToIndex,
+	AddUsedInRecipesToIndex,
 	AddWikiPageToIndex,
 } from "./index/indexFunctions.ts";
+let indexFile: IndexFile = {
+	index: [],
+};
+// INDEX SHOULD BE REGENERATED EACH UPDATE
+let indexStr = readFileSync("./WikiAutomation/index.json", {
+	encoding: "utf8",
+});
+console.warn(indexStr);
+if (indexStr.includes(`index: [`)) {
+	indexFile = JSON.parse(indexStr);
+}
 
-AddBlocksToIndex(index as IndexFile);
-AddItemsToIndex(index as IndexFile);
-AddRecipesToIndex(index as IndexFile);
-AddWikiPageToIndex(index as IndexFile);
-AddBlockLootTableToIndexItem(index as IndexFile);
-
-/*
+AddBlocksToIndex(indexFile as IndexFile);
+AddItemsToIndex(indexFile as IndexFile);
+AddRecipesToIndex(indexFile as IndexFile);
+AddWikiPageToIndex(indexFile as IndexFile);
+AddBlockLootTableToIndexItem(indexFile as IndexFile);
+AddUsedInRecipesToIndex(indexFile as IndexFile);
+writeFileSync("WikiAutomation/index.json", JSON.stringify(indexFile)); /*
 FILE STRUCTURE:
 ---
 description: Last updated to match vX.XX.XX
@@ -53,7 +63,7 @@ COMPONENTS
 
 */
 
-for (let data of index.index) {
+for (let data of indexFile.index) {
 	const item = data as unknown as IndexItem;
 	if (!item.wiki_page) {
 		continue;
