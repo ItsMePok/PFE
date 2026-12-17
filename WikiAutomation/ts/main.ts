@@ -126,6 +126,7 @@ for (let item of indexFile.index) {
 
 	//Make Used in Section:
 	file = MakeUsedInSection(file, item);
+
 	//Add automated disclaimer:
 	file = `${file}\nThis page was generated automatically (NOT BY AI). there may be some broken links or improperly formatted information while I continue to develop this tool\n`;
 	//Write File:

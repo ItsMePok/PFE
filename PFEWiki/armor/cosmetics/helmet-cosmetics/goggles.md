@@ -18,7 +18,7 @@ description: Last updated to match v1.3.06
 
 <summary>Items</summary>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/night_vision_goggles.png?raw=true" alt="Night Vision Goggles." data-size="line"> <a href="..\offhand-cosmetics\night-vision-goggles.md">Night Vision Goggles</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nv_goggles.png?raw=true" alt="Night Vision Goggles." data-size="line"> <a href="..\offhand-cosmetics\night-vision-goggles.md">Night Vision Goggles</a>
 
 </details>
 

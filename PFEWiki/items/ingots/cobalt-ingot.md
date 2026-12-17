@@ -96,7 +96,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/spawn_scrapper.png?raw=true" alt="Scrapper Spawn Egg." data-size="line"> <a href="">Scrapper Spawn Egg</a>
 
-  * <img src="undefined" alt="Calendar." data-size="line"> <a href="..\..\configs-uis-events\calendar.md">Calendar</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/calendar.png?raw=true" alt="Calendar." data-size="line"> <a href="..\..\configs-uis-events\calendar.md">Calendar</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/item_magnet.png?raw=true" alt="Item Magnet." data-size="line"> <a href="..\..\tools\magnets\item-magnet.md">Item Magnet</a>
 

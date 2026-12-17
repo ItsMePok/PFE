@@ -62,7 +62,7 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/jackhammer.png?raw=true" alt="Jackhammer." data-size="line"> <a href="..\..\tools\misc\jackhammer.md">Jackhammer</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/night_vision_goggles.png?raw=true" alt="Night Vision Goggles." data-size="line"> <a href="..\..\armor\cosmetics\offhand-cosmetics\night-vision-goggles.md">Night Vision Goggles</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nv_goggles.png?raw=true" alt="Night Vision Goggles." data-size="line"> <a href="..\..\armor\cosmetics\offhand-cosmetics\night-vision-goggles.md">Night Vision Goggles</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/panic_button.png?raw=true" alt="Panic Button." data-size="line"> <a href="..\..\tools\misc\panic-button.md">Panic Button</a>
 

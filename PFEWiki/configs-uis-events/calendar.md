@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Calendar
 
-<figure><img src="undefined" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/calendar.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:calendar**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -29,7 +29,7 @@ Items:
 
 Outputs:
 
-*  <img src="undefined" alt="" data-size="line"> <a href="calendar.md">Calendar</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/calendar.png?raw=true" alt="" data-size="line"> <a href="calendar.md">Calendar</a>
 
 Recipe can be unlocked with:
 

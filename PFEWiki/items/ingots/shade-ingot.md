@@ -102,9 +102,9 @@ Recipe can be unlocked with:
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/armor_stand_hider.png?raw=true" alt="Armor Stand Hider." data-size="line"> <a href="..\..\tools\armor-stand-tools\armor-stand-hider.md">Armor Stand Hider</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/config.png?raw=true" alt="Config." data-size="line"> <a href="..\..\configs-uis-events\config.md">Config</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/boss_event_config.png?raw=true" alt="Config." data-size="line"> <a href="..\..\configs-uis-events\config.md">Config</a>
 
-  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/night_vision_goggles.png?raw=true" alt="Night Vision Goggles." data-size="line"> <a href="..\..\armor\cosmetics\offhand-cosmetics\night-vision-goggles.md">Night Vision Goggles</a>
+  * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nv_goggles.png?raw=true" alt="Night Vision Goggles." data-size="line"> <a href="..\..\armor\cosmetics\offhand-cosmetics\night-vision-goggles.md">Night Vision Goggles</a>
 
   * <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/xp_magnet.png?raw=true" alt="XP Magnet." data-size="line"> <a href="..\..\tools\magnets\xp-magnet.md">XP Magnet</a>
 

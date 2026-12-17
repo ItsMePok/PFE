@@ -4,7 +4,7 @@ description: Last updated to match v1.3.06
 
 # Night Vision Goggles
 
-<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/night_vision_goggles.png?raw=true" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nv_goggles.png?raw=true" alt=""><figcaption></figcaption></figure>
 
 ## <img src="https://minecraft.wiki/images/Name_Tag_JE3_BE2.png?cbdc1&#x26;format=original" alt="" data-size="line"> Identifier: <mark style="color:yellow;">**poke\_pfe:night\_vision\_goggles**</mark> <a href="#identifier" id="identifier"></a>
 
@@ -37,7 +37,7 @@ Items:
 
 Outputs:
 
-*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/night_vision_goggles.png?raw=true" alt="" data-size="line"> <a href="night-vision-goggles.md">Night Vision Goggles</a>
+*  <img src="https://github.com/ItsMePok/PFE/blob/wikiAssets/wikiMain/nv_goggles.png?raw=true" alt="" data-size="line"> <a href="night-vision-goggles.md">Night Vision Goggles</a>
 
 Recipe can be unlocked with:
 

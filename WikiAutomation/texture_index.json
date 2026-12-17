@@ -507,7 +507,7 @@
 	"crown_helmet": "%WM",
 	"knightling_helmet": "%WM",
 	"miner_helmet": "%WM",
-	"night_vision_goggles": "%WM",
+	"night_vision_goggles": "%WM:nv_goggles",
 	"party_hat": "%WM",
 	"swift_boots": "%WM",
 	"cassette_axolotl": "%WM",
@@ -750,7 +750,7 @@
 	"onyx_stick": "%WM",
 	"bounty": "%WM",
 	"calander": "%WM",
-	"config": "%WM",
+	"config": "%WM:boss_event_config",
 	"duck_egg": "%WM",
 	"floppy_disk": "%WM",
 	"gift_box": "%WM",
@@ -1087,5 +1087,6 @@
 	"woods_goat_sticker": "%WM",
 	"woodspike_guardian_sticker": "%WM",
 	"yak_sticker": "%WM",
-	"zombken_sticker": "%WM"
+	"zombken_sticker": "%WM",
+	"calendar": "%WM"
 }
